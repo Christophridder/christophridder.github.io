@@ -1,12 +1,19 @@
 ---
 title: "Nyttevirkning"
 weight: 40
+pdf: "pdfs/nyttevirkning.pdf"
+pdf_ny_fane: true
 ---
 **Niveau:** Fysik C · **Emne:** Energi
 
 ---
 
 ## Introduktion
+
+<figure style="float:right; width:36%; max-width:270px; margin:0.2em 0 1em 1.5em;">
+<img src="/img/energi-b/nyttevirkning-elkedel.jpg" alt="Glaselkedel med kogende vand og damp" style="width:100%; border-radius:6px;">
+<figcaption style="font-size:0.7em; color:#888; line-height:1.3; margin-top:0.3em;">Foto: Plorpy2, <a href="https://commons.wikimedia.org/wiki/File:Boilingkettle.jpg">Wikimedia Commons</a>, CC BY-SA 4.0</figcaption>
+</figure>
 
 Apparater til opvarmning af vand — elkedel, gryde på kogeplade, mikrobølgeovn osv.
 — er ikke lige gode til at udnytte den energi, de optager fra elnettet. I denne

@@ -96,6 +96,27 @@ def img_tag(m):
     if not src: return t
     bredde = "{width=" + w.group(1) + "}" if w else ""
     return f"![]({src.group(1)}){bredde}"
+# <figure style="float:right; width:36%"> (billede med tekst omkring på nettet) -> wrapfigure i PDF'en
+def flyd_figur(m):
+    t = m.group(0)
+    src = re.search(r'src="([^"]+)"', t)
+    if not src: return t
+    w = re.search(r'width:\s*([\d.]+)%', t)
+    bredde = min(float(w.group(1)) if w else 35, 45) / 100 * 0.9   # lidt smallere på papir
+    sti = os.path.join(ROOT, "static", src.group(1).lstrip("/"))
+    cap = re.search(r"<figcaption[^>]*>(.*?)</figcaption>", t, re.S)
+    cap = re.sub(r"<[^>]+>", "", cap.group(1)).strip() if cap else ""
+    for a_, b_ in [("\\", r"\textbackslash{}"), ("&", r"\&"), ("%", r"\%"), ("#", r"\#"), ("_", r"\_")]:
+        cap = cap.replace(a_, b_)
+    if not os.path.exists(sti):
+        print(f"ADVARSEL: {sti} findes ikke - billedet springes over i PDF'en", file=sys.stderr)
+        return ""
+    ud = (f"\n```{{=latex}}\n\\begin{{wrapfigure}}{{r}}{{{bredde+0.02:.3f}\\textwidth}}\n\\vspace{{-1.2\\baselineskip}}\\centering\n"
+          f"\\includegraphics[width={bredde:.3f}\\textwidth]{{{sti}}}\n")
+    if cap: ud += f"\\par\\vspace{{2pt}}{{\\scriptsize\\color{{gray}}{cap}\\par}}\n"
+    ud += "\\vspace{-0.6\\baselineskip}\n\\end{wrapfigure}\n```\n"
+    return ud
+body = re.sub(r"<figure\b[^>]*float:\s*right[^>]*>.*?</figure>", flyd_figur, body, flags=re.S)
 body = re.sub(r"<img\b[^>]*>", img_tag, body)
 body = re.sub(r"!\[([^\]]*)\]\((/img/[^)\s]+)\)", billede, body)
 lines, fixed = body.splitlines(), []
@@ -128,7 +149,7 @@ if not har_mhchem and r"\ce{" in body:
     body = re.sub(r"\\ce\{([^{}]*)\}", ce2mathrm, body)
 
 header = r"""\usepackage{xcolor}\definecolor{barblue}{HTML}{3498DB}\definecolor{headblue}{HTML}{2471A3}
-MHCHEM\usepackage{rotating}\usepackage{needspace}\usepackage{tikz}\usepackage{titlesec}\usepackage{float}\usepackage{booktabs}
+MHCHEM\usepackage{rotating}\usepackage{needspace}\usepackage{tikz}\usepackage{titlesec}\usepackage{float}\usepackage{booktabs}\usepackage{wrapfig}
 \titleformat*{\section}{\Large\bfseries\sffamily\color{headblue}}
 \titleformat*{\subsection}{\large\bfseries\sffamily\color{headblue}}
 \titleformat*{\subsubsection}{\normalsize\bfseries\sffamily\color{headblue}}
