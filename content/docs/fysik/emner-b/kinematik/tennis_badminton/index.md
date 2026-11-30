@@ -1,11 +1,13 @@
 ---
 title: "Tennis og badminton – videoer"
 weight: 2
+aliases:
+  - /docs/fysik/emner-b/mekanik/tennis_badminton/
 ---
 
-**Niveau: Fysik B** · **Emne: Mekanik – videoanalyse**
+**Niveau: Fysik B** · **Emne: Kinematik – videoanalyse**
 
-[Tilbage til Mekanik]({{< relref "/docs/fysik/emner-b/mekanik" >}})
+[Tilbage til Kinematik]({{< relref "/docs/fysik/emner-b/kinematik" >}})
 
 Klassen har filmet fald og skud med en tennisbold og en badmintonbold. Hent videoerne, og analysér dem med metoden fra
 [Videoanalyse]({{< relref "/docs/fysik/Metoder/videoanalyse" >}}) i
@@ -28,7 +30,7 @@ Den grønne streg på lærredet er **2,33 m** høj. Brug den til at kalibrere i 
 
 ## Det kan du undersøge
 
-1. Lav $y(t)$ for **tennis – fald**, og bestem $g$ med andengradsregression. Se [Stedfunktionen]({{< relref "/docs/fysik/emner-b/mekanik/stedfunktion" >}}).
+1. Lav $y(t)$ for **tennis – fald**, og bestem $g$ med andengradsregression. Se [Kinematik]({{< relref "/docs/fysik/emner-b/kinematik" >}}).
 2. Gør det samme for **badminton – fald**. Hvad sker der med hastigheden efter et stykke tid?
 3. Sammenlign banerne i de to **skud**. Er de symmetriske om toppunktet? Se på billedet ovenfor.
 4. Forklar forskellen med luftmodstand – og vurdér, hvornår parabel-modellen holder.

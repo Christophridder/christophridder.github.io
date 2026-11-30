@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stedfunktionen led for led – Fysik B</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: transparent; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #1e293b; }
+.sim { background: #f1f5f9; border-radius: 14px; overflow: hidden; max-width: 1000px; margin: 0 auto; box-shadow: 0 4px 24px rgba(0,0,0,0.13); }
+.head { background: linear-gradient(120deg, #1e3a8a 0%, #2563eb 100%); padding: 12px 20px; color: white; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.head h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.5px; }
+.head p { font-size: 0.78rem; opacity: 0.8; flex: 1; min-width: 200px; }
+.head a { color: white; font-size: 0.75rem; opacity: 0.85; }
+.body { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+@media (max-width: 680px) { .body { grid-template-columns: 1fr; } }
+canvas { display: block; width: 100%; height: auto; background: white; }
+.panel { background: white; border-left: 1px solid #e2e8f0; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.lbl { font-size: 0.7rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: .05em; }
+input[type=range] { width: 100%; accent-color: #2563eb; }
+.grp label { display: flex; justify-content: space-between; font-size: 0.74rem; font-weight: 700; color: #475569; }
+.grp label span { color: #1e40af; }
+.read { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.card { background: #f1f5f9; border-radius: 8px; padding: 6px 8px; }
+.card .k { font-size: 0.66rem; color: #64748b; font-weight: 700; }
+.card .v { font-size: 0.95rem; font-weight: 700; color: #0f172a; font-variant-numeric: tabular-nums; }
+.card.bred { grid-column: 1 / -1; }
+.knapper { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.knap { border: none; background: #2563eb; color: white; border-radius: 8px; padding: 8px; font-size: 0.84rem; font-weight: 700; cursor: pointer; font-family: inherit; }
+.knap:hover { background: #1d4ed8; }
+.knap.graa { background: #64748b; } .knap.graa:hover { background: #475569; }
+.knap[aria-pressed="true"] { background: #f59e0b; }
+.chk { font-size: 0.8rem; display: flex; gap: 6px; align-items: center; }
+.note { font-size: 0.74rem; line-height: 1.4; color: #475569; padding: 8px 12px 10px; }
+</style>
+<style>
+.formel { font-size: 1.05rem; font-weight: 700; text-align: center; padding: 8px; background: #f8fafc; border-radius: 8px; line-height: 1.6; }
+.a { color: #dc2626; } .v { color: #16a34a; } .s { color: #2563eb; }
+.valg3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; }
+.valg3 button, .knapper.lille button { font-size: 0.76rem; padding: 6px 4px; }
+#cg { border-bottom: 1px solid #e2e8f0; }
+.body { align-items: start; }
+</style>
+</head>
+<body>
+<div class="sim">
+  <div class="head">
+    <h1>Stedfunktionen led for led</h1>
+    <p>s(t) = ½·a·t² + v₀·t + s₀. Skru på leddene, og se hvordan bevægelsen og grafen ændrer sig.</p>
+    <a href="stedfunktion-led.html" target="_blank" rel="noopener">Åbn i fuld skærm ↗</a>
+  </div>
+  <canvas id="cg" width="1000" height="360" aria-label="Graf for stedfunktionen s(t)"></canvas>
+  <div class="body">
+    <canvas id="c" width="600" height="440" aria-label="Animation af bevægelsen"></canvas>
+    <div class="panel">
+      <div class="lbl">Vælg en bevægelse</div>
+      <div class="valg3">
+        <button class="knap graa" data-p="stille">🧍 Står stille</button>
+        <button class="knap graa" data-p="loeb">🏃 Løber</button>
+        <button class="knap graa" data-p="bil">🚗 Bil starter</button>
+        <button class="knap graa" data-p="bord">⚽ Fra bord</button>
+        <button class="knap graa" data-p="kast">⚽ Kast op</button>
+        <button class="knap graa" data-p="bremse">🚗 Bremser</button>
+      </div>
+      <div class="formel" id="formel"></div>
+      <div class="grp"><label for="sS">Startsted <span class="s">s₀</span> <span id="vS"></span></label>
+        <input type="range" id="sS" min="-5" max="5" step="0.1" value="0"></div>
+      <div class="grp"><label for="sV">Starthastighed <span class="v">v₀</span> <span id="vV"></span></label>
+        <input type="range" id="sV" min="-6" max="6" step="0.1" value="0"></div>
+      <div class="grp"><label for="sA">Acceleration <span class="a">a</span> <span id="vA"></span></label>
+        <input type="range" id="sA" min="-10" max="10" step="0.02" value="0"></div>
+      <div class="lbl">Koordinatsystem (samme bevægelse, nye tal)</div>
+      <div class="knapper lille">
+        <button class="knap graa" id="bRet">⇅ Vend positiv retning</button>
+        <button class="knap graa" id="bOrigo">◎ Flyt origo</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="cLed"> Vis leddene hver for sig i grafen</label>
+      <div class="knapper">
+        <button class="knap" id="bStart">▶ Afspil</button>
+        <button class="knap graa" id="bNul">↺ Til start</button>
+      </div>
+    </div>
+  </div>
+  <div class="note" id="note"></div>
+</div>
+<script>
+const cv = document.getElementById("c"), g = cv.getContext("2d"), W = cv.width, H = cv.height;
+const G = 9.82, dk = (x, n = 2) => (Math.abs(x) < 0.005 ? 0 : x).toLocaleString("da-DK", { minimumFractionDigits: n, maximumFractionDigits: n });
+// Fysisk tilstand: position p (m) i verden, hastighed og acceleration i verdens retning (op/højre er +)
+let verden = { lodret: true, p0: 1, u0: 0, b: -G, gulv: true, bord: true };
+let ko = { dir: 1, origo: 1 };   // dir: +1 = op/højre er positiv, origo: verdens-position af s = 0
+let t = 0, kører = false, sidst = null, tSlut = 3;
+const origoValg = () => verden.lodret ? (verden.bord ? [0, 1] : [0, 2]) : [0, 4];
+
+const s0 = () => (verden.p0 - ko.origo) * ko.dir, v0 = () => verden.u0 * ko.dir, a = () => verden.b * ko.dir;
+const pVerden = tt => verden.p0 + verden.u0 * tt + 0.5 * verden.b * tt * tt;
+const sAf = tt => 0.5 * a() * tt * tt + v0() * tt + s0();
+function stopTid() {   // hvornår rammer bolden gulvet, eller bilen holder stille
+  if (verden.lodret && verden.gulv) {
+    const A = 0.5 * verden.b, B = verden.u0, C = verden.p0;
+    if (Math.abs(A) < 1e-9) return B < 0 ? -C / B : 3;
+    const d = B * B - 4 * A * C; if (d < 0) return 3;
+    const r = [(-B + Math.sqrt(d)) / (2 * A), (-B - Math.sqrt(d)) / (2 * A)].filter(x => x > 1e-6);
+    return r.length ? Math.min(3, Math.min(...r)) : 3;
+  }
+  if (verden.bremse && verden.b * verden.u0 < 0) return Math.min(3, -verden.u0 / verden.b);
+  return 3;
+}
+function sætSlidere() {
+  sS.value = s0(); sV.value = v0(); sA.value = a();
+  tSlut = stopTid(); t = Math.min(t, tSlut); opdaterTekst();
+}
+function fraSlidere() {
+  verden.p0 = ko.origo + (+sS.value) * ko.dir; verden.u0 = (+sV.value) * ko.dir; verden.b = (+sA.value) * ko.dir;
+  tSlut = stopTid(); t = 0; kører = false; opdaterTekst();
+}
+function fortegn(x, enhed, n = 2) { return (x < 0 ? "− " : "+ ") + dk(Math.abs(x), n) + " " + enhed; }
+function opdaterTekst() {
+  vS.textContent = dk(s0(), 1) + " m"; vV.textContent = dk(v0(), 1) + " m/s"; vA.textContent = dk(a(), 2) + " m/s²";
+  formel.innerHTML = `s(t) = <span class="a">${a() < 0 ? "−" : ""}½·${dk(Math.abs(a()))} m/s²·t²</span> <span class="v">${fortegn(v0(), "m/s·t", 1)}</span> <span class="s">${fortegn(s0(), "m", 1)}</span>`;
+  const op = verden.lodret ? (ko.dir > 0 ? "opad" : "nedad") : (ko.dir > 0 ? "mod højre" : "mod venstre");
+  const oTxt = verden.lodret ? (ko.origo === 0 ? "ved gulvet" : (verden.bord ? "ved bordet" : "i hånden")) : (ko.origo === 0 ? "ved huset" : "ved træet");
+  note.innerHTML = `<b>Koordinatsystem:</b> origo ${oTxt}, positiv retning ${op}. ` +
+    `<span class="s">s₀</span> fortæller hvor bevægelsen starter, <span class="v">v₀·t</span> hvordan den ville fortsætte med konstant fart, og <span class="a">½·a·t²</span> hvor meget accelerationen bøjer kurven.`;
+}
+function preset(p) {
+  t = 0; kører = false; verden.bremse = false;
+  const P = {
+    stille: [{ lodret: false, p0: 3, u0: 0, b: 0 }, 0],
+    loeb:   [{ lodret: false, p0: 0, u0: 3, b: 0 }, 0],
+    bil:    [{ lodret: false, p0: 0, u0: 0, b: 2 }, 0],
+    bremse: [{ lodret: false, p0: 0, u0: 5, b: -2.5, bremse: true }, 0],
+    bord:   [{ lodret: true, p0: 1, u0: 0, b: -G, gulv: true, bord: true }, 1],
+    kast:   [{ lodret: true, p0: 2, u0: 4, b: -G, gulv: true, bord: false }, 0],
+  }[p];
+  verden = Object.assign({ gulv: true, bord: false, bremse: false }, P[0]);
+  ko = { dir: 1, origo: P[1] === 0 ? 0 : origoValg()[1] };
+  sætSlidere();
+}
+// --- Tegning ---
+function scene() {
+  const x0 = 10, x1 = W - 10, yTop = 10, yBund = H - 10;
+  g.fillStyle = "#f8fafc"; g.fillRect(x0, yTop, x1 - x0, yBund - yTop);
+  const p = pVerden(t);
+  if (verden.lodret) {
+    const PX = 82, yG = yBund - 34, yP = q => yG - q * PX;         // verdens-position → pixel
+    g.fillStyle = "#d6c3a5"; g.fillRect(x0, yG, x1 - x0, 30);
+    if (verden.bord) { g.fillStyle = "#92400e"; g.fillRect(300, yP(1), 170, 10); g.fillRect(314, yP(1), 8, PX); g.fillRect(448, yP(1), 8, PX); }
+    else { // person der kaster
+      g.strokeStyle = "#334155"; g.lineWidth = 6; g.lineCap = "round";
+      g.beginPath(); g.arc(380, yP(2.42), 16, 0, 7); g.stroke();
+      g.beginPath(); g.moveTo(380, yP(2.22)); g.lineTo(380, yP(1)); g.lineTo(362, yG); g.moveTo(380, yP(1)); g.lineTo(398, yG);
+      g.moveTo(380, yP(2.1)); g.lineTo(312, yP(2)); g.stroke();
+    }
+    g.fillStyle = "#dc2626"; g.beginPath(); g.arc(300, yP(p) - 13, 13, 0, 7); g.fill();
+    akse(120, yP, true);
+  } else {
+    const PX = 46, yV = 250, xP = q => 50 + q * PX;
+    g.fillStyle = "#cbd5e1"; g.fillRect(x0, yV + 18, x1 - x0, 40);
+    g.fillStyle = "#64748b"; g.font = "40px system-ui"; g.textAlign = "center";
+    g.fillText("🏠", xP(0), yV - 80); g.fillText("🌳", xP(4), yV - 80);
+    const ikon = verden.b !== 0 ? "🚗" : (verden.u0 !== 0 ? "🏃" : "🧍");
+    g.save(); g.font = "56px system-ui"; g.translate(xP(p), yV + 12);
+    if (verden.u0 > 0 || verden.b > 0) g.scale(-1, 1);              // vend figuren mod bevægelsesretningen
+    g.fillText(ikon, 0, 0); g.restore();
+    akse(yV + 100, xP, false);
+  }
+}
+function akse(pos, P, lodret) {   // tegner s-aksen ud fra koordinatsystemet
+  const farve = "#2563eb"; g.strokeStyle = g.fillStyle = farve; g.lineWidth = 2.5; g.font = "14px system-ui";
+  const fra = lodret ? -0.3 : -1, til = lodret ? 4.3 : 11;
+  const a1 = P(fra), a2 = P(til);
+  const spids = ko.dir > 0 ? a2 : a1, hale = ko.dir > 0 ? a1 : a2;
+  g.beginPath();
+  if (lodret) { g.moveTo(pos, hale); g.lineTo(pos, spids); } else { g.moveTo(hale, pos); g.lineTo(spids, pos); }
+  g.stroke();
+  const sgn = Math.sign(spids - hale); g.beginPath();
+  if (lodret) { g.moveTo(pos, spids); g.lineTo(pos - 6, spids - 10 * sgn); g.lineTo(pos + 6, spids - 10 * sgn); }
+  else { g.moveTo(spids, pos); g.lineTo(spids - 10 * sgn, pos - 6); g.lineTo(spids - 10 * sgn, pos + 6); }
+  g.fill();
+  const trin = lodret ? 1 : 2;
+  for (let q = Math.ceil(fra); q <= til; q += 1) {
+    if ((q - ko.origo) % trin) continue;
+    const pp = P(q), sv = (q - ko.origo) * ko.dir;
+    g.textAlign = lodret ? "right" : "center";
+    if (lodret) { g.fillRect(pos - 5, pp, 10, 2); g.fillText(dk(sv, 0) + " m", pos - 9, pp + 5); }
+    else { g.fillRect(pp, pos - 5, 2, 10); g.fillText(dk(sv, 0) + " m", pp, pos + 22); }
+  }
+  g.font = "bold 16px system-ui"; g.textAlign = "center";
+  if (lodret) g.fillText("s (+)", pos, spids + (ko.dir > 0 ? -8 : 20)); else g.fillText("s (+)", spids + (ko.dir > 0 ? -5 : 5), pos - 10);
+  g.fillStyle = "#1e40af"; g.beginPath();
+  if (lodret) g.arc(pos, P(ko.origo), 4, 0, 7); else g.arc(P(ko.origo), pos, 4, 0, 7); g.fill();
+}
+function graf() {
+  const g = cg.getContext("2d"), GW = cg.width, GH = cg.height;
+  g.clearRect(0, 0, GW, GH);
+  const gx = 80, gy = 40, gw = GW - gx - 110, gh = GH - 95;
+  // Lodrette fald er hurtigt overstået, så tidsaksen tilpasses dem
+  const tMax = verden.lodret ? Math.max(0.6, Math.ceil(tSlut * 1.25 * 4) / 4) : 3;
+  const tTrin = tMax <= 1 ? 0.1 : tMax <= 2 ? 0.25 : 0.5;
+  const vals = [], N = 150;
+  for (let i = 0; i <= N; i++) { const tt = i / N * tSlut; vals.push(sAf(tt)); }
+  let lo = Math.min(0, ...vals), hi = Math.max(0, ...vals);
+  if (cLed.checked) for (let i = 0; i <= N; i++) { const tt = i / N * tSlut; lo = Math.min(lo, 0.5 * a() * tt * tt, v0() * tt, s0()); hi = Math.max(hi, 0.5 * a() * tt * tt, v0() * tt, s0()); }
+  if (hi - lo < 2) { const m = (hi + lo) / 2; lo = m - 1; hi = m + 1; }
+  const pad = (hi - lo) * 0.1; lo -= pad; hi += pad;
+  const X = tt => gx + tt / tMax * gw, Y = s => gy + (hi - s) / (hi - lo) * gh;
+  g.strokeStyle = "#94a3b8"; g.lineWidth = 1; g.strokeRect(gx, gy, gw, gh);
+  g.strokeStyle = "#0f172a"; g.beginPath(); g.moveTo(gx, Y(0)); g.lineTo(gx + gw, Y(0)); g.stroke();
+  g.fillStyle = "#475569"; g.font = "15px system-ui";
+  const st = (hi - lo) > 12 ? 5 : (hi - lo) > 5 ? 2 : (hi - lo) > 2.5 ? 1 : 0.5;
+  g.textAlign = "right";
+  for (let s = Math.ceil(lo / st) * st; s <= hi; s += st) { g.fillText(dk(s, st < 1 ? 1 : 0), gx - 8, Y(s) + 5); g.strokeStyle = "#e2e8f0"; g.beginPath(); g.moveTo(gx, Y(s)); g.lineTo(gx + gw, Y(s)); g.stroke(); }
+  g.textAlign = "center";
+  g.fillStyle = "#475569";
+  for (let k = 0; k * tTrin <= tMax + 1e-9; k++) g.fillText(dk(k * tTrin, tTrin < 0.5 ? 2 : 1), X(k * tTrin), gy + gh + 20);
+  g.font = "bold 16px system-ui"; g.fillText("t / s", gx + gw / 2, gy + gh + 44);
+  g.save(); g.translate(gx - 55, gy + gh / 2); g.rotate(-Math.PI / 2); g.fillText("s / m", 0, 0); g.restore();
+  const kurve = (f, farve, b, streg) => {
+    g.strokeStyle = farve; g.lineWidth = b; g.setLineDash(streg ? [6, 4] : []); g.beginPath();
+    for (let i = 0; i <= N; i++) { const tt = i / N * tSlut; i ? g.lineTo(X(tt), Y(f(tt))) : g.moveTo(X(tt), Y(f(tt))); }
+    g.stroke(); g.setLineDash([]);
+  };
+  if (cLed.checked) {
+    kurve(() => s0(), "#2563eb", 2.5, true); kurve(tt => v0() * tt, "#16a34a", 2.5, true); kurve(tt => 0.5 * a() * tt * tt, "#dc2626", 2.5, true);
+    g.font = "bold 15px system-ui"; g.textAlign = "left";
+    // Etiketter for leddene; skubbes fra hinanden, hvis de ligger oven i hinanden
+    const et = [["s₀", "#2563eb", Y(s0())], ["v₀·t", "#16a34a", Y(v0() * tSlut)], ["½·a·t²", "#dc2626", Y(0.5 * a() * tSlut * tSlut)]].sort((p, q) => p[2] - q[2]);
+    for (let k = 1; k < 3; k++) if (et[k][2] - et[k - 1][2] < 17) et[k][2] = et[k - 1][2] + 17;
+    for (const [txt, farve, y] of et) { g.fillStyle = farve; g.fillText(txt, X(tSlut) + 6, y + 5); }
+  }
+  kurve(sAf, "#0f172a", 4, false);
+  // Hvis bevægelsen stopper (gulv eller bremset til stop) fortsætter s vandret
+  if (tSlut < tMax) { g.strokeStyle = "#0f172a"; g.lineWidth = 4; g.beginPath(); g.moveTo(X(tSlut), Y(sAf(tSlut))); g.lineTo(X(tMax), Y(sAf(tSlut))); g.stroke(); }
+  g.fillStyle = "#f59e0b"; g.beginPath(); g.arc(X(t), Y(sAf(t)), 8, 0, 7); g.fill();
+  g.fillStyle = "#0f172a"; g.font = "bold 17px system-ui"; g.textAlign = "left";
+  g.fillText(`t = ${dk(t)} s      s = ${dk(sAf(t))} m`, gx, gy - 14);
+}
+function tegn() { g.clearRect(0, 0, W, H); scene(); graf(); }
+const cg = document.getElementById("cg");
+function trin(ts) {
+  if (sidst !== null && kører) { t += (ts - sidst) / 1000 * (verden.lodret ? 0.5 : 1); if (t >= tSlut) { t = tSlut; kører = false; bStart.textContent = "▶ Afspil"; } }
+  sidst = ts; tegn(); requestAnimationFrame(trin);
+}
+for (const s of [sS, sV, sA]) s.oninput = fraSlidere;
+bStart.onclick = () => { if (t >= tSlut) t = 0; kører = !kører; bStart.textContent = kører ? "⏸ Pause" : "▶ Afspil"; };
+bNul.onclick = () => { t = 0; kører = false; bStart.textContent = "▶ Afspil"; };
+bRet.onclick = () => { ko.dir *= -1; sætSlidere(); };
+bOrigo.onclick = () => { const o = origoValg(); ko.origo = ko.origo === o[0] ? o[1] : o[0]; sætSlidere(); };
+document.querySelectorAll("[data-p]").forEach(k => k.onclick = () => preset(k.dataset.p));
+cLed.onchange = tegn;
+preset("bord"); requestAnimationFrame(trin);
+</script>
+</body>
+</html>

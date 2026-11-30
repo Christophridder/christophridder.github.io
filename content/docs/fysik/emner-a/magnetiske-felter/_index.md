@@ -1,7 +1,11 @@
 ---
-title: "Magnetisk felt"
-weight: 10
+title: "Magnetiske felter"
+weight: 7
+bookCollapseSection: true
+aliases:
+  - /docs/fysik/emner-a/elektriske-og-magnetiske-felter/magnetisk-felt/
 ---
+
 
 **Niveau: Fysik A** · **Emne: Magnetiske felter** · **Eksperiment: strømvægt (Laplace)**
 
@@ -38,7 +42,7 @@ løber uden for magneten fra nordpol mod sydpol og viser feltets retning. Mellem
 polerne på en hesteskomagnet er feltet næsten **homogent** – lige stort og
 ensrettet.
 
-To ting, eleverne skal holde fast i:
+To ting, du skal holde fast i:
 - Feltet har en **retning** (det er en vektor).
 - Magnetkraften virker kun på **bevægede** ladninger og på **strøm** – ikke på en
   ladning, der ligger stille.
@@ -102,8 +106,8 @@ Solen fanges i Jordens magnetfelt og spiraler ned mod polerne.
    felt med $B = 0{,}30$ T. Bestem kraften på lederen, og angiv dens retning med
    højrehåndsreglen, hvis strømmen går mod højre og feltet ind i papiret.
 2. En elektron flyver vinkelret ind i et felt $B = 0{,}020$ T med farten
-   $v = 5{,}9 \cdot 10^{6}$ m/s (samme fart som efter $100$ V-accelerationen fra
-   feltforløbet). Bestem radius i dens cirkelbane.
+   $v = 5{,}9 \cdot 10^{6}$ m/s (samme fart som efter $100$ V-accelerationen på siden om
+   [elektriske felter]({{< relref "/docs/fysik/emner-a/elektriske-felter" >}})). Bestem radius i dens cirkelbane.
 3. **Kombineret – ladet partikel i Jordens magnetfelt.** I Van Allen-bælterne
    omkring Jorden – samme rumområde, som satellitter passerer – fanges ladede
    partikler i Jordens magnetfelt. En proton bevæger sig vinkelret på et felt
@@ -121,7 +125,7 @@ Solen fanges i Jordens magnetfelt og spiraler ned mod polerne.
 > Opg. 2: $r = \dfrac{9{,}11 \cdot 10^{-31} \cdot 5{,}9 \cdot 10^{6}}{1{,}602 \cdot 10^{-19} \cdot 0{,}020} \approx 1{,}7 \cdot 10^{-3}$ m (ca. 1,7 mm).
 > Opg. 3: $r \approx 2{,}1 \cdot 10^{2}$ m, og $T = \dfrac{2\pi m}{qB} \approx 1{,}3 \cdot 10^{-3}$ s (uafhængig af $v$, da $v$ går ud).
 
-## Det skal I kunne efter forløbet
+## Det skal du kunne efter forløbet
 
 - Beskrive et magnetfelt og dets retning, og kende enheden tesla.
 - Bruge $F = B \cdot I \cdot L$ for en strømførende leder og finde retningen med
@@ -130,3 +134,9 @@ Solen fanges i Jordens magnetfelt og spiraler ned mod polerne.
 - Forklare, at en ladning vinkelret på et felt løber i en cirkel, og bruge
   $r = m v / (q B)$.
 - Bestemme $B$ eksperimentelt med strømvægten.
+
+## Sider om magnetiske felter
+
+| Side | Indhold |
+|---|---|
+| [Induktion]({{< relref "induktion" >}}) | Magnetisk flux, Faradays induktionslov, Lenz' lov, generatoren og regenerativ bremsning |

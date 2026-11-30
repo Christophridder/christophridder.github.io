@@ -1,6 +1,8 @@
 ---
 title: "Induktion"
-weight: 12
+weight: 1
+aliases:
+  - /docs/fysik/emner-a/elektriske-og-magnetiske-felter/induktion/
 ---
 
 **Niveau: Fysik A** · **Emne: Elektromagnetisk induktion** · **Eksperiment: magnet gennem spole**
@@ -123,7 +125,7 @@ spørgsmål.
 > Opg. 3: $\Delta\Phi = 0{,}60 \cdot 0{,}010 = 6{,}0 \cdot 10^{-3}$ Wb;
 > $\Delta t = \dfrac{N \cdot \Delta\Phi}{\varepsilon} = \dfrac{80 \cdot 6{,}0 \cdot 10^{-3}}{12} = 0{,}040$ s.
 
-## Det skal I kunne efter forløbet
+## Det skal du kunne efter forløbet
 
 - Bestemme magnetisk flux $\Phi = B \cdot A$ og kende enheden weber.
 - Bruge Faradays induktionslov $\varepsilon = -N \cdot \Delta\Phi / \Delta t$.

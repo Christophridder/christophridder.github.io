@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elektronvolt – Fysik B</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: transparent; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #1e293b; }
+#ev { background: #f1f5f9; border-radius: 14px; overflow: hidden; max-width: 1000px; margin: 0 auto; box-shadow: 0 4px 24px rgba(0,0,0,0.13); }
+.ev-head { background: linear-gradient(120deg, #1e3a8a 0%, #2563eb 100%); padding: 12px 20px; color: white; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.ev-head h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.5px; }
+.ev-head p { font-size: 0.78rem; opacity: 0.8; flex: 1; min-width: 200px; }
+.ev-head a { color: white; font-size: 0.75rem; opacity: 0.85; }
+.body { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+@media (max-width: 680px) { .body { grid-template-columns: 1fr; } }
+canvas { display: block; width: 100%; height: auto; aspect-ratio: 1.45 / 1; background: white; }
+.panel { background: white; border-left: 1px solid #e2e8f0; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.lbl { font-size: 0.7rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: .05em; }
+.valg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.valg button { border: 1.5px solid #cbd5e1; background: white; border-radius: 8px; padding: 6px 9px;
+  font-size: 0.82rem; cursor: pointer; font-family: inherit; color: #1e293b; }
+.valg button:hover { border-color: #2563eb; }
+.valg button[aria-pressed="true"] { border-color: #2563eb; background: #eff6ff; font-weight: 700; }
+input[type=range] { width: 100%; accent-color: #2563eb; }
+.grp label { display: flex; justify-content: space-between; font-size: 0.74rem; font-weight: 700; color: #475569; }
+.grp label span { color: #1e40af; }
+.read { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.card { background: #f1f5f9; border-radius: 8px; padding: 6px 8px; }
+.card .k { font-size: 0.66rem; color: #64748b; font-weight: 700; }
+.card .v { font-size: 0.95rem; font-weight: 700; color: #0f172a; font-variant-numeric: tabular-nums; }
+.card.bred { grid-column: 1 / -1; }
+.knap { border: none; background: #2563eb; color: white; border-radius: 8px; padding: 8px; font-size: 0.85rem; font-weight: 700; cursor: pointer; font-family: inherit; }
+.knap:hover { background: #1d4ed8; }
+.note { font-size: 0.74rem; line-height: 1.4; color: #475569; padding: 8px 12px 10px; }
+.adv { color: #b45309; font-weight: 700; }
+</style>
+</head>
+<body>
+<div id="ev">
+  <div class="ev-head">
+    <h1>Elektronvolt</h1>
+    <p>En ladet partikel accelereres gennem en spændingsforskel U. Den energi, den får, er E = e · U.</p>
+    <a href="elektronvolt.html" target="_blank" rel="noopener">Åbn i fuld skærm ↗</a>
+  </div>
+  <div class="body">
+    <canvas id="c" width="725" height="500" aria-label="Animation af en partikel der accelereres mellem to plader"></canvas>
+    <div class="panel">
+      <div class="lbl">Vælg partikel</div>
+      <div class="valg">
+        <button id="bE" aria-pressed="true">Elektron</button>
+        <button id="bP" aria-pressed="false">Proton</button>
+      </div>
+      <div class="grp">
+        <label for="sU">Spændingsforskel U <span id="vU"></span></label>
+        <input type="range" id="sU" min="0" max="3" step="0.01" value="0">
+      </div>
+      <button class="knap" id="bStart">▶ Send partiklen af sted</button>
+      <div class="read">
+        <div class="card"><div class="k">Energi i eV</div><div class="v" id="rEeV"></div></div>
+        <div class="card"><div class="k">Energi i J</div><div class="v" id="rEJ"></div></div>
+        <div class="card"><div class="k">Fart</div><div class="v" id="rV"></div></div>
+        <div class="card"><div class="k">v / c</div><div class="v" id="rB"></div></div>
+        <div class="card bred"><div class="k">Udregning</div><div class="v" id="rCalc" style="font-size:0.82rem"></div></div>
+      </div>
+      <div id="adv" class="note adv"></div>
+    </div>
+  </div>
+  <div class="note">Farten er regnet med E = ½·m·v². Partiklen starter i hvile. Animationen er langsom – den rigtige partikel er igennem på en brøkdel af et mikrosekund.
+  Energibjælken under pladerne viser, at partiklen får energi i takt med, hvor stor en del af spændingsforskellen den har gennemløbet.</div>
+</div>
+<script>
+const e = 1.602176634e-19, c = 299792458;
+const P = { elektron: { m: 9.1093837015e-31, navn: "elektron", farve: "#2563eb", tegn: "−" },
+            proton:   { m: 1.67262192369e-27, navn: "proton",   farve: "#dc2626", tegn: "+" } };
+let part = P.elektron, U = 1, x = 0, kører = false, sidst = 0;
+
+const cv = document.getElementById("c"), g = cv.getContext("2d");
+const W = cv.width, H = cv.height, xa = 120, xb = W - 120, yM = 190;
+
+function dk(tal, n = 3) {           // dansk talformat med 10-potens
+  if (tal === 0) return "0";
+  const ek = Math.floor(Math.log10(Math.abs(tal)));
+  if (ek >= -2 && ek < 6) return tal.toLocaleString("da-DK", { maximumSignificantDigits: n });
+  const sup = String(ek).replace(/-/g, "⁻").replace(/\d/g, d => "⁰¹²³⁴⁵⁶⁷⁸⁹"[d]);
+  return (tal / 10 ** ek).toLocaleString("da-DK", { maximumSignificantDigits: n }) + "·10" + sup;
+}
+
+function opdater() {
+  U = Math.round(10 ** parseFloat(sU.value) * 100) / 100;
+  if (U >= 10) U = Math.round(U);
+  vU.textContent = dk(U) + " V";
+  const E = e * U, v = Math.sqrt(2 * E / part.m);
+  rEeV.textContent = dk(U) + " eV";
+  rEJ.textContent = dk(E) + " J";
+  rV.textContent = dk(v) + " m/s";
+  rB.textContent = dk(v / c, 2);
+  rCalc.textContent = `E = e·U = 1,602·10⁻¹⁹ C · ${dk(U)} V = ${dk(E)} J = ${dk(U)} eV`;
+  adv.textContent = v / c > 0.1 ? "Over 10 % af lysets fart: her begynder E = ½·m·v² at blive upræcis (relativitet)." : "";
+  tegn();
+}
+
+function pil(x1, y1, x2, y2, farve) {
+  g.strokeStyle = g.fillStyle = farve; g.lineWidth = 2;
+  g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.stroke();
+  const a = Math.atan2(y2 - y1, x2 - x1);
+  g.beginPath(); g.moveTo(x2, y2);
+  g.lineTo(x2 - 10 * Math.cos(a - 0.4), y2 - 10 * Math.sin(a - 0.4));
+  g.lineTo(x2 - 10 * Math.cos(a + 0.4), y2 - 10 * Math.sin(a + 0.4)); g.fill();
+}
+
+function tegn() {
+  g.clearRect(0, 0, W, H);
+  const erE = part === P.elektron;
+  // Pladerne: elektronen starter ved minus og løber mod plus, protonen omvendt
+  const venstre = erE ? "−" : "+", højre = erE ? "+" : "−";
+  for (const [px, tegnet] of [[xa, venstre], [xb, højre]]) {
+    g.fillStyle = tegnet === "+" ? "#fecaca" : "#bfdbfe";
+    g.fillRect(px - 9, 50, 18, 280);
+    g.fillStyle = tegnet === "+" ? "#b91c1c" : "#1d4ed8";
+    g.font = "bold 26px system-ui"; g.textAlign = "center";
+    g.fillText(tegnet, px, 40);
+    g.fillStyle = "white"; g.fillRect(px - 9, yM - 12, 18, 24);   // hul i pladen
+  }
+  // Feltlinjer (fra + mod −)
+  for (let y = 75; y <= 310; y += 47) {
+    if (Math.abs(y - yM) < 20) continue;
+    erE ? pil(xb - 20, y, xa + 20, y, "#cbd5e1") : pil(xa + 20, y, xb - 20, y, "#cbd5e1");
+  }
+  g.fillStyle = "#64748b"; g.font = "13px system-ui"; g.textAlign = "center";
+  g.fillText("E-felt", (xa + xb) / 2, 66);
+  // Spændingsmåler
+  g.strokeStyle = "#94a3b8"; g.lineWidth = 1.5;
+  g.beginPath(); g.moveTo(xa, 330); g.lineTo(xa, 360); g.lineTo(xb, 360); g.lineTo(xb, 330); g.stroke();
+  g.fillStyle = "white"; g.fillRect((xa + xb) / 2 - 60, 345, 120, 30);
+  g.strokeRect((xa + xb) / 2 - 60, 345, 120, 30);
+  g.fillStyle = "#0f172a"; g.font = "bold 15px system-ui";
+  g.fillText("U = " + dk(U) + " V", (xa + xb) / 2, 366);
+  // Partiklen
+  const px = xa + x * (xb - xa);
+  if (kører || x > 0) { g.strokeStyle = part.farve + "55"; g.lineWidth = 3; g.beginPath(); g.moveTo(xa, yM); g.lineTo(px, yM); g.stroke(); }
+  g.fillStyle = part.farve; g.beginPath(); g.arc(px, yM, 13, 0, 2 * Math.PI); g.fill();
+  g.fillStyle = "white"; g.font = "bold 16px system-ui"; g.fillText(part.tegn, px, yM + 6);
+  // Energibjælke
+  const by = 410, bw = xb - xa;
+  g.fillStyle = "#e2e8f0"; g.fillRect(xa, by, bw, 26);
+  g.fillStyle = "#f59e0b"; g.fillRect(xa, by, bw * x, 26);
+  g.fillStyle = "#0f172a"; g.font = "14px system-ui"; g.textAlign = "left";
+  g.fillText("Optaget energi: " + dk(U * x) + " eV", xa, by + 50);
+  g.textAlign = "right";
+  g.fillText("v = " + dk(Math.sqrt(2 * e * U * x / part.m)) + " m/s", xb, by + 50);
+}
+
+function trin(t) {
+  if (!kører) return;
+  const dt = (t - sidst) / 1000; sidst = t;
+  // Konstant acceleration: x = ½·a·t², vist i slowmotion så turen tager 1,8 s
+  tid += dt; x = Math.min(1, (tid / 1.8) ** 2);
+  tegn();
+  if (x < 1) requestAnimationFrame(trin); else kører = false;
+}
+let tid = 0;
+bStart.onclick = () => { x = 0; tid = 0; kører = true; sidst = performance.now(); requestAnimationFrame(trin); };
+function vælg(p) { part = p; bE.setAttribute("aria-pressed", p === P.elektron); bP.setAttribute("aria-pressed", p === P.proton); x = 0; kører = false; opdater(); }
+bE.onclick = () => vælg(P.elektron); bP.onclick = () => vælg(P.proton);
+sU.oninput = () => { x = 0; kører = false; opdater(); };
+opdater();
+</script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exoplanet foran en stjerne – Fysik B</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: transparent; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #1e293b; }
+.sim { background: #f1f5f9; border-radius: 14px; overflow: hidden; max-width: 1000px; margin: 0 auto; box-shadow: 0 4px 24px rgba(0,0,0,0.13); }
+.head { background: linear-gradient(120deg, #1e3a8a 0%, #2563eb 100%); padding: 12px 20px; color: white; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.head h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.5px; }
+.head p { font-size: 0.78rem; opacity: 0.8; flex: 1; min-width: 200px; }
+.head a { color: white; font-size: 0.75rem; opacity: 0.85; }
+.body { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+@media (max-width: 680px) { .body { grid-template-columns: 1fr; } }
+canvas { display: block; width: 100%; height: auto; background: white; }
+.panel { background: white; border-left: 1px solid #e2e8f0; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.lbl { font-size: 0.7rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: .05em; }
+input[type=range] { width: 100%; accent-color: #2563eb; }
+.grp label { display: flex; justify-content: space-between; font-size: 0.74rem; font-weight: 700; color: #475569; }
+.grp label span { color: #1e40af; }
+.read { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.card { background: #f1f5f9; border-radius: 8px; padding: 6px 8px; }
+.card .k { font-size: 0.66rem; color: #64748b; font-weight: 700; }
+.card .v { font-size: 0.95rem; font-weight: 700; color: #0f172a; font-variant-numeric: tabular-nums; }
+.card.bred { grid-column: 1 / -1; }
+.knapper { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.knap { border: none; background: #2563eb; color: white; border-radius: 8px; padding: 8px; font-size: 0.84rem; font-weight: 700; cursor: pointer; font-family: inherit; }
+.knap:hover { background: #1d4ed8; }
+.knap.graa { background: #64748b; } .knap.graa:hover { background: #475569; }
+.knap[aria-pressed="true"] { background: #f59e0b; }
+.chk { font-size: 0.8rem; display: flex; gap: 6px; align-items: center; }
+.note { font-size: 0.74rem; line-height: 1.4; color: #475569; padding: 8px 12px 10px; }
+</style>
+</head>
+<body>
+<div class="sim">
+  <div class="head">
+    <h1>En exoplanet passerer foran sin stjerne</h1>
+    <p>Når planeten står foran stjernen, går lidt af stjernelyset gennem planetens atmosfære. Stofferne dér absorberer bestemte bølgelængder.</p>
+    <a href="transit-spektrum.html" target="_blank" rel="noopener">Åbn i fuld skærm ↗</a>
+  </div>
+  <div class="body">
+    <canvas id="c" width="725" height="560" aria-label="Planet passerer stjerne, lyskurve og spektrum"></canvas>
+    <div class="panel">
+      <div class="lbl">Planetens atmosfære indeholder</div>
+      <label class="chk"><input type="checkbox" id="gNa" checked> Natrium (Na)</label>
+      <label class="chk"><input type="checkbox" id="gK"> Kalium (K)</label>
+      <label class="chk"><input type="checkbox" id="gH"> Hydrogen (H)</label>
+      <label class="chk"><input type="checkbox" id="gHe"> Helium (He)</label>
+      <div class="knapper">
+        <button class="knap" id="bPause">⏸ Pause</button>
+        <button class="knap graa" id="bGæt">🔍 Gæt stoffet</button>
+      </div>
+      <div class="grp"><label for="sT">Planetens position <span id="vT"></span></label>
+        <input type="range" id="sT" min="0" max="1" step="0.001" value="0"></div>
+      <div class="read">
+        <div class="card"><div class="k">Lysstyrke</div><div class="v" id="rL"></div></div>
+        <div class="card"><div class="k">Planet foran stjernen</div><div class="v" id="rF"></div></div>
+        <div class="card bred"><div class="k">Linjer fra atmosfæren</div><div class="v" id="rLin" style="font-size:0.8rem"></div></div>
+      </div>
+      <div id="gaet" class="note" style="display:none; padding:4px 0"></div>
+    </div>
+  </div>
+  <div class="note"><b>Overdrevet!</b> I virkeligheden dæmper en planet stjernelyset med ca. 1 %, og linjerne fra atmosfæren ændrer lyset med under 0,1 %.
+  Teleskoper som James Webb kan alligevel måle det ved at sammenligne spektret under og uden for passagen. Sådan fandt man i 2002 natrium i atmosfæren på planeten HD 209458 b.</div>
+</div>
+<script>
+function lambdaFarve(nm) {            // omtrentlig farve for en bølgelængde i nm
+  let r = 0, g = 0, b = 0;
+  if (nm < 380) return "rgb(130,0,200)";
+  if (nm > 750) return "rgb(120,0,0)";
+  if (nm < 440) { r = -(nm - 440) / 60; b = 1; }
+  else if (nm < 490) { g = (nm - 440) / 50; b = 1; }
+  else if (nm < 510) { g = 1; b = -(nm - 510) / 20; }
+  else if (nm < 580) { r = (nm - 510) / 70; g = 1; }
+  else if (nm < 645) { r = 1; g = -(nm - 645) / 65; }
+  else { r = 1; }
+  let f = 1; if (nm < 420) f = 0.3 + 0.7 * (nm - 380) / 40; else if (nm > 700) f = 0.3 + 0.7 * (750 - nm) / 50;
+  return `rgb(${Math.round(255 * r * f)},${Math.round(255 * g * f)},${Math.round(255 * b * f)})`;
+}
+
+const cv = document.getElementById("c"), g = cv.getContext("2d"), W = cv.width, H = cv.height;
+const dk = (tal, n = 1) => tal.toLocaleString("da-DK", { minimumFractionDigits: n, maximumFractionDigits: n });
+// Stjernens egne absorptionslinjer (Fraunhoferlinjer): [nm, dybde]
+const stjerne = [[393.4,.8],[396.8,.8],[410.2,.35],[434.0,.45],[486.1,.55],[516.7,.3],[517.3,.35],[518.4,.35],[527.0,.25],[589.0,.5],[589.6,.45],[656.3,.6]];
+const gasser = {
+  gNa: { navn: "Na", linjer: [589.0, 589.6], farve: "#f59e0b" },
+  gK:  { navn: "K",  linjer: [766.5, 769.9], farve: "#a855f7" },
+  gH:  { navn: "H",  linjer: [434.0, 486.1, 656.3], farve: "#ef4444" },
+  gHe: { navn: "He", linjer: [587.6], farve: "#0ea5e9" },
+};
+const L1 = 380, L2 = 780, sx = 30, sw = W - 60;
+const lx = nm => sx + (nm - L1) / (L2 - L1) * sw;
+let t = 0, kører = true, sidst = null;
+const R = 92, cx0 = 160, cy0 = 125, rp = 15, ratm = 24, b = 0.25 * R;
+
+function geom() {
+  const x = -R - 70 + t * (2 * R + 140);
+  const d = Math.hypot(x, b);
+  const f = Math.max(0, Math.min(1, (R + ratm - d) / (2 * ratm)));   // hvor meget af atmosfæren er foran stjernen
+  const fp = Math.max(0, Math.min(1, (R + rp - d) / (2 * rp)));
+  return { x, f, fp };
+}
+const aktive = () => Object.entries(gasser).filter(([id]) => document.getElementById(id).checked).map(([, v]) => v);
+function atmDybde(nm, f) {
+  let s = 0;
+  for (const gs of aktive()) for (const l0 of gs.linjer) s += 0.75 * f * Math.exp(-((nm - l0) ** 2) / (2 * 0.9 ** 2));
+  return Math.min(0.95, s);
+}
+function stjDybde(nm) { let s = 0; for (const [l0, d] of stjerne) s += d * Math.exp(-((nm - l0) ** 2) / (2 * 0.55 ** 2)); return Math.min(0.95, s); }
+
+const kurve = [];
+function tegn() {
+  const { x, f, fp } = geom();
+  g.clearRect(0, 0, W, H);
+  g.fillStyle = "#0b1020"; g.fillRect(0, 0, 330, 245);
+  // Stjerne med randformørkelse
+  const grad = g.createRadialGradient(cx0, cy0, 0, cx0, cy0, R);
+  grad.addColorStop(0, "#fff7d6"); grad.addColorStop(0.7, "#ffd27a"); grad.addColorStop(1, "#f59e0b");
+  g.fillStyle = grad; g.beginPath(); g.arc(cx0, cy0, R, 0, 7); g.fill();
+  // Planet med atmosfære
+  const px = cx0 + x, py = cy0 + b;
+  const ak = aktive();
+  g.fillStyle = ak.length ? ak[0].farve + "66" : "#94a3b866";
+  g.beginPath(); g.arc(px, py, ratm, 0, 7); g.fill();
+  g.fillStyle = "#111827"; g.beginPath(); g.arc(px, py, rp, 0, 7); g.fill();
+  g.fillStyle = "#94a3b8"; g.font = "11px system-ui"; g.textAlign = "center";
+  g.fillText("atmosfære", px, py - ratm - 5);
+  g.fillStyle = "#e2e8f0"; g.textAlign = "left"; g.fillText("Vi ser her fra →", 10, 236);
+  // Lyskurve
+  const kx = 360, ky = 30, kw = W - kx - 25, kh = 170, L = 1 - 0.06 * fp;  // overdrevet dyk
+  g.strokeStyle = "#94a3b8"; g.lineWidth = 1; g.strokeRect(kx, ky, kw, kh);
+  g.fillStyle = "#475569"; g.font = "12px system-ui"; g.textAlign = "center";
+  g.fillText("Lysstyrke fra stjernen", kx + kw / 2, ky - 8); g.fillText("tid →", kx + kw / 2, ky + kh + 16);
+  const yL = v => ky + 20 + (1 - v) / 0.08 * (kh - 40);
+  g.strokeStyle = "#2563eb"; g.lineWidth = 2.5; g.beginPath();
+  for (let i = 0; i <= 200; i++) {
+    const tt = i / 200, xx = -R - 70 + tt * (2 * R + 140), d = Math.hypot(xx, b);
+    const ff = Math.max(0, Math.min(1, (R + rp - d) / (2 * rp)));
+    const X = kx + tt * kw, Y = yL(1 - 0.06 * ff); i ? g.lineTo(X, Y) : g.moveTo(X, Y);
+  }
+  g.stroke();
+  g.fillStyle = "#dc2626"; g.beginPath(); g.arc(kx + t * kw, yL(L), 5, 0, 7); g.fill();
+  // Observeret spektrum
+  const sy = 285, sh = 50;
+  g.fillStyle = "#0f172a"; g.font = "bold 13px system-ui"; g.textAlign = "left";
+  g.fillText("Spektret vi måler", sx, sy - 10);
+  for (let X = 0; X < sw; X++) {
+    const nm = L1 + X / sw * (L2 - L1), I = (1 - stjDybde(nm)) * (1 - atmDybde(nm, f));
+    g.globalAlpha = 1; g.fillStyle = "#000"; g.fillRect(sx + X, sy, 1, sh);
+    g.globalAlpha = I; g.fillStyle = lambdaFarve(nm); g.fillRect(sx + X, sy, 1, sh);
+  }
+  g.globalAlpha = 1;
+  g.fillStyle = "#475569"; g.font = "11px system-ui"; g.textAlign = "center";
+  for (let nm = 400; nm <= 780; nm += 50) { g.fillRect(lx(nm), sy + sh, 1, 5); g.fillText(nm + " nm", lx(nm), sy + sh + 17); }
+  // Ekstra absorption = forskellen mellem under og uden for passagen
+  const ty = 395, th = 130;
+  g.fillStyle = "#0f172a"; g.font = "bold 13px system-ui"; g.textAlign = "left";
+  g.fillText("Ekstra absorption fra planetens atmosfære (spektrum under passage minus uden planet)", sx, ty - 10);
+  g.strokeStyle = "#cbd5e1"; g.strokeRect(sx, ty, sw, th);
+  g.strokeStyle = "#7c3aed"; g.lineWidth = 2; g.beginPath();
+  for (let X = 0; X <= sw; X++) {
+    const nm = L1 + X / sw * (L2 - L1), y = ty + th - 5 - atmDybde(nm, f) * (th - 25);
+    X ? g.lineTo(sx + X, y) : g.moveTo(sx + X, y);
+  }
+  g.stroke();
+  if (f > 0.05) {
+    g.font = "bold 12px system-ui"; g.textAlign = "center";
+    for (const gs of ak) {
+      const lm = gs.linjer.reduce((a, c) => a + c, 0) / gs.linjer.length;
+      if (gs.navn === "H") for (const l0 of gs.linjer) { g.fillStyle = gs.farve; g.fillText("H", lx(l0), ty + 14); }
+      else { g.fillStyle = gs.farve; g.fillText(gs.navn, lx(lm) + (gs.navn === "He" ? -10 : gs.navn === "Na" ? 10 : 0), ty + 14); }
+    }
+  }
+  // Aflæsninger
+  sT.value = t; vT.textContent = Math.round(t * 100) + " %";
+  rL.textContent = dk(100 * L) + " %"; rF.textContent = fp > 0 ? (fp >= 1 ? "Ja" : "Delvist") : "Nej";
+  rLin.textContent = f > 0.05 && ak.length ? ak.map(gs => gs.navn + ": " + gs.linjer.map(l => dk(l)).join(", ") + " nm").join(" · ") : "Ingen – planeten står ikke foran stjernen";
+}
+function trin(ts) {
+  if (sidst !== null && kører) { t += (ts - sidst) / 1000 / 9; if (t > 1) t = 0; }
+  sidst = ts; tegn(); requestAnimationFrame(trin);
+}
+bPause.onclick = () => { kører = !kører; bPause.textContent = kører ? "⏸ Pause" : "▶ Afspil"; };
+sT.oninput = () => { t = +sT.value; kører = false; bPause.textContent = "▶ Afspil"; };
+// Gæt-stoffet: vælg en tilfældig gas og skjul navnet
+bGæt.onclick = () => {
+  const ids = Object.keys(gasser), valgt = ids[Math.floor(Math.random() * ids.length)];
+  for (const id of ids) document.getElementById(id).checked = id === valgt;
+  document.querySelectorAll(".chk").forEach(e => e.style.visibility = "hidden");
+  rLin.parentElement.style.visibility = "hidden";
+  gaet.style.display = "block";
+  gaet.innerHTML = "Hvilket stof er i atmosfæren? Aflæs bølgelængderne og sammenlign med tabellen på siden. " +
+    ids.map(id => `<button class="knap graa" style="padding:3px 8px;margin:2px" data-id="${id}">${gasser[id].navn}</button>`).join("");
+  gaet.querySelectorAll("button").forEach(k => k.onclick = () => {
+    const ok = k.dataset.id === valgt;
+    gaet.innerHTML = (ok ? "✅ Rigtigt! " : "❌ Nej, det var ") + gasser[valgt].navn + ". Tryk på knappen igen for en ny planet.";
+    document.querySelectorAll(".chk").forEach(e => e.style.visibility = "visible");
+    rLin.parentElement.style.visibility = "visible";
+  });
+};
+requestAnimationFrame(trin);
+</script>
+</body>
+</html>

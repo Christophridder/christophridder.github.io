@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badevægt i elevator – Fysik B</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: transparent; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #1e293b; }
+.sim { background: #f1f5f9; border-radius: 14px; overflow: hidden; max-width: 1000px; margin: 0 auto; box-shadow: 0 4px 24px rgba(0,0,0,0.13); }
+.head { background: linear-gradient(120deg, #1e3a8a 0%, #2563eb 100%); padding: 12px 20px; color: white; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.head h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.5px; }
+.head p { font-size: 0.78rem; opacity: 0.8; flex: 1; min-width: 200px; }
+.head a { color: white; font-size: 0.75rem; opacity: 0.85; }
+.body { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+@media (max-width: 680px) { .body { grid-template-columns: 1fr; } }
+canvas { display: block; width: 100%; height: auto; background: white; }
+.panel { background: white; border-left: 1px solid #e2e8f0; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.lbl { font-size: 0.7rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: .05em; }
+input[type=range] { width: 100%; accent-color: #2563eb; }
+.grp label { display: flex; justify-content: space-between; font-size: 0.74rem; font-weight: 700; color: #475569; }
+.grp label span { color: #1e40af; }
+.read { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.card { background: #f1f5f9; border-radius: 8px; padding: 6px 8px; }
+.card .k { font-size: 0.66rem; color: #64748b; font-weight: 700; }
+.card .v { font-size: 0.95rem; font-weight: 700; color: #0f172a; font-variant-numeric: tabular-nums; }
+.card.bred { grid-column: 1 / -1; }
+.knapper { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.knap { border: none; background: #2563eb; color: white; border-radius: 8px; padding: 8px; font-size: 0.84rem; font-weight: 700; cursor: pointer; font-family: inherit; }
+.knap:hover { background: #1d4ed8; }
+.knap.graa { background: #64748b; } .knap.graa:hover { background: #475569; }
+.knap[aria-pressed="true"] { background: #f59e0b; }
+.chk { font-size: 0.8rem; display: flex; gap: 6px; align-items: center; }
+.note { font-size: 0.74rem; line-height: 1.4; color: #475569; padding: 8px 12px 10px; }
+</style>
+</head>
+<body>
+<div class="sim">
+  <div class="head">
+    <h1>Badevægt i en elevator</h1>
+    <p>Badevægten måler, hvor hårdt du trykker på den – ikke din masse. Hvad viser den, når elevatoren accelererer?</p>
+    <a href="badevaegt-elevator.html" target="_blank" rel="noopener">Åbn i fuld skærm ↗</a>
+  </div>
+  <div class="body">
+    <canvas id="c" width="725" height="480" aria-label="Person på badevægt i en elevator med kraftpile"></canvas>
+    <div class="panel">
+      <div class="grp"><label for="sM">Din masse m <span id="vM"></span></label>
+        <input type="range" id="sM" min="30" max="120" step="1" value="60"></div>
+      <div class="knapper">
+        <button class="knap" id="bOp">⬆ Kør op</button>
+        <button class="knap" id="bNed">⬇ Kør ned</button>
+      </div>
+      <div class="read">
+        <div class="card"><div class="k">Fase</div><div class="v" id="rFase"></div></div>
+        <div class="card"><div class="k">Acceleration (op = +)</div><div class="v" id="rA"></div></div>
+        <div class="card"><div class="k">Tyngdekraft m·g</div><div class="v" id="rFt"></div></div>
+        <div class="card"><div class="k">Normalkraft fra vægten</div><div class="v" id="rFN"></div></div>
+        <div class="card bred"><div class="k">Badevægten viser</div><div class="v" id="rVis" style="font-size:1.3rem"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="note">Newtons 2. lov med op som positiv retning: F_N − m·g = m·a, så F_N = m·(g + a).
+  Badevægten måler F_N og dividerer med 9,82 N/kg, så den viser kilogram. Når elevatoren står stille eller kører med konstant fart, er a = 0, og vægten viser din rigtige masse.</div>
+</div>
+<script>
+const cv = document.getElementById("c"), g = cv.getContext("2d"), W = cv.width, H = cv.height;
+const G = 9.82, A = 2.0, dk = (tal, n = 1) => tal.toLocaleString("da-DK", { minimumFractionDigits: n, maximumFractionDigits: n });
+let y = 0, v = 0, tur = null, tid = 0, sidst = null;     // y = højde i meter (0 = stue)
+// En tur på 4 etager (12 m): accelerér 1,5 s, konstant fart 2,5 s, brems 1,5 s
+function acc() {
+  if (!tur) return 0;
+  const s = tur === "op" ? 1 : -1;
+  if (tid < 1.5) return s * A; if (tid < 4) return 0; if (tid < 5.5) return -s * A; return 0;
+}
+function fase() {
+  if (!tur) return "Står stille";
+  if (tid < 1.5) return "Sætter i gang"; if (tid < 4) return "Konstant fart"; return "Bremser";
+}
+function pil(x, y1, y2, farve, tekst, højre) {
+  g.strokeStyle = g.fillStyle = farve; g.lineWidth = 5;
+  g.beginPath(); g.moveTo(x, y1); g.lineTo(x, y2); g.stroke();
+  const s = Math.sign(y2 - y1);
+  g.beginPath(); g.moveTo(x, y2 + 6 * s); g.lineTo(x - 9, y2 - 9 * s); g.lineTo(x + 9, y2 - 9 * s); g.fill();
+  g.font = "bold 13px system-ui"; g.textAlign = højre ? "left" : "right";
+  g.fillText(tekst, x + (højre ? 14 : -14), (y1 + y2) / 2);
+}
+function tegn() {
+  const m = +sM.value, a = acc(), FN = m * (G + a), vis = FN / G;
+  g.clearRect(0, 0, W, H);
+  // Skakt med etager (1 etage = 3 m, 40 px pr. m). Kameraet følger kabinen.
+  const PX = 40, x0 = 180, bred = 300, kab = 360, bund = H - 50;
+  g.fillStyle = "#e2e8f0"; g.fillRect(x0 - 20, 0, bred + 40, H);
+  g.fillStyle = "#64748b"; g.font = "12px system-ui"; g.textAlign = "right";
+  for (let e = 0; e <= 8; e++) { const ey = bund - (e * 3 - y) * PX; if (ey < -10 || ey > H + 10) continue; g.fillRect(x0 - 20, ey, 14, 2); g.fillText(e === 0 ? "stuen" : e + ". sal", x0 - 26, ey + 4); }
+  // Kabine
+  g.fillStyle = "#f8fafc"; g.strokeStyle = "#1e3a8a"; g.lineWidth = 4;
+  g.fillRect(x0, bund - kab, bred, kab); g.strokeRect(x0, bund - kab, bred, kab);
+  g.strokeStyle = "#475569"; g.lineWidth = 2; g.beginPath(); g.moveTo(x0 + bred / 2, bund - kab); g.lineTo(x0 + bred / 2, 0); g.stroke();
+  // Badevægt med display
+  const cx = x0 + bred / 2, vy = bund - 22;
+  g.fillStyle = "#cbd5e1"; g.fillRect(cx - 55, vy, 110, 18);
+  g.fillStyle = "#0f172a"; g.fillRect(cx - 32, vy + 3, 64, 13);
+  g.fillStyle = "#4ade80"; g.font = "bold 11px monospace"; g.textAlign = "center"; g.fillText(dk(vis) + " kg", cx, vy + 13);
+  // Person
+  const s = 0.8 + m / 300, fy = vy;
+  g.strokeStyle = g.fillStyle = "#334155"; g.lineWidth = 7 * s; g.lineCap = "round";
+  g.beginPath(); g.arc(cx, fy - 150 * s, 17 * s, 0, 7); g.fill();
+  g.beginPath(); g.moveTo(cx, fy - 132 * s); g.lineTo(cx, fy - 65 * s);
+  g.moveTo(cx, fy - 65 * s); g.lineTo(cx - 14, fy - 2); g.moveTo(cx, fy - 65 * s); g.lineTo(cx + 14, fy - 2);
+  g.moveTo(cx, fy - 120 * s); g.lineTo(cx - 25, fy - 80 * s); g.moveTo(cx, fy - 120 * s); g.lineTo(cx + 25, fy - 80 * s); g.stroke();
+  g.lineCap = "butt";
+  // Kraftpile (1 N = 0,12 px)
+  const k = 0.12, my = fy - 75 * s;
+  pil(cx - 50, my, my + m * G * k, "#7c3aed", "m·g = " + dk(m * G, 0) + " N", false);
+  pil(cx + 50, my, my - FN * k, "#16a34a", "F_N = " + dk(FN, 0) + " N", true);
+  // Accelerationspil ved siden af skakten
+  if (a !== 0) pil(x0 + bred + 70, 240, 240 - a * 25, "#dc2626", "a", true);
+  // Aflæsninger
+  vM.textContent = m + " kg"; rFase.textContent = fase();
+  rA.textContent = dk(a) + " m/s²"; rFt.textContent = dk(m * G, 0) + " N"; rFN.textContent = dk(FN, 0) + " N";
+  rVis.textContent = dk(vis) + " kg"; rVis.style.color = Math.abs(vis - m) < 0.05 ? "#0f172a" : (vis > m ? "#16a34a" : "#dc2626");
+}
+function trin(ts) {
+  if (sidst !== null && tur) {
+    const dt = Math.min(0.05, (ts - sidst) / 1000);
+    v += acc() * dt; y += v * dt; tid += dt;
+    if (tid >= 5.5) { tur = null; v = 0; y = Math.round(y / 3) * 3; }
+  }
+  sidst = ts; tegn(); requestAnimationFrame(trin);
+}
+function start(r) {
+  if (tur) return;
+  if (r === "op" && y > 8 * 3 - 12) r = "ned";      // ingen plads: kør ned i stedet
+  if (r === "ned" && y < 12) r = "op";
+  tur = r; tid = 0; v = 0;
+}
+bOp.onclick = () => start("op"); bNed.onclick = () => start("ned");
+sM.oninput = tegn;
+requestAnimationFrame(trin);
+</script>
+</body>
+</html>

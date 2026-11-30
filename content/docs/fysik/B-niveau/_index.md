@@ -26,7 +26,7 @@ Prøven har en **eksperimentel del (ca. 90 min.)** og en **individuel mundtlig d
 | 6 | ~4 % | Historisk fysik | Verdensbilledet | [Historisk fysik]({{< relref "/docs/fysik/C-Eksp/historisk-fysik" >}}) |
 | 7 | ~6 % | Nære astronomi og Jorden som planet | Verdensbilledet | [Jorden i solsystemet]({{< relref "/docs/fysik/C-Eksp/jorden-i-solsystemet" >}}) |
 | 8 | ~9 % | Elektriske kredsløb og sensorer | Elektriske kredsløb | Ohms lov · Ohms 2. lov · Karakteristikker · Resistivitet · Arduino |
-| 9 | ~8 % | [Kinematik i 1D]({{< relref "/docs/fysik/emner-b/mekanik" >}}) | Mekanik | Faldende kageforme · Moon Jump · Luftpudebane (konst. v og a) |
+| 9 | ~8 % | [Kinematik i 1D]({{< relref "/docs/fysik/emner-b/kinematik" >}}) | Mekanik | Faldende kageforme · Moon Jump · Luftpudebane (konst. v og a) |
 | 10 | ~10 % | [Kræfter og Newtons love]({{< relref "/docs/fysik/emner-b/kraefter" >}}) | Mekanik | Gnidning · Statisk gnidning · Atwoods faldmaskine · Smartpulley |
 | 11 | ~4 % | Energi i tyngdefeltet | Energi | Energibevarelse i tyngdefelt |
 | 12 | ~6 % | Tryk, opdrift og gasser | Mekanik / Energi | Archimedes' lov · Boyle-Mariotte · Gay-Lussac |

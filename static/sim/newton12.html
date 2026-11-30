@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newtons 1. og 2. lov – Fysik B</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: transparent; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #1e293b; }
+.sim { background: #f1f5f9; border-radius: 14px; overflow: hidden; max-width: 1000px; margin: 0 auto; box-shadow: 0 4px 24px rgba(0,0,0,0.13); }
+.head { background: linear-gradient(120deg, #1e3a8a 0%, #2563eb 100%); padding: 12px 20px; color: white; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.head h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.5px; }
+.head p { font-size: 0.78rem; opacity: 0.8; flex: 1; min-width: 200px; }
+.head a { color: white; font-size: 0.75rem; opacity: 0.85; }
+.body { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+@media (max-width: 680px) { .body { grid-template-columns: 1fr; } }
+canvas { display: block; width: 100%; height: auto; background: white; }
+.panel { background: white; border-left: 1px solid #e2e8f0; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.lbl { font-size: 0.7rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: .05em; }
+input[type=range] { width: 100%; accent-color: #2563eb; }
+.grp label { display: flex; justify-content: space-between; font-size: 0.74rem; font-weight: 700; color: #475569; }
+.grp label span { color: #1e40af; }
+.read { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.card { background: #f1f5f9; border-radius: 8px; padding: 6px 8px; }
+.card .k { font-size: 0.66rem; color: #64748b; font-weight: 700; }
+.card .v { font-size: 0.95rem; font-weight: 700; color: #0f172a; font-variant-numeric: tabular-nums; }
+.card.bred { grid-column: 1 / -1; }
+.knapper { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.knap { border: none; background: #2563eb; color: white; border-radius: 8px; padding: 8px; font-size: 0.84rem; font-weight: 700; cursor: pointer; font-family: inherit; }
+.knap:hover { background: #1d4ed8; }
+.knap.graa { background: #64748b; } .knap.graa:hover { background: #475569; }
+.knap[aria-pressed="true"] { background: #f59e0b; }
+.chk { font-size: 0.8rem; display: flex; gap: 6px; align-items: center; }
+.note { font-size: 0.74rem; line-height: 1.4; color: #475569; padding: 8px 12px 10px; }
+</style>
+</head>
+<body>
+<div class="sim">
+  <div class="head">
+    <h1>Newtons 1. og 2. lov</h1>
+    <p>Skub til vognen med en kraft. Slip kraften igen, og se hvad der sker med og uden gnidning.</p>
+    <a href="newton12.html" target="_blank" rel="noopener">Åbn i fuld skærm ↗</a>
+  </div>
+  <div class="body">
+    <canvas id="c" width="725" height="470" aria-label="Vogn der skubbes med en kraft, og graf over farten"></canvas>
+    <div class="panel">
+      <div class="grp"><label for="sF">Din kraft F <span id="vF"></span></label>
+        <input type="range" id="sF" min="0" max="60" step="1" value="20"></div>
+      <div class="grp"><label for="sM">Vognens masse m <span id="vM"></span></label>
+        <input type="range" id="sM" min="1" max="20" step="0.5" value="5"></div>
+      <label class="chk"><input type="checkbox" id="cG"> Gnidning (gnidningskraft 5 N)</label>
+      <div class="knapper">
+        <button class="knap" id="bSkub" aria-pressed="false">✋ Skub</button>
+        <button class="knap graa" id="bNul">↺ Forfra</button>
+      </div>
+      <div class="read">
+        <div class="card"><div class="k">Resulterende kraft</div><div class="v" id="rFres"></div></div>
+        <div class="card"><div class="k">Acceleration</div><div class="v" id="rA"></div></div>
+        <div class="card"><div class="k">Fart</div><div class="v" id="rV"></div></div>
+        <div class="card"><div class="k">Tid</div><div class="v" id="rT"></div></div>
+        <div class="card bred"><div class="k">Newtons 2. lov</div><div class="v" id="rN2" style="font-size:0.85rem"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="note"><b>Prøv:</b> Skub i nogle sekunder og slip. Uden gnidning kører vognen videre med konstant fart (1. lov).
+  Med gnidning bremser den. Prøv også at fordoble massen ved samme kraft: så halveres accelerationen (2. lov).</div>
+</div>
+<script>
+const cv = document.getElementById("c"), g = cv.getContext("2d"), W = cv.width;
+let x = 0, v = 0, t = 0, skubber = false, sidst = null, data = [];
+const PX = 60;  // pixel pr. meter
+const dk = (tal, n = 2) => tal.toLocaleString("da-DK", { minimumFractionDigits: n, maximumFractionDigits: n });
+
+function kræfter() {
+  const F = skubber ? +sF.value : 0, m = +sM.value;
+  let fg = 0;
+  if (cG.checked) {
+    if (Math.abs(v) > 1e-3) fg = -5 * Math.sign(v);
+    else fg = -Math.min(5, F);           // statisk: holder igen, men højst 5 N
+  }
+  return { F, m, fg, Fres: F + fg };
+}
+
+function pil(x1, y, x2, farve, tekst) {
+  if (Math.abs(x2 - x1) < 2) return;
+  g.strokeStyle = g.fillStyle = farve; g.lineWidth = 4;
+  g.beginPath(); g.moveTo(x1, y); g.lineTo(x2, y); g.stroke();
+  const s = Math.sign(x2 - x1);
+  g.beginPath(); g.moveTo(x2 + 6 * s, y); g.lineTo(x2 - 8 * s, y - 8); g.lineTo(x2 - 8 * s, y + 8); g.fill();
+  g.font = "bold 14px system-ui"; g.textAlign = "center"; g.fillText(tekst, (x1 + x2) / 2, y - 12);
+}
+
+function tegn() {
+  const { F, m, fg, Fres } = kræfter();
+  g.clearRect(0, 0, W, cv.height);
+  // Underlag der ruller forbi (kameraet følger vognen)
+  const yJ = 210;
+  g.fillStyle = cG.checked ? "#d6c3a5" : "#dbeafe"; g.fillRect(0, yJ, W, 18);
+  g.fillStyle = "#475569"; g.font = "11px system-ui"; g.textAlign = "center";
+  const start = Math.floor((x * PX - W / 2) / PX) - 1;
+  for (let i = start; i < start + W / PX + 3; i++) {
+    const sx = W / 2 + (i - x) * PX;
+    g.fillRect(sx, yJ, 2, 8); if (i % 5 === 0) g.fillText(i + " m", sx, yJ + 30);
+  }
+  // Vognen
+  const bx = W / 2, bw = 70 + m * 3, bh = 50 + m * 1.5;
+  g.fillStyle = "#1e3a8a"; g.fillRect(bx - bw / 2, yJ - bh - 12, bw, bh);
+  g.fillStyle = "white"; g.font = "bold 15px system-ui"; g.fillText(dk(m, 1) + " kg", bx, yJ - bh / 2 - 6);
+  g.fillStyle = "#0f172a";
+  for (const hx of [bx - bw / 3, bx + bw / 3]) { g.beginPath(); g.arc(hx, yJ - 8, 8, 0, 7); g.fill(); }
+  // Kraftpile (1 N = 5 px)
+  const yP = yJ - bh - 40;
+  if (F > 0) pil(bx - bw / 2 - 5 * F - 10, yJ - bh / 2 - 12, bx - bw / 2 - 10, "#16a34a", "F = " + F + " N");
+  if (fg !== 0) pil(bx, yJ + 54, bx + 5 * fg, "#b45309", "gnidning " + dk(Math.abs(fg), 0) + " N");
+  pil(bx, yP, bx + 5 * Fres, "#dc2626", "F_res = " + dk(Fres, 0) + " N");
+  if (Fres === 0) { g.fillStyle = "#dc2626"; g.font = "bold 14px system-ui"; g.fillText("F_res = 0 N", bx, yP - 12); }
+  // Graf v(t)
+  const gx = 60, gy = 300, gw = W - 90, gh = 140, tMax = Math.max(10, t), vMax = Math.max(4, ...data.map(d => d[1])) * 1.15;
+  g.strokeStyle = "#94a3b8"; g.lineWidth = 1;
+  g.strokeRect(gx, gy, gw, gh);
+  g.fillStyle = "#475569"; g.font = "12px system-ui"; g.textAlign = "right";
+  g.fillText(dk(vMax, 1), gx - 4, gy + 10); g.fillText("0", gx - 4, gy + gh);
+  g.textAlign = "center"; g.fillText("t / s", gx + gw / 2, gy + gh + 18);
+  g.fillText(dk(tMax, 0) + " s", gx + gw, gy + gh + 18);
+  g.save(); g.translate(gx - 30, gy + gh / 2); g.rotate(-Math.PI / 2); g.fillText("v / (m/s)", 0, 0); g.restore();
+  g.strokeStyle = "#2563eb"; g.lineWidth = 2.5; g.beginPath();
+  data.forEach(([ti, vi], i) => { const px = gx + ti / tMax * gw, py = gy + gh - vi / vMax * gh; i ? g.lineTo(px, py) : g.moveTo(px, py); });
+  g.stroke();
+  // Aflæsninger
+  vF.textContent = sF.value + " N"; vM.textContent = dk(+sM.value, 1) + " kg";
+  rFres.textContent = dk(Fres, 0) + " N"; rA.textContent = dk(Fres / m) + " m/s²";
+  rV.textContent = dk(v) + " m/s"; rT.textContent = dk(t, 1) + " s";
+  rN2.textContent = `a = F_res / m = ${dk(Fres, 0)} N / ${dk(m, 1)} kg = ${dk(Fres / m)} m/s²`;
+}
+
+function trin(ts) {
+  if (sidst !== null) {
+    const dt = Math.min(0.05, (ts - sidst) / 1000);
+    const { m, Fres } = kræfter();
+    const vNy = v + Fres / m * dt;
+    v = (cG.checked && !skubber && Math.sign(vNy) !== Math.sign(v)) ? 0 : vNy;  // gnidning stopper, men vender ikke
+    x += v * dt; t += dt;
+    if (!data.length || t - data[data.length - 1][0] > 0.05) data.push([t, v]);
+    if (t > 60) { data = data.filter(d => d[0] > t - 60); }
+  }
+  sidst = ts; tegn(); requestAnimationFrame(trin);
+}
+const sæt = s => { skubber = s; bSkub.setAttribute("aria-pressed", s); bSkub.textContent = s ? "✋ Slip" : "✋ Skub"; };
+bSkub.onclick = () => sæt(!skubber);
+bNul.onclick = () => { x = v = t = 0; data = []; sæt(false); };
+requestAnimationFrame(trin);
+</script>
+</body>
+</html>

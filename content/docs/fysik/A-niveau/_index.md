@@ -24,10 +24,10 @@ kvantefysikkens manglende dele som elektronvolt og opgaver med planckkonstanten 
 | 6 | – | 0 | *Udgår:* harmonisk svingning er dækket i blok 1 (Hookes lov + dæmpet svingning) | – | – |
 | 7 | 30–32 | 3 | **Supplerende:** [speciel relativitetsteori]({{< relref "/docs/fysik/emner-a/relativitetsteori" >}}) | Teori | — |
 | 8 | 33–35 | 3 | **Kvantefysik:** [foton, impuls og dualitet]({{< relref "/docs/fysik/emner-a/kvantefysik" >}}) | Teori + Eksp. | Bestem h med LED'er |
-| 9 | 36–40 | 5 | [Elektrisk felt: Coulombs lov, feltlinjer, kuglesymmetrisk og homogent felt, ladede partikler i E-felt]({{< relref "/docs/fysik/emner-a/elektriske-og-magnetiske-felter" >}}) | Teori + Demo | Pladekondensator (demo) |
-| 10 | 41–45 | 5 | [Magnetisk felt – kraft på leder (Laplace)]({{< relref "/docs/fysik/emner-a/elektriske-og-magnetiske-felter" >}}) | Teori + Eksp. | Strømvægt / Laplaces lov |
-| 11 | 46–48 | 3 | [Ladede partikler i B-felter]({{< relref "/docs/fysik/emner-a/elektriske-og-magnetiske-felter" >}}) | Teori + Eksp. | e/m-bestemmelse (hvis udstyr) |
-| 12 | 49–52 | 4 | [Induktion – Faradays induktionslov]({{< relref "/docs/fysik/emner-a/elektriske-og-magnetiske-felter" >}}) | Teori + Eksp. | Magnet gennem spole |
+| 9 | 36–40 | 5 | [Elektrisk felt: Coulombs lov, feltlinjer, kuglesymmetrisk og homogent felt, ladede partikler i E-felt]({{< relref "/docs/fysik/emner-a/elektriske-felter" >}}) | Teori + Demo | Pladekondensator (demo) |
+| 10 | 41–45 | 5 | [Magnetisk felt – kraft på leder (Laplace)]({{< relref "/docs/fysik/emner-a/magnetiske-felter" >}}) | Teori + Eksp. | Strømvægt / Laplaces lov |
+| 11 | 46–48 | 3 | [Ladede partikler i B-felter]({{< relref "/docs/fysik/emner-a/magnetiske-felter" >}}) | Teori + Eksp. | e/m-bestemmelse (hvis udstyr) |
+| 12 | 49–52 | 4 | [Induktion – Faradays induktionslov]({{< relref "/docs/fysik/emner-a/magnetiske-felter/induktion" >}}) | Teori + Eksp. | Magnet gennem spole |
 | 13 | 53–61 | 9 | **21. århundrede:** [Elbilens fysik]({{< relref "/docs/fysik/emner-a/elbilens-fysik" >}}) | Teori + Eksp. + Sim. | Batteri (R_i), motorens nyttevirkning |
 | 14 | 62–66 | 5 | Repetition + eksamenstræning | Eksp. + opgaver | Prøvelignende forsøg |
 

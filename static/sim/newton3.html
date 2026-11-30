@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newtons 3. lov – Fysik B</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: transparent; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #1e293b; }
+.sim { background: #f1f5f9; border-radius: 14px; overflow: hidden; max-width: 1000px; margin: 0 auto; box-shadow: 0 4px 24px rgba(0,0,0,0.13); }
+.head { background: linear-gradient(120deg, #1e3a8a 0%, #2563eb 100%); padding: 12px 20px; color: white; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.head h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.5px; }
+.head p { font-size: 0.78rem; opacity: 0.8; flex: 1; min-width: 200px; }
+.head a { color: white; font-size: 0.75rem; opacity: 0.85; }
+.body { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+@media (max-width: 680px) { .body { grid-template-columns: 1fr; } }
+canvas { display: block; width: 100%; height: auto; background: white; }
+.panel { background: white; border-left: 1px solid #e2e8f0; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.lbl { font-size: 0.7rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: .05em; }
+input[type=range] { width: 100%; accent-color: #2563eb; }
+.grp label { display: flex; justify-content: space-between; font-size: 0.74rem; font-weight: 700; color: #475569; }
+.grp label span { color: #1e40af; }
+.read { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.card { background: #f1f5f9; border-radius: 8px; padding: 6px 8px; }
+.card .k { font-size: 0.66rem; color: #64748b; font-weight: 700; }
+.card .v { font-size: 0.95rem; font-weight: 700; color: #0f172a; font-variant-numeric: tabular-nums; }
+.card.bred { grid-column: 1 / -1; }
+.knapper { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.knap { border: none; background: #2563eb; color: white; border-radius: 8px; padding: 8px; font-size: 0.84rem; font-weight: 700; cursor: pointer; font-family: inherit; }
+.knap:hover { background: #1d4ed8; }
+.knap.graa { background: #64748b; } .knap.graa:hover { background: #475569; }
+.knap[aria-pressed="true"] { background: #f59e0b; }
+.chk { font-size: 0.8rem; display: flex; gap: 6px; align-items: center; }
+.note { font-size: 0.74rem; line-height: 1.4; color: #475569; padding: 8px 12px 10px; }
+</style>
+</head>
+<body>
+<div class="sim">
+  <div class="head">
+    <h1>Newtons 3. lov: to skøjteløbere skubber fra hinanden</h1>
+    <p>A skubber på B. Samtidig skubber B lige så hårdt tilbage på A – uanset hvem der er tungest.</p>
+    <a href="newton3.html" target="_blank" rel="noopener">Åbn i fuld skærm ↗</a>
+  </div>
+  <div class="body">
+    <canvas id="c" width="725" height="400" aria-label="To skøjteløbere der skubber fra hinanden"></canvas>
+    <div class="panel">
+      <div class="grp"><label for="sA">Masse af A (blå) <span id="vA"></span></label>
+        <input type="range" id="sA" min="20" max="100" step="5" value="40"></div>
+      <div class="grp"><label for="sB">Masse af B (rød) <span id="vB"></span></label>
+        <input type="range" id="sB" min="20" max="100" step="5" value="80"></div>
+      <div class="grp"><label for="sF">Kraft under skubbet <span id="vF"></span></label>
+        <input type="range" id="sF" min="50" max="400" step="10" value="200"></div>
+      <div class="knapper">
+        <button class="knap" id="bSkub">🤲 Skub (0,50 s)</button>
+        <button class="knap graa" id="bNul">↺ Forfra</button>
+      </div>
+      <div class="read">
+        <div class="card"><div class="k">Kraft på A fra B</div><div class="v" id="rFA"></div></div>
+        <div class="card"><div class="k">Kraft på B fra A</div><div class="v" id="rFB"></div></div>
+        <div class="card"><div class="k">a for A</div><div class="v" id="raA"></div></div>
+        <div class="card"><div class="k">a for B</div><div class="v" id="raB"></div></div>
+        <div class="card"><div class="k">Slutfart A</div><div class="v" id="rvA"></div></div>
+        <div class="card"><div class="k">Slutfart B</div><div class="v" id="rvB"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="note">Kræfterne er <b>lige store og modsat rettede</b>, og de virker på <b>hver sit legeme</b>. Den letteste får størst acceleration, fordi a = F / m.
+  Isen er glat, så vi ser bort fra gnidning.</div>
+</div>
+<script>
+const cv = document.getElementById("c"), g = cv.getContext("2d"), W = cv.width, H = cv.height;
+const dk = (tal, n = 2) => tal.toLocaleString("da-DK", { minimumFractionDigits: n, maximumFractionDigits: n });
+const T = 0.5, PX = 40;
+let xA = -1.2, xB = 1.2, vA = 0, vB = 0, tid = -1, sidst = null;
+
+function person(x, m, farve, navn, venstre) {
+  const sx = W / 2 + x * PX, yF = 250, s = 0.75 + m / 200;
+  g.strokeStyle = g.fillStyle = farve; g.lineWidth = 6 * s; g.lineCap = "round";
+  g.beginPath(); g.arc(sx, yF - 120 * s, 14 * s, 0, 7); g.fill();               // hoved
+  g.beginPath(); g.moveTo(sx, yF - 105 * s); g.lineTo(sx, yF - 50 * s); g.stroke(); // krop
+  g.beginPath(); g.moveTo(sx, yF - 50 * s); g.lineTo(sx - 15 * s, yF - 8); g.moveTo(sx, yF - 50 * s); g.lineTo(sx + 15 * s, yF - 8); g.stroke();
+  const arm = venstre ? 1 : -1, l = Math.min(60, (xB - xA) * PX / 2);   // armene når hinanden, når de står tæt
+  g.beginPath(); g.moveTo(sx, yF - 92 * s); g.lineTo(sx + arm * l, yF - 85 * s); g.stroke();
+  g.lineWidth = 3; g.beginPath(); g.moveTo(sx - 24, yF - 2); g.lineTo(sx + 24, yF - 2); g.stroke();  // skøjter
+  g.font = "bold 14px system-ui"; g.textAlign = "center";
+  g.fillText(navn + ", " + m + " kg", sx, yF + 26);
+}
+function pil(x1, y, x2, farve, tekst) {
+  g.strokeStyle = g.fillStyle = farve; g.lineWidth = 5; g.lineCap = "butt";
+  g.beginPath(); g.moveTo(x1, y); g.lineTo(x2, y); g.stroke();
+  const s = Math.sign(x2 - x1);
+  g.beginPath(); g.moveTo(x2 + 6 * s, y); g.lineTo(x2 - 9 * s, y - 9); g.lineTo(x2 - 9 * s, y + 9); g.fill();
+  g.font = "bold 13px system-ui"; g.textAlign = "center"; g.fillText(tekst, (x1 + x2) / 2, y - 12);
+}
+function tegn() {
+  const mA = +sA.value, mB = +sB.value, F = +sF.value, skubber = tid >= 0 && tid < T;
+  g.clearRect(0, 0, W, H);
+  g.fillStyle = "#e0f2fe"; g.fillRect(0, 248, W, 30);
+  person(xA, mA, "#2563eb", "A", true);
+  person(xB, mB, "#dc2626", "B", false);
+  if (skubber) {
+    const L = F * 0.35;
+    pil(W / 2 + xA * PX, 80, W / 2 + xA * PX - L, "#2563eb", "på A fra B: " + F + " N");
+    pil(W / 2 + xB * PX, 80, W / 2 + xB * PX + L, "#dc2626", "på B fra A: " + F + " N");
+  }
+  // Fartpile under isen
+  g.fillStyle = "#475569"; g.font = "12px system-ui"; g.textAlign = "center";
+  if ((xB - xA) * PX > 170 && Math.abs(vA) > 0.01) g.fillText("← " + dk(Math.abs(vA)) + " m/s", W / 2 + xA * PX, 320);
+  if ((xB - xA) * PX > 170 && Math.abs(vB) > 0.01) g.fillText(dk(vB) + " m/s →", W / 2 + xB * PX, 320);
+  vA_.textContent = mA + " kg"; vB_.textContent = mB + " kg"; vF_.textContent = F + " N";
+  rFA.textContent = F + " N ←"; rFB.textContent = F + " N →";
+  raA.textContent = dk(F / mA) + " m/s²"; raB.textContent = dk(F / mB) + " m/s²";
+  rvA.textContent = dk(F / mA * T) + " m/s"; rvB.textContent = dk(F / mB * T) + " m/s";
+}
+const vA_ = document.getElementById("vA"), vB_ = document.getElementById("vB"), vF_ = document.getElementById("vF");
+function trin(ts) {
+  if (sidst !== null && tid >= 0) {
+    const dt = Math.min(0.05, (ts - sidst) / 1000), mA = +sA.value, mB = +sB.value, F = +sF.value;
+    if (tid < T) { const dp = Math.min(dt, T - tid); vA -= F / mA * dp; vB += F / mB * dp; }   // skubbet varer præcis 0,50 s
+    xA += vA * dt; xB += vB * dt; tid += dt;
+    if (W / 2 + xA * PX < -60 && W / 2 + xB * PX > W + 60) tid = -1;
+  }
+  sidst = ts; tegn(); requestAnimationFrame(trin);
+}
+function nul() { xA = -1.2; xB = 1.2; vA = vB = 0; tid = -1; }
+bSkub.onclick = () => { nul(); tid = 0; };
+bNul.onclick = nul;
+for (const s of [sA, sB, sF]) s.oninput = () => { nul(); tegn(); };
+requestAnimationFrame(trin);
+</script>
+</body>
+</html>

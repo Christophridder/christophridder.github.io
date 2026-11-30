@@ -365,7 +365,7 @@ forloeb:
 
 
   - navn: "Elektrisk felt"
-    side: "elektriske-og-magnetiske-felter"
+    side: "elektriske-felter"
     beskrivelse: "Coulombs lov, feltlinjer, energiforhold omkring en kuglesymmetrisk ladning, det homogene elektriske felt og ladede partiklers bevægelse i homogene E-felter"
     blok: "9+11"
     planlagt: 7
@@ -423,7 +423,7 @@ forloeb:
         halv: true
 
   - navn: "Magnetisk felt og ladede partikler i B-felt"
-    side: "elektriske-og-magnetiske-felter"
+    side: "magnetiske-felter"
     blok: "10+11"
     planlagt: 6
     moduler:
@@ -458,7 +458,7 @@ forloeb:
         modul: 4
 
   - navn: "Induktion"
-    side: "elektriske-og-magnetiske-felter"
+    side: "induktion"
     blok: "12"
     planlagt: 4
     moduler:

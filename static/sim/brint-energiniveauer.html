@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydrogenatomets energiniveauer – Fysik B</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: transparent; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #1e293b; }
+.sim { background: #f1f5f9; border-radius: 14px; overflow: hidden; max-width: 1000px; margin: 0 auto; box-shadow: 0 4px 24px rgba(0,0,0,0.13); }
+.head { background: linear-gradient(120deg, #1e3a8a 0%, #2563eb 100%); padding: 12px 20px; color: white; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.head h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.5px; }
+.head p { font-size: 0.78rem; opacity: 0.8; flex: 1; min-width: 200px; }
+.head a { color: white; font-size: 0.75rem; opacity: 0.85; }
+.body { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+@media (max-width: 680px) { .body { grid-template-columns: 1fr; } }
+canvas { display: block; width: 100%; height: auto; background: white; }
+.panel { background: white; border-left: 1px solid #e2e8f0; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.lbl { font-size: 0.7rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: .05em; }
+input[type=range] { width: 100%; accent-color: #2563eb; }
+.grp label { display: flex; justify-content: space-between; font-size: 0.74rem; font-weight: 700; color: #475569; }
+.grp label span { color: #1e40af; }
+.read { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.card { background: #f1f5f9; border-radius: 8px; padding: 6px 8px; }
+.card .k { font-size: 0.66rem; color: #64748b; font-weight: 700; }
+.card .v { font-size: 0.95rem; font-weight: 700; color: #0f172a; font-variant-numeric: tabular-nums; }
+.card.bred { grid-column: 1 / -1; }
+.knapper { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.knap { border: none; background: #2563eb; color: white; border-radius: 8px; padding: 8px; font-size: 0.84rem; font-weight: 700; cursor: pointer; font-family: inherit; }
+.knap:hover { background: #1d4ed8; }
+.knap.graa { background: #64748b; } .knap.graa:hover { background: #475569; }
+.knap[aria-pressed="true"] { background: #f59e0b; }
+.chk { font-size: 0.8rem; display: flex; gap: 6px; align-items: center; }
+.note { font-size: 0.74rem; line-height: 1.4; color: #475569; padding: 8px 12px 10px; }
+</style>
+</head>
+<body>
+<div class="sim">
+  <div class="head">
+    <h1>Hydrogenatomets energiniveauer og spektrallinjer</h1>
+    <p>Vælg et spring mellem to niveauer. Ved emission falder elektronen ned og udsender en foton, ved absorption løftes den op.</p>
+    <a href="brint-energiniveauer.html" target="_blank" rel="noopener">Åbn i fuld skærm ↗</a>
+  </div>
+  <div class="body">
+    <canvas id="c" width="725" height="560" aria-label="Energidiagram for hydrogen med spring og spektrum"></canvas>
+    <div class="panel">
+      <div class="knapper">
+        <button class="knap" id="bEm" aria-pressed="true">Emission</button>
+        <button class="knap graa" id="bAb" aria-pressed="false">Absorption</button>
+      </div>
+      <div class="grp"><label for="sN">Øverste niveau n <span id="vN"></span></label>
+        <input type="range" id="sN" min="2" max="7" step="1" value="3"></div>
+      <div class="grp"><label for="sM">Nederste niveau m <span id="vM"></span></label>
+        <input type="range" id="sM" min="1" max="4" step="1" value="2"></div>
+      <button class="knap" id="bSpring">⚡ Lav springet</button>
+      <div class="lbl">Afspil en hel serie</div>
+      <div class="knapper" style="grid-template-columns:1fr 1fr 1fr">
+        <button class="knap graa" data-s="1">Lyman</button>
+        <button class="knap graa" data-s="2">Balmer</button>
+        <button class="knap graa" data-s="3">Paschen</button>
+      </div>
+      <button class="knap graa" id="bRyd">↺ Ryd spektret</button>
+      <div class="read">
+        <div class="card"><div class="k">Spring</div><div class="v" id="rSp"></div></div>
+        <div class="card"><div class="k">Serie</div><div class="v" id="rSe"></div></div>
+        <div class="card"><div class="k">Fotonens energi</div><div class="v" id="rE"></div></div>
+        <div class="card"><div class="k">Bølgelængde</div><div class="v" id="rL"></div></div>
+        <div class="card bred"><div class="k">Udregning</div><div class="v" id="rU" style="font-size:0.78rem;line-height:1.5"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="note">Energiniveauerne er E<sub>n</sub> = −13,6 eV / n². Fotonens energi er forskellen E<sub>n</sub> − E<sub>m</sub>, og bølgelængden er λ = h·c / E<sub>foton</sub> ≈ 1240 eV·nm / E<sub>foton</sub>.
+  Spektret nederst har logaritmisk akse, så både ultraviolet, synligt og infrarødt kan ses.</div>
+</div>
+<script>
+function lambdaFarve(nm) {            // omtrentlig farve for en bølgelængde i nm
+  let r = 0, g = 0, b = 0;
+  if (nm < 380) return "rgb(130,0,200)";
+  if (nm > 750) return "rgb(120,0,0)";
+  if (nm < 440) { r = -(nm - 440) / 60; b = 1; }
+  else if (nm < 490) { g = (nm - 440) / 50; b = 1; }
+  else if (nm < 510) { g = 1; b = -(nm - 510) / 20; }
+  else if (nm < 580) { r = (nm - 510) / 70; g = 1; }
+  else if (nm < 645) { r = 1; g = -(nm - 645) / 65; }
+  else { r = 1; }
+  let f = 1; if (nm < 420) f = 0.3 + 0.7 * (nm - 380) / 40; else if (nm > 700) f = 0.3 + 0.7 * (750 - nm) / 50;
+  return `rgb(${Math.round(255 * r * f)},${Math.round(255 * g * f)},${Math.round(255 * b * f)})`;
+}
+
+const cv = document.getElementById("c"), g = cv.getContext("2d"), W = cv.width, H = cv.height;
+const dk = (tal, n = 2) => tal.toLocaleString("da-DK", { minimumFractionDigits: n, maximumFractionDigits: n });
+const E = n => -13.6 / n ** 2, HC = 1239.84;
+const SERIE = { 1: ["Lyman", "#7c3aed"], 2: ["Balmer", "#16a34a"], 3: ["Paschen", "#b91c1c"], 4: ["Brackett", "#92400e"] };
+const område = nm => nm < 380 ? "ultraviolet" : nm <= 750 ? "synligt" : "infrarødt";
+let emission = true, linjer = [], anim = null, kø = [];
+// Energidiagram. Aksen er IKKE lineær: y ∝ √(−E), så de øverste niveauer ikke klumper sammen
+const dx0 = 88, dx1 = 480, dy0 = 30, dy1 = 380;
+const yE = e => dy0 + 14 + Math.sqrt(Math.max(0, -e) / 13.6) * (dy1 - dy0 - 14);
+const xSerie = m => dx0 + 60 + (m - 1) * 105;
+// Spektrum: log-akse 80–2000 nm
+const sx = 30, sw = W - 60, sy = 455, sh = 46, l1 = Math.log10(80), l2 = Math.log10(2000);
+const xL = nm => sx + (Math.log10(nm) - l1) / (l2 - l1) * sw;
+
+function pil(x, y1, y2, farve, b = 2) {
+  g.strokeStyle = g.fillStyle = farve; g.lineWidth = b;
+  g.beginPath(); g.moveTo(x, y1); g.lineTo(x, y2); g.stroke();
+  const s = Math.sign(y2 - y1);
+  g.beginPath(); g.moveTo(x, y2); g.lineTo(x - 5, y2 - 9 * s); g.lineTo(x + 5, y2 - 9 * s); g.fill();
+}
+function tegn() {
+  g.clearRect(0, 0, W, H);
+  // Niveauer
+  g.font = "12px system-ui";
+  for (let n = 1; n <= 7; n++) {
+    const y = yE(E(n));
+    g.strokeStyle = "#334155"; g.lineWidth = n === 1 ? 2.5 : 1.5;
+    g.beginPath(); g.moveTo(dx0, y); g.lineTo(dx1, y); g.stroke();
+    if (n <= 5) {
+      g.fillStyle = "#334155"; g.textAlign = "right"; g.fillText(dk(E(n)) + " eV", dx0 - 6, y + 4);
+      g.textAlign = "left"; g.fillText("n = " + n, dx1 + 6, y + 4);
+    }
+  }
+  g.setLineDash([5, 4]); g.strokeStyle = "#94a3b8"; g.beginPath(); g.moveTo(dx0, yE(0)); g.lineTo(dx1, yE(0)); g.stroke(); g.setLineDash([]);
+  g.fillStyle = "#64748b"; g.textAlign = "left"; g.fillText("n = ∞  (ioniseret)", dx1 + 6, yE(0) - 4);
+  g.textAlign = "right"; g.fillText("0 eV", dx0 - 6, yE(0) + 4);
+  g.textAlign = "left"; g.fillText("n = 6, 7, …", dx1 + 6, yE(E(6.5)) + 4);
+  g.save(); g.translate(12, (dy0 + dy1) / 2); g.rotate(-Math.PI / 2); g.textAlign = "center"; g.fillText("Energi / eV (ikke lineær akse)", 0, 0); g.restore();
+  // Seriernes navne
+  for (const m of [1, 2, 3]) { g.fillStyle = SERIE[m][1]; g.font = "bold 12px system-ui"; g.textAlign = "center"; g.fillText(SERIE[m][0], xSerie(m) + 20, dy1 + 22); }
+  // Tidligere spring som tynde pile
+  for (const l of linjer) {
+    const x = xSerie(l.m) + (l.n - l.m - 1) * 8;
+    if (l.m <= 3) { g.globalAlpha = 0.35; pil(x, yE(E(l.n)), yE(E(l.m)), SERIE[l.m][1], 1.5); g.globalAlpha = 1; }
+  }
+  // Animation af det aktuelle spring
+  if (anim) {
+    const { n, m, p } = anim, x = xSerie(Math.min(m, 3)) + (n - m - 1) * 8;
+    const fra = emission ? n : m, til = emission ? m : n;
+    const q = Math.min(1, p / 0.5);
+    const ye = yE(E(fra)) + (yE(E(til)) - yE(E(fra))) * (q < 0.5 ? 0 : (q - 0.5) * 2);
+    pil(x, yE(E(fra)), yE(E(til)), lambdaFarve(anim.nm), 3);
+    g.fillStyle = "#2563eb"; g.beginPath(); g.arc(x, ye, 7, 0, 7); g.fill();
+    g.fillStyle = "white"; g.font = "bold 10px system-ui"; g.textAlign = "center"; g.fillText("e⁻", x, ye + 3);
+    // Fotonen som en bølgepakke
+    const fx = emission ? x + 10 + Math.max(0, p - 0.25) * 420 : x - 260 + Math.min(1, p / 0.5) * 250;
+    const fy = yE((E(n) + E(m)) / 2);
+    if ((emission && p > 0.25) || (!emission && p < 0.5)) {
+      g.strokeStyle = lambdaFarve(anim.nm); g.lineWidth = 2.5; g.beginPath();
+      const bl = Math.max(4, Math.min(16, anim.nm / 60));
+      for (let i = 0; i <= 50; i++) { const xx = fx + i, yy = fy + 7 * Math.sin(i / bl * 2 * Math.PI) * Math.sin(i / 50 * Math.PI); i ? g.lineTo(xx, yy) : g.moveTo(xx, yy); }
+      g.stroke();
+      g.fillStyle = "#0f172a"; g.font = "11px system-ui"; g.textAlign = "left"; g.fillText("foton", fx + 8, fy - 12);
+    }
+  }
+  // Spektrum
+  g.fillStyle = "#0f172a"; g.font = "bold 13px system-ui"; g.textAlign = "left";
+  g.fillText(emission ? "Emissionsspektrum (lyse linjer på mørk baggrund)" : "Absorptionsspektrum (mørke linjer i et kontinuert spektrum)", sx, sy - 22);
+  for (let X = 0; X < sw; X++) {
+    const nm = 10 ** (l1 + X / sw * (l2 - l1));
+    g.fillStyle = emission ? "#0b1020" : (nm < 380 ? "#4c1d95" : nm > 750 ? "#450a0a" : lambdaFarve(nm));
+    g.fillRect(sx + X, sy, 1, sh);
+  }
+  for (const l of linjer) {
+    g.fillStyle = emission ? (l.nm < 380 ? "#c4b5fd" : l.nm > 750 ? "#fca5a5" : lambdaFarve(l.nm)) : "#000";
+    g.fillRect(xL(l.nm) - 1, sy, 3, sh);
+  }
+  // Områder og akse
+  g.fillStyle = "#475569"; g.font = "11px system-ui"; g.textAlign = "center";
+  for (const nm of [100, 200, 400, 700, 1000, 2000]) { g.fillRect(xL(nm), sy + sh, 1, 5); g.fillText(nm + " nm", xL(nm), sy + sh + 17); }
+  g.font = "bold 11px system-ui";
+  g.fillText("ultraviolet", (xL(80) + xL(380)) / 2, sy - 5); g.fillText("synligt", (xL(380) + xL(750)) / 2, sy - 5); g.fillText("infrarødt", (xL(750) + xL(2000)) / 2, sy - 5);
+  g.fillStyle = "#94a3b8"; g.fillRect(xL(380), sy - 3, 1, sh + 3); g.fillRect(xL(750), sy - 3, 1, sh + 3);
+}
+function vis(n, m) {
+  const Ef = E(n) - E(m), nm = HC / Ef;
+  vN.textContent = n; vM.textContent = m;
+  rSp.textContent = emission ? `${n} → ${m}` : `${m} → ${n}`;
+  rSe.textContent = SERIE[m][0];
+  rE.textContent = dk(Ef) + " eV"; rL.textContent = (nm < 1000 ? dk(nm, 0) : dk(nm, 0)) + " nm (" + område(nm) + ")";
+  rU.innerHTML = `E<sub>foton</sub> = E<sub>${n}</sub> − E<sub>${m}</sub> = ${dk(E(n))} eV − (${dk(E(m))} eV) = ${dk(Ef)} eV<br>` +
+                 `λ = 1240 eV·nm / ${dk(Ef)} eV = ${dk(nm, 0)} nm`;
+  return nm;
+}
+function spring(n, m) {
+  if (m >= n) return;
+  const nm = vis(n, m);
+  anim = { n, m, nm, p: 0, start: performance.now() };
+}
+function trin(ts) {
+  if (anim) {
+    anim.p = (ts - anim.start) / 1400;
+    if (anim.p >= 1) {
+      if (!linjer.some(l => l.n === anim.n && l.m === anim.m)) linjer.push({ n: anim.n, m: anim.m, nm: anim.nm });
+      anim = null;
+      if (kø.length) { const [n, m] = kø.shift(); sN.value = n; sM.value = m; spring(n, m); }
+    }
+  }
+  tegn(); requestAnimationFrame(trin);
+}
+function ret() { if (+sM.value >= +sN.value) sM.value = +sN.value - 1; vis(+sN.value, +sM.value); }
+sN.oninput = ret; sM.oninput = () => { if (+sM.value >= +sN.value) sN.value = +sM.value + 1; ret(); };
+bSpring.onclick = () => { kø = []; spring(+sN.value, +sM.value); };
+document.querySelectorAll("[data-s]").forEach(k => k.onclick = () => {
+  const m = +k.dataset.s; kø = []; for (let n = m + 1; n <= 7; n++) kø.push([n, m]);
+  const [n0] = kø.shift(); sN.value = n0; sM.value = m; spring(n0, m);
+});
+function mode(em) { emission = em; bEm.setAttribute("aria-pressed", em); bAb.setAttribute("aria-pressed", !em);
+  bEm.className = em ? "knap" : "knap graa"; bAb.className = em ? "knap graa" : "knap"; ret(); }
+bEm.onclick = () => mode(true); bAb.onclick = () => mode(false);
+bRyd.onclick = () => { linjer = []; };
+ret(); requestAnimationFrame(trin);
+</script>
+</body>
+</html>

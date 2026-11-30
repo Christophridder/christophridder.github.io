@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gæt stedfunktionen – Fysik B</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: transparent; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #1e293b; }
+.sim { background: #f1f5f9; border-radius: 14px; overflow: hidden; max-width: 1000px; margin: 0 auto; box-shadow: 0 4px 24px rgba(0,0,0,0.13); }
+.head { background: linear-gradient(120deg, #1e3a8a 0%, #2563eb 100%); padding: 12px 20px; color: white; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.head h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.5px; }
+.head p { font-size: 0.78rem; opacity: 0.8; flex: 1; min-width: 200px; }
+.head a { color: white; font-size: 0.75rem; opacity: 0.85; }
+.body { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+@media (max-width: 680px) { .body { grid-template-columns: 1fr; } }
+canvas { display: block; width: 100%; height: auto; background: white; }
+.panel { background: white; border-left: 1px solid #e2e8f0; padding: 10px 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.lbl { font-size: 0.7rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: .05em; }
+input[type=range] { width: 100%; accent-color: #2563eb; }
+.grp label { display: flex; justify-content: space-between; font-size: 0.74rem; font-weight: 700; color: #475569; }
+.grp label span { color: #1e40af; }
+.read { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.card { background: #f1f5f9; border-radius: 8px; padding: 6px 8px; }
+.card .k { font-size: 0.66rem; color: #64748b; font-weight: 700; }
+.card .v { font-size: 0.95rem; font-weight: 700; color: #0f172a; font-variant-numeric: tabular-nums; }
+.card.bred { grid-column: 1 / -1; }
+.knapper { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.knap { border: none; background: #2563eb; color: white; border-radius: 8px; padding: 8px; font-size: 0.84rem; font-weight: 700; cursor: pointer; font-family: inherit; }
+.knap:hover { background: #1d4ed8; }
+.knap.graa { background: #64748b; } .knap.graa:hover { background: #475569; }
+.knap[aria-pressed="true"] { background: #f59e0b; }
+.chk { font-size: 0.8rem; display: flex; gap: 6px; align-items: center; }
+.note { font-size: 0.74rem; line-height: 1.4; color: #475569; padding: 8px 12px 10px; }
+</style>
+<style>
+.q { padding: 16px 20px; background: white; }
+.q h2 { font-size: 1.05rem; margin-bottom: 4px; }
+.q .tekst { font-size: 0.95rem; line-height: 1.45; margin-bottom: 12px; min-height: 2.8em; }
+.svar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+@media (max-width: 600px) { .svar { grid-template-columns: 1fr; } }
+.svar button { border: 2px solid #cbd5e1; background: #f8fafc; border-radius: 10px; padding: 8px; cursor: pointer; font-family: inherit; font-size: 0.9rem; color: #0f172a; text-align: center; min-height: 70px; }
+.svar button:hover { border-color: #2563eb; }
+.svar button b { display: block; color: #1e40af; margin-bottom: 4px; }
+.svar button.rigtig { border-color: #16a34a; background: #f0fdf4; }
+.svar button.forkert { border-color: #dc2626; background: #fef2f2; }
+.svar canvas { width: 100%; height: auto; background: transparent; }
+.feedback { margin-top: 12px; font-size: 0.9rem; line-height: 1.45; min-height: 3em; }
+.bund { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: #f1f5f9; }
+.score { font-weight: 700; color: #1e3a8a; }
+</style>
+</head>
+<body>
+<div class="sim">
+  <div class="head">
+    <h1>Gæt stedfunktionen: A, B eller C?</h1>
+    <p>Læs situationen, og vælg den graf eller stedfunktion, der passer. Tænk på s₀, v₀ og a – og på koordinatsystemet!</p>
+    <a href="gaet-stedfunktion.html" target="_blank" rel="noopener">Åbn i fuld skærm ↗</a>
+  </div>
+  <div class="q">
+    <h2 id="nr"></h2>
+    <div class="tekst" id="tekst"></div>
+    <div class="svar" id="svar"></div>
+    <div class="feedback" id="fb"></div>
+  </div>
+  <div class="bund">
+    <span class="score" id="score"></span>
+    <span><button class="knap graa" id="bForfra">↺ Forfra</button> <button class="knap" id="bNaeste">Næste ➜</button></span>
+  </div>
+</div>
+<script>
+// Hver opgave: tekst, tre svar (graf-funktion eller tekst), nummeret på det rigtige svar og en forklaring.
+// Grafer: { f: t => s, t: tMax }. Alle grafer har t fra 0 til tMax.
+const g = 9.82;
+const klip = (f, lo, hi) => t => Math.max(lo, Math.min(hi, f(t)));
+const OPG = [
+  { tekst: "En bold triller ud over kanten af et bord og falder 1,0 m ned på gulvet. <b>Origo ved gulvet, opad er positiv.</b>",
+    svar: [{ f: klip(t => 1 - 4.91 * t * t, 0, 1), t: 0.7 }, { f: t => Math.min(1, 4.91 * t * t), t: 0.7 }, { f: t => Math.max(0, 1 - 2.2 * t), t: 0.7 }],
+    rigtig: 0, fork: "Bolden starter i s₀ = 1,0 m og falder med a = −9,82 m/s². Grafen er en parabel, der bøjer nedad, indtil bolden rammer gulvet i s = 0. Graf C er en ret linje – det ville betyde konstant fart." },
+  { tekst: "En pige løber med konstant fart 4 m/s hen ad vejen. Hun starter ved origo.",
+    svar: ["s(t) = 4 m/s² · t²", "s(t) = 4 m/s · t", "s(t) = 4 m"], rigtig: 1,
+    fork: "Konstant fart betyder a = 0, så ½·a·t²-leddet forsvinder. Hun starter i origo, så s₀ = 0. Tilbage er kun v₀·t = 4 m/s · t." },
+  { tekst: "En dreng står stille ved busstoppestedet og venter. Stoppestedet ligger 5 m fra origo.",
+    svar: [{ f: t => 5 * t, t: 3 }, { f: t => 5 - 0.5 * t * t, t: 3 }, { f: t => 5, t: 3 }], rigtig: 2,
+    fork: "Står man stille, er både v₀ = 0 og a = 0. Kun s₀ er tilbage: s(t) = 5 m. Grafen er en vandret linje." },
+  { tekst: "En bil holder for rødt. Da der bliver grønt, kører den frem med konstant acceleration.",
+    svar: ["s(t) = 10 m/s · t", "s(t) = ½ · 3 m/s² · t²", "s(t) = −½ · 3 m/s² · t² + 10 m"], rigtig: 1,
+    fork: "Bilen starter fra hvile (v₀ = 0) i origo (s₀ = 0). Kun accelerationsleddet ½·a·t² er tilbage, og a er positiv i kørselsretningen." },
+  { tekst: "En bold slippes, og stedfunktionen er <b>s(t) = −½ · 9,82 m/s² · t² + 0 m/s · t + 0 m</b>. Hvilken beskrivelse passer?",
+    svar: ["Origo dér hvor bolden slippes, opad er positiv", "Origo ved gulvet, opad er positiv", "Origo dér hvor bolden slippes, nedad er positiv"], rigtig: 0,
+    fork: "s₀ = 0 betyder, at origo er dér, hvor bolden starter. Minus foran ½·g·t² betyder, at accelerationen peger mod den negative retning – altså er opad positiv." },
+  { tekst: "Et barn gynger frem og tilbage på en gynge. Hvilken graf viser barnets vandrette sted?",
+    svar: [{ f: t => 2 * Math.sin(2.1 * t), t: 6 }, { f: t => -0.5 * (t - 3) ** 2 + 4, t: 6 }, { f: t => 0.6 * t, t: 6 }], rigtig: 0,
+    fork: "Gyngen svinger frem og tilbage, så grafen går op og ned igen og igen. Accelerationen er <b>ikke</b> konstant, så bevægelsen kan slet ikke skrives som ½·a·t² + v₀·t + s₀. Formlen gælder kun ved konstant acceleration!" },
+  { tekst: "En mand går og kigger på sin telefon og falder ned i et 3,0 m dybt hul. <b>Origo ved vejen, opad er positiv.</b>",
+    svar: [{ f: t => Math.min(3, 4.91 * t * t), t: 1.2 }, { f: t => Math.max(-3, -4.91 * t * t), t: 1.2 }, { f: t => Math.max(0, 3 - 4.91 * t * t), t: 1.2 }], rigtig: 1,
+    fork: "Han starter i origo (s₀ = 0) og falder nedad, dvs. i negativ retning. Grafen bøjer nedad og stopper i s = −3,0 m i bunden af hullet. Graf C ville passe, hvis origo var i bunden af hullet." },
+  { tekst: "En bold kastes lodret op med 5 m/s. <b>Origo i hånden, opad er positiv.</b>",
+    svar: ["s(t) = −½ · 9,82 m/s² · t² + 5 m/s · t", "s(t) = ½ · 9,82 m/s² · t² + 5 m/s · t", "s(t) = −½ · 9,82 m/s² · t² − 5 m/s · t"], rigtig: 0,
+    fork: "Bolden kastes opad, dvs. i positiv retning, så v₀ = +5 m/s. Tyngdeaccelerationen peger nedad, dvs. negativ: a = −9,82 m/s². Origo i hånden giver s₀ = 0." },
+  { tekst: "En cyklist kører med konstant fart. Stedfunktionen er <b>s(t) = 2 m/s · t − 10 m</b>, hvor origo er dér, du står, og positiv retning er fremad.",
+    svar: ["Cyklisten starter 10 m foran dig og kører væk fra dig", "Cyklisten starter 10 m bag dig og kører forbi dig", "Cyklisten starter 10 m bag dig og bremser"], rigtig: 1,
+    fork: "s₀ = −10 m: Cyklisten starter 10 m bag origo. v₀ = +2 m/s: Den kører fremad. Efter 5 s er s = 0 – så kører den forbi dig. Der er intet t²-led, så den bremser ikke." },
+  { tekst: "En bil kører 15 m/s og bremser jævnt, til den holder stille. Hvilken graf viser s(t)?",
+    svar: [{ f: t => 15 * t + 2 * t * t, t: 6 }, { f: t => t < 5 ? 15 * t - 1.5 * t * t : 37.5, t: 6 }, { f: t => Math.max(0, 37.5 - 7.5 * t), t: 6 }], rigtig: 1,
+    fork: "Bilen kører frem, så s vokser – men langsommere og langsommere, fordi a er negativ. Kurven flader ud og bliver vandret, når bilen holder stille. Graf A viser en bil, der speeder op." },
+  { tekst: "Samme bold falder fra bordet, 1,0 m over gulvet. Men nu er <b>origo ved gulvet, og nedad er positiv</b>.",
+    svar: ["s(t) = ½ · 9,82 m/s² · t² + 1,0 m", "s(t) = −½ · 9,82 m/s² · t² + 1,0 m", "s(t) = ½ · 9,82 m/s² · t² − 1,0 m"], rigtig: 2,
+    fork: "Når nedad er positiv, ligger bordet 1,0 m i den <b>negative</b> retning fra gulvet: s₀ = −1,0 m. Tyngdeaccelerationen peger nedad, dvs. positiv: a = +9,82 m/s². Bolden rammer gulvet, når s = 0. Mærkeligt valg – men det virker!" },
+  { tekst: "En elevator kører ned fra 3. sal (9 m over stuen) med konstant fart. <b>Origo i stuen, opad er positiv.</b>",
+    svar: [{ f: t => 9 - 1.5 * t, t: 6 }, { f: t => 9 - 0.5 * t * t, t: 4.2 }, { f: t => 1.5 * t, t: 6 }], rigtig: 0,
+    fork: "s₀ = 9 m, konstant fart nedad betyder v₀ < 0 og a = 0. Grafen er en ret linje, der falder. Graf B er en parabel – det ville være et frit fald (og en meget dårlig elevator)." },
+];
+let rækkefølge = [], i = 0, point = 0, besvaret = false;
+const dk = x => (Math.abs(x) < 1e-9 ? 0 : x).toLocaleString("da-DK", { maximumFractionDigits: 1 });
+function tegnGraf(cv, f, tMax) {
+  const c = cv.getContext("2d"), W = cv.width, H = cv.height, N = 120;
+  const v = []; for (let k = 0; k <= N; k++) v.push(f(k / N * tMax));
+  let lo = Math.min(0, ...v), hi = Math.max(0, ...v); const p = (hi - lo) * 0.12 || 1; lo -= p; hi += p;
+  const X = t => 28 + t / tMax * (W - 36), Y = s => 8 + (hi - s) / (hi - lo) * (H - 28);
+  c.strokeStyle = "#94a3b8"; c.lineWidth = 1;
+  c.beginPath(); c.moveTo(28, 6); c.lineTo(28, H - 20); c.lineTo(W - 6, H - 20); c.stroke();
+  c.strokeStyle = "#cbd5e1"; c.beginPath(); c.moveTo(28, Y(0)); c.lineTo(W - 6, Y(0)); c.stroke();
+  c.fillStyle = "#475569"; c.font = "10px system-ui"; c.textAlign = "right";
+  c.fillText("0", 24, Y(0) + 3); c.fillText(dk(Math.max(...v)), 24, Y(Math.max(...v)) + 3);
+  if (Math.min(...v) < -0.01) c.fillText(dk(Math.min(...v)), 24, Y(Math.min(...v)) + 3);
+  c.textAlign = "center"; c.fillText("t", W - 10, H - 6); c.fillText("s", 10, 12);
+  c.strokeStyle = "#1e3a8a"; c.lineWidth = 2.5; c.beginPath();
+  v.forEach((s, k) => { const x = X(k / N * tMax), y = Y(s); k ? c.lineTo(x, y) : c.moveTo(x, y); }); c.stroke();
+}
+function vis() {
+  const o = OPG[rækkefølge[i]]; besvaret = false;
+  nr.textContent = `Opgave ${i + 1} af ${OPG.length}`; tekst.innerHTML = o.tekst; fb.innerHTML = "";
+  svar.innerHTML = "";
+  o.svar.forEach((sv, k) => {
+    const b = document.createElement("button");
+    b.innerHTML = `<b>${"ABC"[k]}</b>`;
+    if (typeof sv === "string") { const d = document.createElement("div"); d.innerHTML = sv; b.appendChild(d); }
+    else { const c = document.createElement("canvas"); c.width = 260; c.height = 140; b.appendChild(c); tegnGraf(c, sv.f, sv.t); }
+    b.onclick = () => svarPå(k, b);
+    svar.appendChild(b);
+  });
+  bNaeste.textContent = i === OPG.length - 1 ? "Se resultat ➜" : "Næste ➜";
+  score.textContent = `Point: ${point} / ${i}`;
+}
+function svarPå(k, b) {
+  if (besvaret) return; besvaret = true;
+  const o = OPG[rækkefølge[i]], knapper = svar.querySelectorAll("button");
+  knapper[o.rigtig].classList.add("rigtig");
+  if (k === o.rigtig) { point++; fb.innerHTML = "✅ <b>Rigtigt!</b> " + o.fork; }
+  else { b.classList.add("forkert"); fb.innerHTML = `❌ <b>Det rigtige svar er ${"ABC"[o.rigtig]}.</b> ` + o.fork; }
+  score.textContent = `Point: ${point} / ${i + 1}`;
+}
+function start() {
+  rækkefølge = OPG.map((_, k) => k).sort(() => Math.random() - 0.5); i = 0; point = 0; vis();
+}
+bNaeste.onclick = () => {
+  if (i < OPG.length - 1) { i++; vis(); return; }
+  nr.textContent = "Færdig!"; svar.innerHTML = ""; fb.innerHTML = "";
+  tekst.innerHTML = `Du fik <b>${point} ud af ${OPG.length}</b> rigtige. ` + (point >= 10 ? "Flot – du har styr på stedfunktionens led! 🎉" : "Tryk Forfra og prøv igen – rækkefølgen bliver blandet.");
+  score.textContent = "";
+};
+bForfra.onclick = start;
+start();
+</script>
+</body>
+</html>
