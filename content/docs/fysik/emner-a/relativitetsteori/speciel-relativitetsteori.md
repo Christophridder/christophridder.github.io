@@ -157,6 +157,18 @@ plt.xlabel("v / c"); plt.ylabel("Δt / Δt₀")
 plt.ylim(0, 20); plt.legend(); plt.show()
 ```
 
+Sådan ser plottet ud, når det er gjort lidt pænere: nogle farter er markeret, og det grønne felt viser, hvor
+der går under 1 % ekstra tid udefra. Her er Newtons mekanik en fin model.
+
+![Δt/Δt₀ som funktion af v/c med markerede farter 0,5c, 0,8c, 0,9c, 0,99c og myonernes 0,998c](/img/relativitet/tidsfaktor.svg)
+
+- Op til ca. $v = 0{,}14c$, altså $42\,000$ km/s, er forholdet under $1{,}01$.
+- Ved $0{,}5c$ går der kun $15$ % mere tid udefra end om bord.
+- Først tæt på $c$ stiger kurven brat: $0{,}99c$ giver $7{,}1$, og myonerne ved $0{,}998c$ giver $15{,}8$.
+- Når $v \to c$, går $\Delta t/\Delta t_0$ mod uendelig. Derfor kan intet med masse nå lysets fart.
+
+Koden bag figuren ligger i `scripts/figurer/tidsfaktor.py`.
+
 Herunder er plottet tegnet med syv legemer, fra Månen til myonerne.
 
 ![Tidsforlængelsen for Månen, Voyager 2, Merkur, Helios 2, Parker Solar Probe, stjernen S2 og myoner](/img/relativitet/tidsforlaengelse-legemer.svg)
