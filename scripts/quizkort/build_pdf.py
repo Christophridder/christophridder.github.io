@@ -49,12 +49,18 @@ def card(k, col, row):
     if maerke:
         badge += rf"\ \colorbox{{enhed}}{{\sffamily\bfseries\footnotesize\,{tex(maerke)}\,}}"
     har_bill = bool(k.get("billede"))
+    uden_svar = bool(data.get("print_uden_svar"))  # kun spørgsmål på printet – svar/hint står på hjemmesiden
     spm_str = r"\small" if har_bill else r"\Large"
     bill = ""
     if har_bill:
-        bill = rf"\par\vspace{{1mm}}\centering\includegraphics[height=37mm,width=90mm,keepaspectratio]{{{os.path.join(IMG, k['billede'])}.pdf}}"
-    body = (rf"\begin{{minipage}}[t][{H-24:.1f}mm][t]{{{W-10:.1f}mm}}{badge}\par\vspace{{{1.5 if har_bill else 4}mm}}"
+        bh = 52 if uden_svar else 37
+        bill = rf"\par\vspace{{1mm}}\centering\includegraphics[height={bh}mm,width=90mm,keepaspectratio]{{{os.path.join(IMG, k['billede'])}.pdf}}"
+    body = (rf"\begin{{minipage}}[t][{H-(10 if uden_svar else 24):.1f}mm][t]{{{W-10:.1f}mm}}{badge}\par\vspace{{{1.5 if har_bill else 4}mm}}"
             rf"{{{spm_str}\raggedright {tex(k['spm'])}\par}}{bill}\end{{minipage}}")
+    if uden_svar:
+        return rf"""
+\node[anchor=north west,inner sep=0] at ([xshift={x0+5}mm,yshift=-{y0+4}mm]current page.north west) {{{body}}};
+"""
     if k.get("svar"):
         indhold = (rf"\textbf{{Svar:}} {tex(k['svar'])}"
                    + (rf"\par\vspace{{0.6mm}}{{\scriptsize\color{{black!65}}\textbf{{Hint:}} {tex(k['hint'])}}}" if k.get('hint') else ""))

@@ -1,0 +1,406 @@
+# Quiz og byt – Basic organisk (Kemi B)
+# Navngivning af alkaner, alkener, alkyner og alkoholer + atomtælling og fysiske egenskaber.
+# Felter: nr, type, maerke (valgfri), spm, billede (valgfri), svar, hint
+# Billeder: static/img/quiz-basic-organisk/  (lav dem med scripts/quizkort/graphs_basic_organisk.py)
+# Print-PDF: python3 scripts/quizkort/build_pdf.py basic-organisk
+#   print_uden_svar: true  -> PDF'en får hverken svar eller hint (de står kun på hjemmesiden)
+
+titel: "Quiz og byt – Basic organisk"
+print_uden_svar: true
+maerke_filter: "Alkyner (nyt)"
+typer:
+  navn:     { label: "Navngiv",     farve: "2471A3" }
+  tegn:     { label: "Tegn",        farve: "CA6F1E" }
+  tael:     { label: "Tæl atomer",  farve: "1E8449" }
+  egenskab: { label: "Egenskaber",  farve: "8E44AD" }
+
+kort:
+
+# ---------- Navngiv alkaner ----------
+- nr: 1
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n01
+  svar: 'propan'
+  hint: 'Tæl C-atomerne: 3 C → prop-. Kun enkeltbindinger → -an.'
+
+- nr: 2
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n02
+  svar: 'butan'
+  hint: 'I en stregformel er hver ende og hvert knæk et C-atom.'
+
+- nr: 3
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n03
+  svar: 'hexan'
+  hint: 'Tæl enderne og knækkene. meth, eth, prop, but, pent, hex …'
+
+- nr: 4
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n04
+  svar: '2-methylpropan'
+  hint: 'Den længste kæde har 3 C. Hvor sidder sidegruppen?'
+
+- nr: 5
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n05
+  svar: '2-methylheptan'
+  hint: 'Den længste kæde har 7 C. Nummerér fra den ende, der er tættest på sidegruppen.'
+
+- nr: 6
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n06
+  svar: '3-methylpentan'
+  hint: 'Den længste kæde er ikke nødvendigvis den, der er tegnet lige. Følg kæden rundt om hjørnet.'
+
+- nr: 7
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n07
+  svar: '2,3-dimethylbutan'
+  hint: 'To ens sidegrupper → di-. Husk at skrive begge numre.'
+
+- nr: 8
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n08
+  svar: '3-ethylhexan'
+  hint: 'Sidegruppen har 2 C. Hvad hedder den?'
+
+- nr: 9
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n09
+  svar: '2,2-dimethylpropan'
+  hint: 'Den længste kæde har kun 3 C. Begge sidegrupper sidder på samme C.'
+
+- nr: 10
+  type: navn
+  spm: 'Navngiv stoffet: $\ce{CH3-CH2-CH2-CH2-CH3}$'
+  svar: 'pentan'
+  hint: 'Tæl C-atomerne – alle bindinger mellem C er enkeltbindinger.'
+
+# ---------- Navngiv alkener ----------
+- nr: 11
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n10
+  svar: 'ethen'
+  hint: 'Dobbeltbinding → endelsen -en.'
+
+- nr: 12
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n11
+  svar: 'propen (prop-1-en)'
+  hint: '3 C og en dobbeltbinding. Kan dobbeltbindingen sidde andre steder?'
+
+- nr: 13
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n12
+  svar: 'but-2-en'
+  hint: 'Dobbeltbindingen sidder i midten – mellem C2 og C3.'
+
+- nr: 14
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n13
+  svar: 'pent-1-en'
+  hint: 'Nummerér fra den ende, der er tættest på dobbeltbindingen.'
+
+- nr: 15
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n14
+  svar: '2-methylbut-2-en'
+  hint: 'Dobbeltbindingen får nr. 2 fra begge ender. Vælg så den ende, der giver methylgruppen det laveste nummer.'
+
+- nr: 16
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n15
+  svar: 'hex-3-en'
+  hint: 'Tæl CH₃, CH₂ og CH – hver af dem er ét C.'
+
+- nr: 17
+  type: navn
+  spm: 'Navngiv stoffet: $\ce{CH2=CH-CH2-CH3}$'
+  svar: 'but-1-en'
+  hint: 'Nummerér fra den ende, hvor dobbeltbindingen sidder.'
+
+# ---------- Navngiv alkyner (nyt) ----------
+- nr: 18
+  type: navn
+  maerke: Alkyn
+  spm: 'Navngiv stoffet. **Nyt:** en tripelbinding!'
+  billede: n16
+  svar: 'ethyn (acetylen – svejsegas)'
+  hint: 'Tripelbinding → endelsen -yn. Ellers samme regler som for alkener.'
+
+- nr: 19
+  type: navn
+  maerke: Alkyn
+  spm: 'Navngiv stoffet.'
+  billede: n17
+  svar: 'propyn'
+  hint: '3 C og en tripelbinding → prop- + -yn.'
+
+- nr: 20
+  type: navn
+  maerke: Alkyn
+  spm: 'Navngiv stoffet.'
+  billede: n18
+  svar: 'but-2-yn'
+  hint: 'Ved en tripelbinding ligger C-atomerne på en lige linje. Tæl alle 4 C.'
+
+# ---------- Navngiv alkoholer ----------
+- nr: 21
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n19
+  svar: 'methanol'
+  hint: 'Ét C og en OH-gruppe → endelsen -ol.'
+
+- nr: 22
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n20
+  svar: 'propan-1-ol'
+  hint: 'Nummerér fra den ende, hvor OH sidder.'
+
+- nr: 23
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n21
+  svar: 'propan-2-ol'
+  hint: 'OH sidder på det midterste C.'
+
+- nr: 24
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n22
+  svar: '2-methylbutan-2-ol'
+  hint: 'Hovedkæden har 4 C. OH og methyl sidder på samme C.'
+
+- nr: 25
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n23
+  svar: 'pentan-3-ol'
+  hint: 'Symmetrisk molekyle – OH får samme nummer fra begge ender.'
+
+- nr: 26
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n24
+  svar: 'ethan-1,2-diol (glykol – kølervæske)'
+  hint: 'To OH-grupper → -diol. Hvor sidder de?'
+
+- nr: 27
+  type: navn
+  spm: 'Navngiv stoffet.'
+  billede: n25
+  svar: 'propan-1,2,3-triol (glycerol)'
+  hint: 'Tre OH-grupper → -triol. Kender du stoffet fra sæbeforsøget?'
+
+# ---------- Tegn ----------
+- nr: 28
+  type: tegn
+  spm: 'Tegn stregformlen for **3-methylhexan**.'
+  svar: 'Zigzag-kæde med 6 C og en CH₃-gren på C3.'
+  hint: 'Tegn først hovedkæden, nummerér den, og sæt så sidegruppen på.'
+
+- nr: 29
+  type: tegn
+  spm: 'Tegn stregformlen for **but-1-en**.'
+  svar: 'Kæde med 4 C og en dobbeltbinding mellem C1 og C2.'
+  hint: 'Dobbeltbindingen tegnes som to streger ved siden af hinanden.'
+
+- nr: 30
+  type: tegn
+  spm: 'Tegn stregformlen for **butan-2-ol**.'
+  svar: 'Kæde med 4 C og OH på C2.'
+  hint: 'I en stregformel skriver man OH, men ikke C og H.'
+
+- nr: 31
+  type: tegn
+  spm: 'Tegn stregformlen for **2,2-dimethylbutan**.'
+  svar: 'Kæde med 4 C og to CH₃-grene på C2.'
+  hint: 'C2 får fire bindinger: to i kæden og to sidegrupper.'
+
+- nr: 32
+  type: tegn
+  spm: 'Tegn stregformlen for **4-methylpent-2-en**.'
+  svar: 'Kæde med 5 C, dobbeltbinding mellem C2 og C3 og CH₃ på C4.'
+  hint: 'Find først dobbeltbindingen (nr. 2), og sæt så methyl på C4.'
+
+- nr: 33
+  type: tegn
+  maerke: Alkyn
+  spm: 'Tegn **pent-2-yn** med alle C og H skrevet.'
+  svar: '$\ce{CH3-C#C-CH2-CH3}$'
+  hint: 'Tripelbindingen mellem C2 og C3. Hvert C har 4 bindinger – tæl H efter det.'
+
+# ---------- Tæl atomer ----------
+- nr: 34
+  type: tael
+  spm: 'Hvor mange H-atomer har **2,2-dimethylpropan**?'
+  svar: '12 H ($\ce{C5H12}$)'
+  hint: 'Alkaner: $\ce{C_{n}H_{2n+2}}$. Hvor mange C er der i alt – også i sidegrupperne?'
+
+- nr: 35
+  type: tael
+  spm: 'Skriv molekylformlen for **hexan**.'
+  svar: '$\ce{C6H14}$'
+  hint: 'Alkaner: $\ce{C_{n}H_{2n+2}}$'
+
+- nr: 36
+  type: tael
+  spm: 'Tæl C- og H-atomer, og skriv molekylformlen.'
+  billede: t03
+  svar: '$\ce{C6H14}$ (2-methylpentan)'
+  hint: 'Hvert C har 4 bindinger – de bindinger, der ikke er tegnet, går til H.'
+
+- nr: 37
+  type: tael
+  spm: 'Skriv molekylformlen for **pent-1-en**.'
+  svar: '$\ce{C5H10}$'
+  hint: 'Alkener: $\ce{C_{n}H_{2n}}$ – to H færre end alkanen.'
+
+- nr: 38
+  type: tael
+  maerke: Alkyn
+  spm: 'Skriv molekylformlen for **propyn**.'
+  svar: '$\ce{C3H4}$'
+  hint: 'Alkyner: $\ce{C_{n}H_{2n-2}}$ – fire H færre end alkanen.'
+
+- nr: 39
+  type: tael
+  spm: 'Hvor mange H-atomer er der i molekylet?'
+  billede: t06
+  svar: '8 H ($\ce{C4H8}$, but-2-en)'
+  hint: 'C-atomerne i dobbeltbindingen har kun plads til ét H hver.'
+
+- nr: 40
+  type: tael
+  spm: 'Hvor mange H-atomer er der i alt? Hvad hedder stoffet?'
+  billede: t07
+  svar: '6 H – ethanol ($\ce{C2H5OH}$)'
+  hint: 'Husk H-atomet i OH-gruppen.'
+
+- nr: 41
+  type: tael
+  spm: 'Skriv molekylformlen for **butan-1-ol**.'
+  svar: '$\ce{C4H10O}$ (eller $\ce{C4H9OH}$)'
+  hint: 'Tæl H på C-atomerne, og læg H i OH-gruppen til.'
+
+- nr: 42
+  type: tael
+  spm: 'Er $\ce{C7H16}$ en alkan, en alken eller en alkyn?'
+  svar: 'En alkan (heptan): $2 \cdot 7 + 2 = 16$'
+  hint: 'Sammenlign med $\ce{C_{n}H_{2n+2}}$, $\ce{C_{n}H_{2n}}$ og $\ce{C_{n}H_{2n-2}}$.'
+
+- nr: 43
+  type: tael
+  maerke: Alkyn
+  spm: 'Er $\ce{C4H6}$ en alkan, en alken eller en alkyn?'
+  svar: 'En alkyn (fx but-1-yn): $2 \cdot 4 - 2 = 6$'
+  hint: 'Hvor mange H mangler i forhold til alkanen $\ce{C4H10}$?'
+
+# ---------- Egenskaber: kogepunkt ----------
+- nr: 44
+  type: egenskab
+  spm: 'Hvilket stof har det **højeste kogepunkt**?'
+  billede: e01
+  svar: 'B: hexan (69 °C mod 36 °C)'
+  hint: 'Længere kæde → større molekyle → stærkere van der Waals-bindinger.'
+
+- nr: 45
+  type: egenskab
+  spm: 'Hvilket stof har det **højeste kogepunkt**? (Samme molekylformel!)'
+  billede: e02
+  svar: 'A: pentan (36 °C mod ca. 10 °C)'
+  hint: 'Hvilket molekyle har den største overflade, hvor molekylerne kan røre hinanden?'
+
+- nr: 46
+  type: egenskab
+  spm: 'Hvilket stof har det **højeste kogepunkt**?'
+  billede: e03
+  svar: 'B: ethanol (78 °C mod −42 °C)'
+  hint: 'Næsten samme størrelse – men det ene stof kan danne hydrogenbindinger.'
+
+- nr: 47
+  type: egenskab
+  spm: 'Hvilket stof har det **højeste kogepunkt**?'
+  billede: e04
+  svar: 'B: butan-1-ol (118 °C mod −1 °C)'
+  hint: 'OH-gruppen kan danne hydrogenbindinger til nabomolekylerne.'
+
+- nr: 48
+  type: egenskab
+  spm: 'Hvilket stof har det **højeste kogepunkt**?'
+  billede: e05
+  svar: 'B: ethan-1,2-diol (197 °C mod 97 °C)'
+  hint: 'Hvor mange OH-grupper har hvert molekyle?'
+
+- nr: 49
+  type: egenskab
+  spm: 'Hvilket stof har det **højeste kogepunkt**: methan eller decan?'
+  svar: 'Decan (174 °C mod −162 °C)'
+  hint: 'Methan har 1 C, decan har 10 C.'
+
+# ---------- Egenskaber: opløselighed (1:4-reglen) ----------
+- nr: 50
+  type: egenskab
+  spm: 'Er **ethanol** opløseligt i vand? Brug 1:4-reglen.'
+  billede: s01
+  svar: 'Ja – 2 C pr. OH-gruppe'
+  hint: '1:4-reglen: højst 4 C pr. OH-gruppe → opløseligt i vand.'
+
+- nr: 51
+  type: egenskab
+  spm: 'Er **hexan-1-ol** opløseligt i vand? Brug 1:4-reglen.'
+  billede: s02
+  svar: 'Nej – 6 C pr. OH-gruppe (mere end 4)'
+  hint: 'Tæl C-atomerne, og del med antallet af OH-grupper.'
+
+- nr: 52
+  type: egenskab
+  spm: 'Er **propan-1,2,3-triol** opløseligt i vand? Brug 1:4-reglen.'
+  billede: s03
+  svar: 'Ja – 3 C og 3 OH: 1 C pr. OH-gruppe'
+  hint: 'Tæl både C-atomer og OH-grupper.'
+
+- nr: 53
+  type: egenskab
+  spm: 'Er **pentan** opløseligt i vand?'
+  billede: s04
+  svar: 'Nej – ingen OH-grupper. Pentan er upolær.'
+  hint: 'Kan stoffet danne hydrogenbindinger til vand?'
+
+- nr: 54
+  type: egenskab
+  spm: 'Er **hexan-1,6-diol** opløseligt i vand? Brug 1:4-reglen.'
+  billede: s05
+  svar: 'Ja – 6 C og 2 OH: 3 C pr. OH-gruppe'
+  hint: 'Del antallet af C med antallet af OH-grupper.'
+
+- nr: 55
+  type: egenskab
+  spm: 'Er **methanol** opløseligt i vand?'
+  billede: s06
+  svar: 'Ja – 1 C pr. OH-gruppe (blandbar med vand i alle forhold)'
+  hint: 'Brug 1:4-reglen.'
+
+- nr: 56
+  type: egenskab
+  spm: 'Hvorfor kan ethanol opløses i vand, mens ethan ikke kan?'
+  svar: 'OH-gruppen danner hydrogenbindinger til vandmolekylerne. Ethan er upolær.'
+  hint: 'Hvad kan OH-gruppen, som en CH₃-gruppe ikke kan?'
