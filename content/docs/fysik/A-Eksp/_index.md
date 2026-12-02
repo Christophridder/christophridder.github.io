@@ -16,3 +16,4 @@ bookCollapseSection: true
 |4|[Hop på kraftplatform]({{< relref "kraftplatform-hop">}})|Bevægelsesmængde og kraftens impuls (LoggerPro)|| |
 |5|[Strømvægt Del 4]({{< relref "/docs/fysik/emner-a/magnetiske-felter" >}}) ||||
 |6|[Centripetalkraft på roterende bane]({{< relref "centripetalkraft-roterende-bane">}})|Jævn cirkelbevægelse (kraftsensor, LoggerPro)|| |
+|7|[Spektrallinjer, opgave 3: natrium og graf]({{< relref "/docs/fysik/B-Eksp/spektrallinjer" >}})|Atomfysik, gitter og lineær regression|| |

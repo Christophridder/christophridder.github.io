@@ -1,6 +1,6 @@
 ---
 title: "Integral og differential"
-weight: 5
+weight: 6
 ---
 
 # Integral- og differentialregning – kort

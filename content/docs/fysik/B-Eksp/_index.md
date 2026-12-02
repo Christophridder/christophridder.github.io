@@ -27,3 +27,4 @@ Eksperiemter med kursiv er fra 1g fysik C men bliver opgivet til fysik B
 | 16 | Boyle Mariottes lov| Tryk og gasser|
 | 17 | Gay Lussac 1| Tryk og gasser|
 | 18 | Arduino| Sensorer|
+| 19 | [Spektrallinjer med goniometer]({{< relref "/docs/fysik/B-Eksp/spektrallinjer" >}}) | Atomfysik (opgave 3 er A-niveau) |

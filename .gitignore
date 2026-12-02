@@ -3,3 +3,9 @@ public/
 # Kova-billeder der ikke er copyright-tjekket (synkes via Nextcloud, ikke git)
 content/docs/fysik/slides/kova/arbejdsdag-slide/
 content/docs/fysik/slides/kova/*.odp
+
+# Midlertidig preview-pakke fra Claude (kan slettes)
+_to_delete/prev.tgz
+
+# Store testpakker fra Claude (må ikke med i git)
+Claude outputs/_to_delete/

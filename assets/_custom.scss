@@ -87,3 +87,48 @@ details.sp-blok { border-left: 4px solid var(--sp-farve, #2c3e50) !important; }
 details.sp-blok > summary.sp-navn { color: var(--sp-farve, #2c3e50); }
 a.sp-ekstern::after { content: " ↗"; font-size: .8em; }
 ul.sp-pensum li { margin: .2rem 0; }
+
+/* Forside: heltebillede og genvejskort */
+.forside-hero {
+  margin: 0 0 2rem;
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, .25);
+  }
+  figcaption {
+    margin-top: .5rem;
+    text-align: right;
+    font-style: italic;
+    font-size: .95rem;
+    color: #777;
+    &::before { content: "— "; }
+  }
+}
+
+.forside-kort {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: .8rem;
+  margin: 1.8rem 0 2.2rem;
+  a {
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+    padding: 1rem;
+    border-radius: 10px;
+    border-top: 4px solid #e67e22;
+    background: rgba(230, 126, 34, .07);
+    color: #2c3e50;
+    text-decoration: none;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, .12);
+  }
+  span { font-size: 1.6rem; }
+  small { color: #777; }
+}

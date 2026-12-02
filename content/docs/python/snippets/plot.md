@@ -7,6 +7,8 @@ weight: 3
 
 Find det, du skal bruge, og kopiér linjen ind i dit eget plot. Alle linjer skal stå **før** `plt.show()`.
 
+Tal fra beregninger ind i titler og labels: se [Print og f-strings]({{< relref "/docs/python/snippets/print-fstrings#f-strings-i-grafer" >}}).
+
 **Indhold:** [Skabelon](#skabelon) · [Farver og linjer](#farver-linjer-og-markører) · [Akser](#aksetitler-og-aksegrænser) · [Ticks](#ticks-tal-på-akserne) · [Gitter](#gitter) · [Vandrette og lodrette linjer](#vandrette-og-lodrette-linjer) · [Tekst og formler](#tekst-og-formler) · [Forklaring](#forklaring-legend) · [Subplots](#subplots--flere-grafer-ved-siden-af-hinanden) · [Akser gennem (0,0)](#akser-gennem-0-0) · [Fejlstænger](#fejlstænger) · [Log-akse](#logaritmisk-akse) · [Søjlediagram](#søjlediagram) · [Gem](#gem-figuren)
 
 ## Skabelon

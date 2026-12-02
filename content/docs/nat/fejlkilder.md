@@ -29,6 +29,8 @@ Dette er fejl, der skyldes ukontrollerbare omstændigheder, og som har samme san
 
 **Præcision** beskriver hvor tæt dine målinger ligger i forhold til hinanden, mens **nøjagtighed** beskriver hvor nøje dine målinger passer med den sande værdi. Man kan have høj præcision uden høj nøjagtighed, og omvendt.
 
+Læs mere og se eksempler på siden [Præcision og nøjagtighed]({{< relref "/docs/nat/praecision-noejagtighed" >}}).
+
 ---
 
 *Siderne er lavet af Christoph Ridder med hjælp af flere fysik-A-B-C-hold på Egaa Gymnasium 2020 2025. Feedback gerne til cr@egaa-gym.dk*

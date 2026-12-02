@@ -1,6 +1,6 @@
 ---
 title: "Trigonometri"
-weight: 4
+weight: 5
 ---
 
 # Trigonometri: sin, cos, tan – radianer og grader
