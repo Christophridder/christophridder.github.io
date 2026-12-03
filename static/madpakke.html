@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madpakke-effekten</title>
+<style>
+:root{
+  --bg:#f6f5f1; --card:#ffffff; --ink:#1d1f22; --muted:#626872; --line:#e2e0da;
+  --accent:#1f6f5c; --accent2:#c9772b; --bar:#1f6f5c; --barbg:#e9eee9; --sel:#eef5f1;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#15171a; --card:#1e2125; --ink:#eceae4; --muted:#a3a8b0; --line:#30343a;
+    --accent:#5cc3a4; --accent2:#e2a15f; --bar:#5cc3a4; --barbg:#2a2f33; --sel:#1d2d28;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15171a; --card:#1e2125; --ink:#eceae4; --muted:#a3a8b0; --line:#30343a;
+  --accent:#5cc3a4; --accent2:#e2a15f; --bar:#5cc3a4; --barbg:#2a2f33; --sel:#1d2d28;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:24px 16px 40px}
+h1{font-size:1.9rem;margin:0 0 4px}
+h2{font-size:1.25rem;margin:28px 0 10px}
+.sub{color:var(--muted);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+label.f{display:block;font-size:.85rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+input[type=number]{width:100%;padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.item h3{margin:0 0 4px;font-size:1.05rem}
+.hint{font-size:.85rem;color:var(--muted);margin:0 0 10px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{border:2px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;transition:border-color .15s,background .15s}
+.opt.on{border-color:var(--accent);background:var(--sel)}
+.opt .head{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:8px}
+.opt input[type=radio]{width:18px;height:18px;accent-color:var(--accent);margin:0}
+.opt .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.qty{margin-top:10px;max-width:240px}
+.res{margin-top:10px;font-size:.95rem}
+.res b{color:var(--accent)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi .v{font-size:1.45rem;font-weight:700;color:var(--accent)}
+.kpi .l{font-size:.85rem;color:var(--muted)}
+.sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:12px}
+.bars .b{display:grid;grid-template-columns:150px 1fr 90px;gap:8px;align-items:center;margin:5px 0;font-size:.9rem}
+.bars .t{height:16px;background:var(--barbg);border-radius:8px;overflow:hidden}
+.bars .t i{display:block;height:100%;background:var(--bar)}
+.bars .n{text-align:right;font-variant-numeric:tabular-nums}
+.note{border-left:4px solid var(--accent2);padding:8px 12px;background:var(--card);border-radius:6px;font-size:.92rem}
+.small{font-size:.82rem;color:var(--muted)}
+@media (max-width:560px){.opts{grid-template-columns:1fr}.bars .b{grid-template-columns:100px 1fr 72px}h1{font-size:1.5rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Madpakke-effekten</h1>
+  <p class="sub">Hvad betyder små hverdagsvalg for en gymnasieelevs økonomi – på en måned, et år, i 1.–3.g og frem til pension?</p>
+
+  <div class="note"><b>Alle priser er skøn – ret dem selv.</b> Kun iPhone 17-prisen er slået op (vejledende pris fra 7.499 kr, efterår 2025). Klik på den mulighed, <i>du</i> vælger – besparelsen regnes i forhold til den dyre mulighed.</div>
+
+  <h2>Forudsætninger</h2>
+  <div class="card grid">
+    <div><label class="f">Timeløn (kr)</label><input type="number" id="loen" value="120" min="1"></div>
+    <div><label class="f">Afkast pr. år (%)</label><input type="number" id="r" value="4" step="0.5" min="0" max="12"></div>
+    <div><label class="f">Alder i 1.g</label><input type="number" id="alder" value="16" min="14" max="25"></div>
+  </div>
+
+  <div class="sticky">
+    <div class="kpis">
+      <div class="kpi"><div class="v" id="kMd">–</div><div class="l">sparet pr. måned</div></div>
+      <div class="kpi"><div class="v" id="kAar">–</div><div class="l">sparet pr. år</div></div>
+      <div class="kpi"><div class="v" id="kGym">–</div><div class="l">sparet i 1.–3.g</div></div>
+      <div class="kpi"><div class="v" id="kTimer">–</div><div class="l">så mange timers fritidsjob svarer besparelsen til pr. måned</div></div>
+      <div class="kpi"><div class="v" id="k65">–</div><div class="l">opsparingen fra 1.–3.g er vokset til ved 65 år*</div></div>
+    </div>
+  </div>
+
+  <h2>Dine valg</h2>
+  <div id="items"></div>
+
+  <h2>Hvad betyder mest?</h2>
+  <div class="card bars" id="bars"></div>
+  <p class="small">* Det, du sparer i 1.–3.g, investeres løbende i 36 måneder og står derefter urørt til du er 65. Afkastet er "realt" (efter inflation), så beløbet er i nutidskroner. 4 % er et forsigtigt skøn for en bred aktieportefølje over lang tid – det kan blive både mere og mindre, og der er ikke trukket skat.</p>
+  <p class="small">Skole-poster (frokost, kaffe, snacks, vand) tælles 10 måneder om året – der er ferie. Øvrige poster tælles 12 måneder. 1 måned = 52/12 ≈ 4,33 uger.</p>
+</div>
+
+<script>
+const items = [
+  {id:'mad', navn:'Frokost', kort:'Frokost', skole:true, valg:1, pu:'kr/dag',
+    opts:[{t:'Køber frokost', p:50},{t:'Madpakke', p:15}], q:{label:'Dage pr. måned', v:20}},
+  {id:'kaffe', navn:'Kaffe / energidrik', kort:'Kaffe/energidrik', skole:true, valg:0, pu:'kr/stk',
+    opts:[{t:'Køber i kiosk/café', p:30},{t:'Med hjemmefra', p:5}], q:{label:'Antal pr. måned', v:10}},
+  {id:'snack', navn:'Snacks og slik', kort:'Snacks', skole:true, valg:0, pu:'kr/gang',
+    opts:[{t:'Køber i kiosk', p:25},{t:'Med hjemmefra', p:8}], q:{label:'Antal pr. måned', v:12}},
+  {id:'vand', navn:'Vand', kort:'Vand', skole:true, valg:0, pu:'kr/stk',
+    opts:[{t:'Køber flaskevand', p:20},{t:'Genbrugsflaske', p:0}], q:{label:'Antal pr. måned', v:8}},
+  {id:'transport', navn:'Transport til skole', kort:'Transport', valg:1, pu:'kr/md',
+    opts:[{t:'Bus / knallert', p:300},{t:'Cykel (vedligehold)', p:40}]},
+  {id:'mobil', navn:'Mobiltelefon', kort:'Mobil', valg:1, varig:true,
+    opts:[{t:'Ny iPhone 17', p:7499, l:36},{t:'Billig iPhone / Android', p:2500, l:72}]},
+  {id:'abon', navn:'Mobilabonnement', kort:'Abonnement', valg:0, pu:'kr/md',
+    opts:[{t:'Stort abonnement', p:249},{t:'Billigt abonnement', p:99}]},
+  {id:'stream', navn:'Streaming', kort:'Streaming', valg:0, pu:'kr/md',
+    opts:[{t:'3 tjenester', p:330},{t:'1 tjeneste', p:110}]},
+  {id:'takeaway', navn:"McDonald's / takeaway", kort:"McD/takeaway", valg:0, pu:'kr/gang',
+    opts:[{t:"McDonald's / takeaway", p:100},{t:'Laver mad selv', p:35}], q:{label:'Gange om ugen', v:2, uge:true}},
+  {id:'toj', navn:'Tøjbudget om måneden', kort:'Tøj', valg:0, pu:'kr/md',
+    opts:[{t:'Nyt tøj', p:600},{t:'Genbrug / Vinted', p:250}]},
+  {id:'spil', navn:'Køb i spil (skins, in-app)', kort:'Køb i spil', valg:0, pu:'kr/md',
+    opts:[{t:'Køber i spil', p:150},{t:'Sjældent / aldrig', p:20}]}
+];
+
+const fmt = v => Math.round(v).toLocaleString('da-DK') + ' kr';
+const $ = id => document.getElementById(id);
+
+function optFields(it, o, i){
+  let h = `<div><label class="f">Pris (${it.varig ? 'kr' : it.pu})</label><input type="number" data-id="${it.id}" data-o="${i}" data-k="p" value="${o.p}" min="0"></div>`;
+  if (it.varig) h += `<div><label class="f">Levetid (mdr)</label><input type="number" data-id="${it.id}" data-o="${i}" data-k="l" value="${o.l}" min="1"></div>`;
+  return h;
+}
+
+function render(){
+  $('items').innerHTML = items.map(it => `
+    <div class="card item">
+      <h3>${it.navn}</h3>
+      <p class="hint">Vælg det, du gør:</p>
+      <div class="opts">
+        ${it.opts.map((o,i) => `
+          <label class="opt ${it.valg===i?'on':''}" id="o_${it.id}_${i}">
+            <div class="head"><input type="radio" name="${it.id}" value="${i}" ${it.valg===i?'checked':''}>${o.t}</div>
+            <div class="fields">${optFields(it,o,i)}</div>
+          </label>`).join('')}
+      </div>
+      ${it.q ? `<div class="qty"><label class="f">${it.q.label}</label><input type="number" data-id="${it.id}" data-k="q" value="${it.q.v}" min="0"></div>` : ''}
+      <div class="res" id="s_${it.id}"></div>
+    </div>`).join('');
+
+  $('items').querySelectorAll('input').forEach(inp => inp.addEventListener('input', e => {
+    const el = e.target, it = items.find(x => x.id === (el.dataset.id || el.name));
+    if (!it) return;
+    if (el.type === 'radio'){
+      it.valg = +el.value;
+      it.opts.forEach((_,i) => $(`o_${it.id}_${i}`).classList.toggle('on', i === it.valg));
+    } else if (el.dataset.k === 'q') it.q.v = parseFloat(el.value) || 0;
+    else it.opts[+el.dataset.o][el.dataset.k] = parseFloat(el.value) || 0;
+    calc();
+  }));
+}
+
+function costMonth(it, o){
+  if (it.varig) return o.p / Math.max(o.l, 1);
+  let n = 1;
+  if (it.q) n = it.q.uge ? it.q.v * 52 / 12 : it.q.v;
+  return o.p * n;
+}
+
+function calc(){
+  const r = (parseFloat($('r').value) || 0) / 100;
+  const alder = parseFloat($('alder').value) || 16;
+  const loen = parseFloat($('loen').value) || 1;
+  let md = 0, aar = 0;
+  const rows = [];
+  items.forEach(it => {
+    const dyr = costMonth(it, it.opts[0]);
+    const min = costMonth(it, it.opts[it.valg]);
+    const spar = dyr - min;
+    const mdr = it.skole ? 10 : 12;
+    const potentiale = (dyr - costMonth(it, it.opts[1])) * mdr;
+    $('s_'+it.id).innerHTML = it.valg === 1
+      ? `Din udgift: ${fmt(min)} pr. måned · <b>sparer ${fmt(spar)} pr. måned · ${fmt(spar*mdr)} pr. år</b>`
+      : `Din udgift: ${fmt(min)} pr. måned · du kunne spare ${fmt(potentiale)} pr. år`;
+    md += spar; aar += spar * mdr;
+    rows.push({navn: it.kort, y: potentiale, on: it.valg === 1});
+  });
+  const rm = Math.pow(1 + r, 1/12) - 1;
+  const mAvg = aar / 12;
+  const fv36 = rm > 0 ? mAvg * (Math.pow(1 + rm, 36) - 1) / rm : mAvg * 36;
+  const v65 = fv36 * Math.pow(1 + r, Math.max(65 - (alder + 3), 0));
+
+  $('kMd').textContent = fmt(md);
+  $('kAar').textContent = fmt(aar);
+  $('kGym').textContent = fmt(aar * 3);
+  $('kTimer').textContent = (md / loen).toLocaleString('da-DK', {maximumFractionDigits:1}) + ' t';
+  $('k65').textContent = fmt(v65);
+
+  rows.sort((a,b) => b.y - a.y);
+  const max = Math.max(...rows.map(x => x.y), 1);
+  $('bars').innerHTML = '<div class="small" style="margin-bottom:6px">Mulig besparelse pr. år for hver post (grøn = du har valgt den billige, grå = ikke valgt)</div>' +
+    rows.map(x => `<div class="b"><span>${x.navn}</span><div class="t"><i style="width:${Math.max(x.y,0)/max*100}%;${x.on?'':'opacity:.3'}"></i></div><span class="n">${fmt(x.y)}</span></div>`).join('');
+}
+
+['loen','r','alder'].forEach(id => $(id).addEventListener('input', calc));
+render(); calc();
+</script>
+</body>
+</html>

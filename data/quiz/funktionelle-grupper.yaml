@@ -1,0 +1,231 @@
+# Quiz og byt – Funktionelle grupper (Kemi B)
+# Find de funktionelle grupper: 14 kort med én gruppe + 16 kendte molekyler.
+# Billeder: static/img/quiz-funktionelle-grupper/  (lav dem med scripts/quizkort/graphs_funktionelle_grupper.py)
+# Print-PDF: python3 scripts/quizkort/build_pdf.py funktionelle-grupper
+#   print_uden_svar: true  -> PDF'en får hverken svar eller hint (de står kun på hjemmesiden)
+
+titel: "Quiz og byt – Funktionelle grupper"
+print_uden_svar: true
+maerke_filter: "Lægemidler"
+typer:
+  en:    { label: "Én gruppe",        farve: "2471A3" }
+  kendt: { label: "Kendte molekyler", farve: "CA6F1E" }
+
+kort:
+
+# ---------- Én gruppe ----------
+- nr: 1
+  type: en
+  spm: 'Hvilken funktionel gruppe har **ethanol**?'
+  billede: q01
+  svar: 'alkohol (hydroxygruppe, $\ce{-OH}$)'
+  hint: 'Navnet ender på *-ol*.'
+
+- nr: 2
+  type: en
+  spm: 'Hvilken funktionel gruppe har **ethanal**?'
+  billede: q02
+  svar: 'aldehyd ($\ce{-CHO}$)'
+  hint: '$\ce{C=O}$ sidder for enden af kæden – med et H på C-atomet.'
+
+- nr: 3
+  type: en
+  spm: 'Hvilken funktionel gruppe har **propanon (acetone)**?'
+  billede: q03
+  svar: 'keton'
+  hint: '$\ce{C=O}$ sidder inde i kæden – med C på begge sider.'
+
+- nr: 4
+  type: en
+  spm: 'Hvilken funktionel gruppe har **ethansyre (eddikesyre)**?'
+  billede: q04
+  svar: 'carboxylsyre ($\ce{-COOH}$)'
+  hint: '$\ce{C=O}$ og $\ce{OH}$ sidder på samme C-atom.'
+
+- nr: 5
+  type: en
+  spm: 'Hvilken funktionel gruppe har **ethylamin**?'
+  billede: q05
+  svar: 'amin ($\ce{-NH2}$)'
+  hint: 'Der er et N – men ingen $\ce{C=O}$.'
+
+- nr: 6
+  type: en
+  spm: 'Hvilken funktionel gruppe har **ethanamid**?'
+  billede: q06
+  svar: 'amid ($\ce{-CONH2}$)'
+  hint: 'N sidder direkte på C-atomet i en $\ce{C=O}$.'
+
+- nr: 7
+  type: en
+  spm: 'Hvilken funktionel gruppe har **diethylether**?'
+  billede: q07
+  svar: 'ether ($\ce{R-O-R}''$)'
+  hint: 'O sidder mellem to C-atomer, og der er ingen $\ce{C=O}$.'
+
+- nr: 8
+  type: en
+  spm: 'Hvilken funktionel gruppe har **ethylethanoat**?'
+  billede: q08
+  svar: 'ester ($\ce{R-COO-R}''$)'
+  hint: '$\ce{C=O}$ med et O, der fortsætter til en ny kulstofkæde.'
+
+- nr: 9
+  type: en
+  spm: 'Hvilken funktionel gruppe har **benzen**?'
+  billede: q09
+  svar: 'aromat (benzenring)'
+  hint: 'En ring af 6 C med skiftevis enkelt- og dobbeltbindinger.'
+
+- nr: 10
+  type: en
+  spm: 'Hvilken funktionel gruppe har **butanal**?'
+  billede: q10
+  svar: 'aldehyd'
+  hint: 'Navnet ender på *-al*. Hvor sidder $\ce{C=O}$?'
+
+- nr: 11
+  type: en
+  spm: 'Hvilken funktionel gruppe har **butanon**?'
+  billede: q11
+  svar: 'keton'
+  hint: 'Navnet ender på *-on*. Hvor sidder $\ce{C=O}$?'
+
+- nr: 12
+  type: en
+  spm: 'Hvilken funktionel gruppe har **butansyre (lugt af harsk smør)**?'
+  billede: q12
+  svar: 'carboxylsyre'
+  hint: 'Navnet ender på *-syre*.'
+
+- nr: 13
+  type: en
+  spm: 'Hvilken funktionel gruppe har **ethylbutanoat (duft af ananas)**?'
+  billede: q13
+  svar: 'ester'
+  hint: 'Navnet ender på *-oat*. Mange estere dufter af frugt.'
+
+- nr: 14
+  type: en
+  spm: 'Hvilken funktionel gruppe har **urinstof**?'
+  billede: q14
+  svar: 'amid (to $\ce{NH2}$ på samme $\ce{C=O}$)'
+  hint: 'Sidder N direkte på en $\ce{C=O}$?'
+
+# ---------- Kendte molekyler ----------
+- nr: 15
+  type: kendt
+  spm: 'Find de **2** slags funktionelle grupper i **mælkesyre (sur mælk, trætte muskler)**.'
+  billede: q15
+  svar: 'Carboxylsyre og alkohol'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 16
+  type: kendt
+  spm: 'Find de **2** slags funktionelle grupper i **glycin (den mindste aminosyre)**.'
+  billede: q16
+  svar: 'Amin og carboxylsyre'
+  hint: 'Navnet *amino*-syre siger det hele.'
+
+- nr: 17
+  type: kendt
+  spm: 'Find de **2** slags funktionelle grupper i **benzaldehyd (duft af marcipan)**.'
+  billede: q17
+  svar: 'Aldehyd og benzenring'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 18
+  type: kendt
+  spm: 'Find den funktionelle gruppe i **mentol (pebermynte)**.'
+  billede: q18
+  svar: 'Alkohol'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 19
+  type: kendt
+  spm: 'Find de **2** slags funktionelle grupper i **carvon (kommen og grøn mynte)**.'
+  billede: q19
+  svar: 'Keton og alken ($\ce{C=C}$)'
+  hint: 'Der er to $\ce{C=C}$, men de tæller som én slags gruppe.'
+
+- nr: 20
+  type: kendt
+  spm: 'Find de **4** slags funktionelle grupper i **vanillin (vanilje)**.'
+  billede: q20
+  svar: 'Aldehyd, ether, phenol (OH på ringen) og benzenring'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 21
+  type: kendt
+  maerke: Lægemiddel
+  spm: 'Find de **3** slags funktionelle grupper i **aspirin**.'
+  billede: q21
+  svar: 'Carboxylsyre, ester og benzenring'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 22
+  type: kendt
+  maerke: Lægemiddel
+  spm: 'Find de **3** slags funktionelle grupper i **paracetamol**.'
+  billede: q22
+  svar: 'Amid, phenol (OH på ringen) og benzenring'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 23
+  type: kendt
+  maerke: Lægemiddel
+  spm: 'Find de **2** slags funktionelle grupper i **ibuprofen**.'
+  billede: q23
+  svar: 'Carboxylsyre og benzenring'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 24
+  type: kendt
+  spm: 'Find de **3** slags funktionelle grupper i **testosteron**.'
+  billede: q24
+  svar: 'Keton, alkohol og alken ($\ce{C=C}$)'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 25
+  type: kendt
+  spm: 'Find de **3** slags funktionelle grupper i **østradiol (et østrogen)**.'
+  billede: q25
+  svar: 'Phenol (OH på ringen), alkohol og benzenring'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 26
+  type: kendt
+  spm: 'Find de **4** slags funktionelle grupper i **adrenalin**.'
+  billede: q26
+  svar: 'Amin, alkohol, phenol (to OH på ringen) og benzenring'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 27
+  type: kendt
+  maerke: Lægemiddel
+  spm: 'Find de **3** slags funktionelle grupper i **benzocain (lokalbedøvelse)**.'
+  billede: q27
+  svar: 'Amin, ester og benzenring'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 28
+  type: kendt
+  maerke: Lægemiddel
+  spm: 'Find de **3** slags funktionelle grupper i **lidokain (bedøvelse hos tandlægen)**.'
+  billede: q28
+  svar: 'Amid, amin og benzenring'
+  hint: 'Der er to N. Sidder de på en $\ce{C=O}$?'
+
+- nr: 29
+  type: kendt
+  spm: 'Find de **2** slags funktionelle grupper i **glucose (åben form)**.'
+  billede: q29
+  svar: 'Aldehyd og alkohol (fem OH-grupper)'
+  hint: 'Find først alle O og N. Spørg så: sidder de på en $\ce{C=O}$? Glem ikke benzenringen.'
+
+- nr: 30
+  type: kendt
+  spm: 'Find de **5** slags funktionelle grupper i **aspartam (sødestof i light-sodavand)**.'
+  billede: q30
+  svar: 'Amin, carboxylsyre, amid, ester og benzenring'
+  hint: 'Tjek hvert O og N: sidder det på en $\ce{C=O}$?'

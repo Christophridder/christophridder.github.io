@@ -31,6 +31,7 @@ I nyere eksamensopgaver står energier ofte i **attojoule**, aJ, i stedet for eV
 nm er meter med et præfiks.
 
 {{< hint warning >}}
+
 **Husk de tre omregninger**
 
 $$1\ \text{aJ} = 10^{-18}\ \text{J}$$
