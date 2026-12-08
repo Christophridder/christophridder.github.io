@@ -7,7 +7,7 @@ aliases:
   - /docs/fysik/emner-a/elektriske-og-magnetiske-felter/elektrisk-felt/
 ---
 
-**Niveau: Fysik A** · **Emne: Elektriske felter** · **Demonstration: pladekondensator**
+**Niveau: Fysik A** · **Emne: Elektriske felter** · **Demonstration: pladekondensator**,  **elektrisk felt i kar**
 
 Forløbet starter med punktladninger og Coulombs lov. Derfra indføres det elektriske
 felt, feltet om en kuglesymmetrisk ladning og det homogene felt. Undervejs udledes
@@ -43,14 +43,14 @@ dem og er lige store og modsat rettede (Newtons 3. lov):
 
 Den franske fysiker Charles-Augustin de Coulomb målte i 1785, hvor stor kraften er:
 
-$$F = k \cdot \frac{|q_1| \cdot |q_2|}{r^2}$$
+$$F = k_C \cdot \frac{|q_1| \cdot |q_2|}{r^2}$$
 
 hvor
 
 - $F$ er kraften mellem ladningerne i newton, $[\text{N}]$
 - $q_1$ og $q_2$ er ladningerne i coulomb, $[\text{C}]$
 - $r$ er afstanden mellem centrene i meter, $[\text{m}]$
-- $k = 8{,}99 \cdot 10^{9}\ \text{N·m}^2/\text{C}^2$ er **Coulombkonstanten**. Den skrives også $k = \dfrac{1}{4\pi\varepsilon_0}$, hvor $\varepsilon_0 = 8{,}854 \cdot 10^{-12}\ \text{C}^2/(\text{N·m}^2)$.
+- $k_C = 8{,}99 \cdot 10^{9}\ \text{N·m}^2/\text{C}^2$ er **Coulombkonstanten**. Den skrives også $k_C = \dfrac{1}{4\pi\varepsilon_0}$, hvor $\varepsilon_0 = 8{,}854 \cdot 10^{-12}\ \text{C}^2/(\text{N·m}^2)$.
 
 Formlen giver størrelsen. **Retningen** finder du ud fra fortegnene: Ens ladninger
 frastøder hinanden, og modsatte ladninger tiltrækker hinanden.
@@ -88,6 +88,12 @@ Enheden er N/C, som også kan skrives V/m. Feltet er en **vektor**. Det peger de
 en *positiv* prøveladning ville blive skubbet. En negativ ladning, fx en elektron,
 skubbes modsat feltet.
 
+Her er 3 film som man kan se omkring emnet. 
+
+1. [Khan academi 1 omkring selve begrebet elektrisk felt](https://www.youtube.com/watch?v=_4VC3IHbuW8)
+1. [Khan academi 2 omkring kraft på en ladning i et E-felt](https://www.youtube.com/watch?v=Z_ddImEdmCQ)
+1. [Forlæsning med fede forsøg. Start 10:00 min hen i foredraget](https://www.youtube.com/watch?v=x1-SibwIPM4)
+
 ### Feltlinjer
 
 Feltet tegnes med **feltlinjer**:
@@ -114,18 +120,18 @@ kvadratet på afstanden – ligesom tyngdefeltet.
 En ladning $q$ i afstanden $r$ fra en kuglesymmetrisk ladning $Q$ har den **elektriske
 potentielle energi**
 
-$$E_{\text{pot}} = k \cdot \frac{q \cdot Q}{r}$$
+$$E_{\text{pot}} = k_C \cdot \frac{q \cdot Q}{r}$$
 
 Her skal fortegnene med: Ens ladninger giver positiv energi, modsatte giver negativ.
 Når ladningen bevæger sig frit, er den **mekaniske energi bevaret**:
 
-$$E_{\text{mek}} = \tfrac{1}{2} \cdot m \cdot v^2 + k \cdot \frac{q \cdot Q}{r} = \text{konstant}$$
+$$E_{\text{mek}} = \tfrac{1}{2} \cdot m \cdot v^2 + k_C \cdot \frac{q \cdot Q}{r} = \text{konstant}$$
 
 > **Regneeksempel: Rutherfords forsøg.** En alfapartikel ($q = 2e$) med den kinetiske
 > energi $5{,}0\text{ MeV}$ skydes direkte mod en guldkerne ($Q = 79e$). Hvor tæt kommer den?
 > Langt væk er al energien kinetisk. I det nærmeste punkt står partiklen stille, og al
 > energien er potentiel:
-> $$E_{\text{kin}} = k \cdot \frac{q \cdot Q}{r_{\text{min}}} \quad\Longrightarrow\quad r_{\text{min}} = \frac{k \cdot 2e \cdot 79e}{E_{\text{kin}}} = \frac{8{,}99 \cdot 10^9 \cdot 2 \cdot 79 \cdot (1{,}602 \cdot 10^{-19})^2}{5{,}0 \cdot 10^6 \cdot 1{,}602 \cdot 10^{-19}}\ \text{m} = 4{,}6 \cdot 10^{-14}\text{ m}$$
+> $$E_{\text{kin}} = k_C \cdot \frac{q \cdot Q}{r_{\text{min}}} \quad\Longrightarrow\quad r_{\text{min}} = \frac{k_C \cdot 2e \cdot 79e}{E_{\text{kin}}} = \frac{8{,}99 \cdot 10^9 \cdot 2 \cdot 79 \cdot (1{,}602 \cdot 10^{-19})^2}{5{,}0 \cdot 10^6 \cdot 1{,}602 \cdot 10^{-19}}\ \text{m} = 4{,}6 \cdot 10^{-14}\text{ m}$$
 > Det er ca. 1000 gange mindre end selve atomet. Sådan fandt Rutherford ud af, at atomet
 > har en meget lille kerne.
 
@@ -229,7 +235,7 @@ Det elektriske felt egner sig især til demonstration.
 
 ## Opgaver
 
-Brug $k = 8{,}99 \cdot 10^{9}\ \text{N·m}^2/\text{C}^2$, $e = 1{,}602 \cdot 10^{-19}\text{ C}$ og $m_e = 9{,}109 \cdot 10^{-31}\text{ kg}$.
+Brug $k_C = 8{,}99 \cdot 10^{9}\ \text{N·m}^2/\text{C}^2$, $e = 1{,}602 \cdot 10^{-19}\text{ C}$ og $m_e = 9{,}109 \cdot 10^{-31}\text{ kg}$.
 
 **Opgave 1.** To punktladninger på $+2{,}0 \cdot 10^{-9}\text{ C}$ og $+3{,}0 \cdot 10^{-9}\text{ C}$ er
 $0{,}20\text{ m}$ fra hinanden. Bestem kraften mellem dem. Tiltrækker eller frastøder de hinanden?

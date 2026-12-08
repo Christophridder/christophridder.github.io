@@ -9,3 +9,6 @@ _to_delete/prev.tgz
 
 # Store testpakker fra Claude (må ikke med i git)
 Claude outputs/_to_delete/
+
+# Klikbare .odp-præsentationer (spejler content/docs, synkes via Nextcloud, ikke git)
+_praesentationer/

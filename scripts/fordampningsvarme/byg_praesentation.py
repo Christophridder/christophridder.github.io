@@ -3,7 +3,16 @@ Layout og typografi fra KE-organisk-kemi-navngivning-reaktioner.odp (skabelon).
 Formler tegnes som PNG med matplotlib (mathtext, STIX). Figurerne er PNG'er af crsite-SVG'erne
 (static/img/fordampningsvarme/, renderet med Playwright i 3x).
 
-Kør:  python3 byg_praesentation.py <skabelon.odp> <ud.odp> <mappe med figur-PNG'er>
+Kør:  python3 byg_praesentation.py [<skabelon.odp> [<ud.odp> [<mappe med figur-PNG'er>]]]
+
+Præsentationerne ligger i crsite/_praesentationer/ (spejler content/docs, gitignoret, synkes via Nextcloud).
+Standardstier uden argumenter:
+  skabelon: _praesentationer/kemi/emner-b/Organisk/KE-organisk-kemi-navngivning-reaktioner.odp
+  ud:       _praesentationer/fysik/C-Eksp/FY-smeltevarme-fordampningsvarme-ny.odp
+            (ikke den rigtige fil, så håndrettelser i LibreOffice ikke overskrives)
+  figurer:  _praesentationer/fysik/C-Eksp/_byg/figurer/  (PNG'er; lav dem med
+            cp static/img/fordampningsvarme/*.svg <mappen> && node scripts/fordampningsvarme/render.js <mappen>/*.svg)
+Formel-PNG'er skrives til _praesentationer/fysik/C-Eksp/_byg/formler/.
 """
 import os, re, sys, zipfile, hashlib, struct
 from xml.sax.saxutils import escape
@@ -13,8 +22,14 @@ import matplotlib.pyplot as plt
 plt.rcParams["mathtext.fontset"] = "stix"
 
 HER = os.path.dirname(os.path.abspath(__file__))
-IMG = os.path.join(HER, "img"); os.makedirs(IMG, exist_ok=True)
-skabelon, ud, FIG = sys.argv[1], sys.argv[2], sys.argv[3]
+REPO = os.path.abspath(os.path.join(HER, "..", ".."))
+PRAES = os.path.join(REPO, "_praesentationer")
+BYG = os.path.join(PRAES, "fysik", "C-Eksp", "_byg")
+IMG = os.path.join(BYG, "formler"); os.makedirs(IMG, exist_ok=True)
+standard = [os.path.join(PRAES, "kemi", "emner-b", "Organisk", "KE-organisk-kemi-navngivning-reaktioner.odp"),
+            os.path.join(PRAES, "fysik", "C-Eksp", "FY-smeltevarme-fordampningsvarme-ny.odp"),
+            os.path.join(BYG, "figurer")]
+skabelon, ud, FIG = (sys.argv[1:] + standard[len(sys.argv) - 1:])[:3]
 
 SORT, NY, BLAA, GRAA = "#222222", "#c2410c", "#1d4ed8", "#6b7280"
 DPI, FS = 200, 30          # alle formler i samme skala -> samme skriftstørrelse på slides
