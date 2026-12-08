@@ -108,9 +108,9 @@ Feltet tegnes med **feltlinjer**:
 ### Feltet om en kuglesymmetrisk ladning
 
 Sætter du en prøveladning $q$ i afstanden $r$ fra en punktladning $Q$, giver Coulombs
-lov kraften $F = k \cdot \dfrac{Q \cdot q}{r^2}$. Divider med $q$, så får du feltet:
+lov kraften $F = k_C \cdot \dfrac{Q \cdot q}{r^2}$. Divider med $q$, så får du feltet:
 
-$$E = \frac{F}{q} = k \cdot \frac{Q}{r^2}$$
+$$E = \frac{F}{q} = k_C \cdot \frac{Q}{r^2}$$
 
 Feltet afhænger kun af den ladning, der *skaber* det, og af afstanden. Det aftager med
 kvadratet på afstanden – ligesom tyngdefeltet.
