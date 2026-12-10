@@ -21,6 +21,12 @@ Hvis jeg var jer så vil jeg starte med at browse de her uni-sider (lige nedenun
 - [Liste over alle SRP-/SOP-forløb – Faculty of Natural Sciences](https://nat.au.dk/samarbejde/skoler-og-gymnasier/tilbud-til-gymnasieelever/lav-dit-srp-forloeb-hos-os/liste-over-alle-srp-forloeb)
 - [SOP og SRP – Institut for Fysik og Astronomi](https://phys.au.dk/vidensudveksling/for-fysiklaereren/sop-og-srp)
 - [SRP og SOP – Institut for Kemi](https://chem.au.dk/stx-og-htx/srp-og-sop)
+- [SRP-holdøvelser – Institut for Kemi](https://chem.au.dk/stx-og-htx/srp-og-sop/sop-holdoevelse-og-srp-holdoevelse) – for Kemi A/B eller Bioteknologi A, afholdes i uge 9 2027. **Tilmelding 5.–19. januar 2027**
+- [Forskningspraktik i din SRP – Institut for Kemi](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb) – 10 forløb, 1–2 dage i en rigtig forskningsgruppe
+- [SRP – Institut for Matematik](https://math.au.dk/samarbejde/srp) – fx matematiske modeller i molekylær evolution (Ma + Bi) og matematikken bag valgsystemer (Ma + Sa)
+- [SRP – Molekylærbiologi og Genetik (MBG)](https://mbg.au.dk/studieretningsprojektstudieomraadeprojekt-for-3gere) – enzymer og proteiner, Bi/Bt + Ke (+ Ma/Fy)
+- [SRP-forløb – Institut for Geoscience](https://geo.au.dk/samarbejde/for-gymnasier-og-skoler/srp-forloeb-paa-geoscience) – geotermi, råstoffer, satellitter, jordskælv (Naturgeografi/Geovidenskab A)
+- [SRP og SOP – Institut for Datalogi](https://cs.au.dk/da/kontakt/gymnasiesamarbejde/srp-og-sop-opgaver) – informatik kombineret med matematik, dansk, samfundsfag eller historie
 
 **Aalborg Universitet (AAU)**
 - [Hjælp til gymnasieopgaver (SRP/SOP) – samlet oversigt](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver)
@@ -29,15 +35,18 @@ Hvis jeg var jer så vil jeg starte med at browse de her uni-sider (lige nedenun
 - [Find SDU's tilbud til gymnasier og grundskoler](https://www.sdu.dk/da/samarbejde/undervisningstilbud/findtilbud)
 - [SRP, SOP og SSO med naturvidenskab som kernefag](https://www.sdu.dk/da/samarbejde/undervisningstilbud/findtilbud/tilbud/srp-sop-sso-naturvidenskab)
 - [SRP og SOP i Fysik](https://www.sdu.dk/da/om-sdu/institutter-centre/fysik_kemi_og_farmaci/gymnasier/outreachifysik/srpfysik)
+- [Naturvidenskabelig SRP-dag – lørdag 30. januar 2027](https://www.sdu.dk/da/uddannelse/moedsdu/nat-srp-dag) – gratis, fem workshops (differentialligninger, kvantefysik, lidokain-syntese, bakterie-PCR, masseuddøen). **Tilmelding senest 8. januar 2027**
+- [Apparatlab (AAS, HPLC, GC, NMR)](https://www.sdu.dk/da/samarbejde/undervisningstilbud/findtilbud/tilbud/nat_apparatlab) – gratis; læreren tager op til 15 elever med og laver egne forsøg i kemi/bioteknologi
 
 **Københavns Universitet (KU)**
 - [Studieretningsprojekt og Studieområdeprojekt – SCIENCE-fakultetet](https://science.ku.dk/oplev-science/gymnasiet/studieretningsprojekt/)
 - [Oversigt over konkrete SRP/SOP-forsøg – fokus.ku.dk](https://fokus.ku.dk/studieretningsprojek/)
 - [SOP og SRP på Niels Bohr Institutet](https://nbi.ku.dk/moed-os/studieretningsprojekter-for-gymnasiet/)
+- [SRP med matematik – Institut for Matematiske Fag](https://www.math.ku.dk/formidling/gymnasiet/studieretningsprojekter/) – idéoplæg og litteratur sorteret efter fagkombination (ingen vejledning)
 
 **Andre**
-- [DTU: Lav din SRP- eller SOP-øvelse](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop)
-- [RUC: SRP/SOP-øvelser på Roskilde Universitet](https://ruc.dk/srp-sop-oevelser-paa-roskilde-universitet) – bl.a. komplekse tal/harmonisk svingning i fysik
+- [DTU: Lav din SRP- eller SOP-øvelse](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop) – **SRP-udbud 2027 er ude:** 13 øvelser i uge 5–13 (se tabellerne nedenfor)
+- [RUC: SRP/SOP-øvelser på Roskilde Universitet](https://ruc.dk/srp-sop-oevelser-paa-roskilde-universitet) – bl.a. komplekse tal/harmonisk svingning i fysik, antibiotikaresistens, mitokondrier og matematisk modellering af leukæmi
 
 # Lidt inspiration til mulige projekter:
 ## Fysik + Kemi
@@ -76,6 +85,17 @@ Hvis jeg var jer så vil jeg starte med at browse de her uni-sider (lige nedenun
 | FysB · KeA | Superledere til fremtiden | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/superledere-til-fremtiden) | Forskningspraktik om superledende materialer |
 | FysB · KeA | Magneter – en tiltrækkende verden | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/magneter-en-tiltraekkende-verden-fra-uparrede-elektroner-til-groen-omstilling) | Fra uparrede elektroner til grøn omstilling |
 | FysB · KeA | Fremtidens genopladelige batterier | [AU](https://chem.au.dk/stx-og-htx/besoegsservice/oevelser/fremtidens-genopladelige-batterier-1) | Elektrokemi og batteriteknologi, holdøvelse |
+| FysB · KeA | Når krystaller lyser: triboluminescens | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/krystaller-lyser) | Syntetisér et organisk stof, hvis krystaller udsender lys, når de knuses – kan også kobles med matematik |
+| FysA/B · KeA/B | Grøn energi – brændselsceller, elektrolyse, power-to-X | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/groen-energi) | Mål ydeevnen på en lille SOFC-brændselscellestak; kan også kobles med samfundsfag |
+| FysB · KeA | Materialer til fremtidens bæredygtige batterier | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/materialer-til-fremtidens-baeredygtige-batterier) | Forskningspraktik: test nye, mere bæredygtige batterimaterialer mod dagens |
+| FysB · KeA | Verden i 3D – komplekse strukturer med tomografi | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/verden-i-3d-dyk-ned-i-komplekse-strukturer-med-tomografi) | Røntgentomografi af fx knogler og batterier; passer også med matematik |
+| FysB · KeA | Efterlign naturen – overflader hvor intet klæber | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/efterlign-naturen-lav-overflader-hvor-intet-klaeber) | Vandskyende overflader inspireret af kandeplanter; kontaktvinkelmåling og SEM |
+| FysB · KeA | Knæklys – når kemien lyser op! | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/sop-holdoevelse-og-srp-holdoevelse/knaeklys-naar-kemien-lyser-op) | Holdøvelse: lav dit eget knæklys og undersøg kemiluminescens (kobles til lys og spektre i fysik) |
+| FysA/B · KeA/B | Elektrokemisk konvertering – brændselsceller og elektrolyse | [AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-energi/electrochemical-conversion-fuel-cells-and-electrolyzers) | Laboratoriebesøg om elektrokemiske enheder i fremtidens energisystem |
+| FysB · KeA | Syntese og karakterisering af guld-nanopartikler | [AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-materialer-og-produktion/syntese-og-karakterisering-af-guld-nanopartikler) | Citratreduktion af guldchlorid; størrelsesfordeling måles med NTA og AFM |
+| FysB · KeA | Kvalitativ stofidentifikation med IR og MS | [AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-kemi-og-biovidenskab/kvalitativ-stof-identifikation-pa-synteseprodukt-eller-lignende-med-ir-og-ms) | Få jeres eget synteseprodukt identificeret med FTIR og evt. massespektrometri |
+| FysB · KeA | Nikotin i tobak, snus og e-væske (Esbjerg) | [AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-kemi-og-biovidenskab/analyse-af-nikotin-indhold-i-tobak-snus-og-e-vaeske-pa-gc-ms-esbjerg) | GC-MS-analyse; kan også vinkles mod sundhed/biologi |
+| FysA/B · KeA/B | Computersimulering af væsker og gasser | [RUC](https://ruc.dk/srp-sop-oevelser-paa-roskilde-universitet) | Molekyldynamik-simulering af atomer og molekyler på supercomputer (RUMD) |
 
 ## Fysik + Matematik
 
@@ -124,6 +144,41 @@ Hvis jeg var jer så vil jeg starte med at browse de her uni-sider (lige nedenun
 | FysA · MatA | Måling af trykfordeling på et vingeprofil | [AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-energi/maling-af-trykfordeling-pa-et-vingeprofil) | Vindtunnelforsøg, Bernoulli og opdrift |
 | FysA · MatA | Statik og styrkelære – differentialligninger (Esbjerg) | [AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-energi/statik-og-styrkelaere-bojning-af-vinger-computer-baseret-multifysik-simulering-differentialligninger-esbjerg) | Bøjning af vinger, multifysik-simulering |
 | FysA · MatA | Bølge-partikel-dualitet med enkle fotoner | [AU](https://phys.au.dk/vidensudveksling/for-fysiklaereren/sop-og-srp/boelge-partikel-dualitet-med-enkle-fotoner) | Enkeltfoton-eksperiment, vejledning direkte hos AU |
+| FysA · MatA | Differentialligningen i praksis – den elastiske linje | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/differentialligningen-i-praksis) | Model for en stålbjælkes udbøjning sammenholdt med et belastningsforsøg (DTU Ballerup) |
+| FysA · MatA | Aerodynamik | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/aerodynamik) | Vindtunnel, Bernoullis ligning og numerisk integration (trapezmetoden) |
+| FysA · MatA | Fusionsenergi – fremtidens bæredygtige energikilde | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/fusionsenergi) | Mål plasmatæthed og -temperatur på NORTH, Skandinaviens eneste tokamak |
+| FysA · MatA | Modellering og måling af en vandraket | [AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-elektroniske-systemer/modellering-og-maling-af-dynamiske-egenskaber-for-en-vand-raket) | Model + måling af en vandrakets dynamik – oplagt til numerisk simulering |
+| FysA · MatA | Komplekse tal og den harmoniske oscillator | [RUC](https://ruc.dk/srp-sop-oevelser-paa-roskilde-universitet) | Komplekse tal brugt på svingninger i elektriske kredsløb |
+| FysA · MatA | Eksperimentel kvantefysik (SDU's SRP-dag 30/1 2027) | [SDU](https://www.sdu.dk/da/uddannelse/moedsdu/nat-srp-dag) | Fotoner, bølge-partikel-dualitet og sammenfiltring – kun 10 pladser |
+
+## Kemi + Matematik
+
+Oplagt for jer med **Kemi A og Mat A** (evt. med Fysik B som tredje fag). Matematikken bliver typisk differentialligninger, eksponentielle modeller eller regression på egne data.
+
+**KeA · MatA**
+
+- Reaktionskinetik og differentialligninger – 0., 1. og 2. ordens reaktioner, integrerede hastighedsudtryk og halveringstid
+  *Forsøg: følg afblegningen af krystalviolet med NaOH i et spektrofotometer, og bestem reaktionsorden og hastighedskonstant ud fra lineariserede plots.*
+- Koblede reaktioner A → B → C – et system af differentialligninger løst analytisk og numerisk *(kan simuleres numerisk, fx i Python)*
+- Enzymkinetik og Michaelis-Menten – ikke-lineær regression vs. Lineweaver-Burk-linearisering, og hvordan lineariseringen forvrænger usikkerheden
+- Titrerkurver som matematisk model – pH som funktion af tilsat volumen, ækvivalenspunktet som vendepunkt
+  *Forsøg: titrér en svag syre med NaOH med pH-logger og sammenlign data med den teoretiske kurve.*
+- Kemisk ligevægt og numerisk ligningsløsning – andengradsligninger og Newtons metode til ligevægtskoncentrationer
+- Arrhenius-ligningen – aktiveringsenergi fra ln(k) mod 1/T med regression og usikkerhedsvurdering
+
+**Projekter fra universiteterne:**
+
+| Niveau | Emne | Link | Kort beskrivelse |
+|---|---|---|---|
+| KeA · MatA | Reaktionskinetik: nedbrydning af medicin | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/reaktionskinetik) | Mål hvor hurtigt acetylsalicylsyre nedbrydes ved forskellige temperaturer og pH, og opstil en model for to koblede reaktioner |
+| KeA · MatA | Katalytisk kemi: grøn syntese af adipinsyre | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/katalytisk-kemi) | Katalyse og grøn kemi (adipinsyre er udgangsstof til nylon); kan også kombineres med samfundsfag eller dansk |
+| KeA · MatA (· BiB) | Enzymkinetik og Michaelis-Menten-modellen | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/enzymkinetik-og-michaelis-menten-modellen) | Bestem de kinetiske parametre for enzymet α-galactosidase (8. februar 2027) |
+| KeA · MatA (· BiB) | Karakterisering af enzymet xanthinoxidase | [AU (MBG)](https://mbg.au.dk/studieretningsprojektstudieomraadeprojekt-for-3gere) | Proteinoprensning, elektroforese og enzymkinetik |
+| KeA · MatA | Fra problem til løsning – CO₂ til kemisk byggeklods | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/fra-problem-til-loesning-omdannelse-af-co2-til-vigtig-kemisk-byggeklods) | Elektrokemisk omdannelse af CO₂ til CO; udbyttet måles med gaskromatografi |
+| KeA · MatA | Verden i 3D – tomografi | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/verden-i-3d-dyk-ned-i-komplekse-strukturer-med-tomografi) | 3D-billeder af materialer ud fra røntgenbilleder – matematikken bag rekonstruktionen |
+| MatA · Ke/Bi | Matematisk modellering af leukæmi | [RUC](https://ruc.dk/srp-sop-oevelser-paa-roskilde-universitet) | Differentialligninger for blodkræft og immunforsvar, løst i Python |
+| KeB/BiB · MatA | Masseuddøen (SDU's SRP-dag 30/1 2027) | [SDU](https://www.sdu.dk/da/uddannelse/moedsdu/nat-srp-dag) | Bl.a. laboratorietest af et tungmetals effekt på saltvandsrejer – kemi, biologi og matematik |
+| MatA (· Ke/Fy) | Differentialligninger og komplekse tal (SDU's SRP-dag) | [SDU](https://www.sdu.dk/da/uddannelse/moedsdu/nat-srp-dag) | Workshop om lineære 1. ordens og visse 2. ordens differentialligninger |
 
 ## Fysik + Billedkunst
 
@@ -245,11 +300,40 @@ Det er lidt svært med eksperimenter her som passer til Fysik A niveau så jeg h
 | KeB · BiA | Biofuels fra alger (Esbjerg) | [AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-kemi-og-biovidenskab/biofuels-fra-alger-esbjerg) | Bæredygtig energi fra biomasse |
 | KeB · BiA | Stil skarpt på livets byggesten | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/stil-skarpt-paa-livets-byggesten) | Forskningspraktik om biomolekylers struktur |
 | KeB · BiA | Minimalistiske kunstige celler | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/minimalistiske-kunstige-celler) | Syntetisk biologi som forskningspraktik |
+| KeA · BiB | Enzymkinetik og Michaelis-Menten-modellen | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/enzymkinetik-og-michaelis-menten-modellen) | Direkte match til enzymkinetik-idéen ovenfor |
+| KeA · BiB | Hvordan kan tilsætningsstoffer forhindre madspild? | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/tilsaetningsstoffer-og-madspild) | Vitamin E som antioxidant i fiskeolie, analyseret med HPLC – passer til antioxidant-idéen |
+| KeB · BiA | Forurening i havet – forureningscocktails | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/forurening-i-havet) | Hvordan kobber, nikkel og blandinger af dem påvirker havalgers vækst |
+| KeB · BiA | Global opvarmning og mikroplast i vandmiljøet | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/global-opvarmning-og-mikroplast) | Blåmuslingers filtrering af alger ved stigende havtemperatur |
+| KeA · BiB | Avanceret organisk syntese – komplekse kulhydrater | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/avanceret-organisk-syntese-opbygning-af-komplekse-kulhydrater) | Indfør et svovlatom i et kulhydratfragment og karakterisér produktet med NMR |
+| KeA · BiB/BtA | Kemisk modifikation af et anticancer-antistof | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/kemisk-modifikation-af-et-anticancer-antistof) | Fluorescerende farvestof koblet til et antistof mod tumorer |
+| KeB · BiA | Biofysisk karakterisering af enzymet lysozym | [AU (MBG)](https://mbg.au.dk/studieretningsprojektstudieomraadeprojekt-for-3gere) | Proteinstruktur bestemt med krystallografi – kan også kobles med fysik |
+| KeA · BtA | Lidokain-syntese i én kolbe (SDU's SRP-dag 30/1 2027) | [SDU](https://www.sdu.dk/da/uddannelse/moedsdu/nat-srp-dag) | Forkortet syntese af et lokalbedøvende middel – kun 10 pladser |
+| KeB · BiA | Antibiotikaresistente bakterier | [RUC](https://ruc.dk/srp-sop-oevelser-paa-roskilde-universitet) | Test egne prøver for resistente bakterier – passer til antibiotika-idéen ovenfor |
+| KeB · BiA | Stimulering eller dæmpning af mitokondrier | [RUC](https://ruc.dk/srp-sop-oevelser-paa-roskilde-universitet) | Celler udsættes for stoffer fra kost eller medicin, og mitokondriernes respons måles |
+| KeA · BtA | Miceller – dannelse og stabilitet | [AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-materialer-og-produktion/micelles-investigation-of-micelle-formation-and-stability-of-micelles) | Hvordan miceller dannes, og hvor stabile de er |
+| KeA · BtA | Jagten på proteiner | [AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-kemi-og-biovidenskab/jagten-pa-proteiner) | Oprens proteiner fra fx oksekød og ærteprotein (fluorometri, FPLC, SDS-PAGE) |
+
+## Kemi A + andre fag (samfundsfag, historie, dansk …)
+
+Rene kemiforsøg, som også fungerer, når det andet fag ikke er naturvidenskabeligt – vinklen kan være sundhed, regulering, miljø eller historie.
+
+| Niveau | Emne | Link | Kort beskrivelse |
+|---|---|---|---|
+| KeA · andet fag | Analyse af koffein i drikkevarer med HPLC | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/sop-holdoevelse-og-srp-holdoevelse/analyse-af-koffein-i-drikkevarer-med-hplc) | Holdøvelse: koffeinindhold i kaffe, te og energidrikke |
+| KeA · andet fag | Syntese og stofbestemmelse af paracetamol | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/sop-holdoevelse-og-srp-holdoevelse/syntese-og-stofbestemmelse-af-laegemidlet-paracetamol) | Holdøvelse: fremstil og identificér et lægemiddel (fx medicinhistorie) |
+| KeA · SaB | Kemisk nedbrydning af plastik | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/sop-holdoevelse-og-srp-holdoevelse/kemisk-nedbrydning-af-plastik) | Holdøvelse: PU-skum fra en madras nedbrydes ved acidolyse – genanvendelse og cirkulær økonomi |
+| KeA · SaB/HiB | Fra problem til løsning – CO₂ til kemisk byggeklods | [AU](https://chem.au.dk/stx-og-htx/srp-og-sop/forskningspraktik-srp-/sop-forloeb/fra-problem-til-loesning-omdannelse-af-co2-til-vigtig-kemisk-byggeklods) | Kan kobles til klimaaftaler (fx Parisaftalen) |
+| KeA · SaB | Parabener som konserveringsmiddel i kosmetik (Esbjerg) | [AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-kemi-og-biovidenskab/analyse-af-parabener-som-konserveringsmiddel-i-kosmetik-pa-hplc-esbjerg) | HPLC-analyse – kan vinkles mod regulering af kosmetik |
+| KeA · SaB | Katalytisk kemi: grøn syntese af adipinsyre | [DTU](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop/katalytisk-kemi) | Grøn kemi; DTU nævner selv samfundsfag og dansk som mulige fag |
 
 ## Andre kombinationer
 
 - **Fysik + Biologi**: biofysik, nanobiosensorer, energiomsætning i kroppen under cykling (AAU-tilbud, se nedenfor)
 - **Fysik + Samfundsfag**: grøn energiomstilling, vindmøllers effektivitet og økonomi
+- **Matematik + Historie**: [The German tank problem (AAU)](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-matematiske-fag/the-german-tank-problem) – hvordan de allierede under 2. verdenskrig estimerede antallet af tyske kampvogne ud fra serienumre (statistik!)
+- **Matematik + Samfundsfag**: [Matematikken bag valgsystemer (AU)](https://math.au.dk/samarbejde/srp) – hvorfor rimelige krav til et valgsystem ikke kan opfyldes på én gang
+- **Matematik + Biologi**: [Matematiske modeller i molekylær evolution (AU)](https://math.au.dk/samarbejde/srp) – differentialligninger for hvordan DNA ændrer sig over tid
+- **Matematik + Informatik**: [Gymnasiematematikken bag kunstig intelligens (AAU)](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-matematiske-fag/gymnasiematematikken-bag-kunstig-intelligens) – træn selv en lille model
 
 ## Konkrete eksperimentelle muligheder – Aarhus Universitet (AU)
 
@@ -293,6 +377,7 @@ Det er lidt svært med eksperimenter her som passer til Fysik A niveau så jeg h
 
 - Booking foregår typisk ved direkte kontakt til den enkelte vejleder/institut – ikke en central portal. Regn med, at I skal ud i god tid, især i den travle februar–april-periode.
 - AU's institutter gør det klart, at de ikke leverer opgaveformulering eller metodebaggrund – det er stadig jeres og elevens arbejde. Universitetet leverer adgang til udstyr/data.
+- **Frister for SRP 2027:** SDU's SRP-dag – tilmelding senest 8. januar 2027 · AU Kemis holdøvelser – tilmelding 5.–19. januar 2027 · DTU's øvelser ligger i uge 5–13 2027.
 - Flere af de mest "fede" kemitilbud kræver ikke besøg – spektraservicen kan I bruge, uden at eleverne behøver rejse til Aarhus.
 
 ## Kilder
@@ -308,5 +393,9 @@ Det er lidt svært med eksperimenter her som passer til Fysik A niveau så jeg h
 - [Institut for Kemi og Biovidenskab – AAU](https://www.aau.dk/samarbejde/tilbud-til-gymnasier/gymnasieopgaver/institut-for-kemi-og-biovidenskab)
 - [Introduktion til kvantemekanik og partikel i en boks – AU](https://phys.au.dk/fileadmin/site_files/forskning/ltc/klaus/introduktion_og_partikel_i_en_box.pdf)
 - [Atommodel – Fysikleksikon, Niels Bohr Institutet](https://fysikleksikon.nbi.ku.dk/a/atommodel)
+- [SRP-holdøvelser – Institut for Kemi, AU](https://chem.au.dk/stx-og-htx/srp-og-sop/sop-holdoevelse-og-srp-holdoevelse)
+- [SRP- og SOP-øvelser – DTU (udbud 2027)](https://www.dtu.dk/uddannelse/tilbud-til-gymnasier-og-skoler/srp-sop)
+- [Naturvidenskabelig SRP-dag – SDU](https://www.sdu.dk/da/uddannelse/moedsdu/nat-srp-dag)
+- [SRP/SOP-øvelser – RUC](https://ruc.dk/srp-sop-oevelser-paa-roskilde-universitet)
 
 *Siden er lavet af Christoph Ridder til brug i vejledning af SRP-elever på Egaa Gymnasium.*
