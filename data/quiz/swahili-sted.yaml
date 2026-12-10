@@ -1,0 +1,678 @@
+# Quiz og byt – Swahili: sted med po/ko + nægtelser
+# Farve = sværhedsgrad; lilla = nægtelse. '→ swahili' = oversæt fra dansk.
+# Print-PDF: python3 scripts/quizkort/build_pdf.py swahili-sted
+
+titel: 'Quiz og byt – Swahili: po, ko og nægtelser'
+maerke_filter: Dansk → swahili
+print_kun_hint: true
+print_kolonner: 2
+print_raekker: 7
+print_skrift: \LARGE
+print_skrift_lang: \Large
+print_lang_graense: 42
+typer:
+  let:
+    label: Let
+    farve: 1E8449
+  mellem:
+    label: Mellem
+    farve: D68910
+  svaer:
+    label: Svær
+    farve: C0392B
+  naegt:
+    label: Nægtelse
+    farve: 8E44AD
+kort:
+- nr: 1
+  type: let
+  maerke: → swahili
+  spm: Jeg er her.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><b>po</b> hapa
+  hint: ni → nipo / niko · hapa – her
+- nr: 2
+  type: let
+  maerke: → swahili
+  spm: Hvor er du?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><b>ko</b> wapi?
+  hint: Spørg med ko · wapi – hvor
+- nr: 3
+  type: let
+  maerke: → swahili
+  spm: Jeg er hjemme.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><b>po</b> nyumbani
+  hint: nyumba + ni → hjemme
+- nr: 4
+  type: let
+  maerke: → swahili
+  spm: Ole er der.
+  svar: Ole <span style="color:#2747d6;font-weight:600">yu</span><b>po</b> huko
+  hint: 'Pas på: a → yu · huko – der'
+- nr: 5
+  type: let
+  maerke: → swahili
+  spm: Mille er derovre.
+  svar: Mille <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> pale
+  hint: pale – derovre
+- nr: 6
+  type: let
+  spm: '*Niko wapi?*'
+  svar: Hvor er jeg?<br><span style="color:#2747d6;font-weight:600">Ni</span><b>ko</b> wapi?
+  hint: wapi – hvor
+- nr: 7
+  type: let
+  spm: '*Bill yuko wapi?*'
+  svar: Hvor er Bill?<br>Bill <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> wapi?
+  hint: yu = han/hun (ikke a)
+- nr: 8
+  type: let
+  spm: '*Bill yuko Bagamoyo.*'
+  svar: Bill er i Bagamoyo.<br>Bill <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> Bagamoyo.
+  hint: Bynavne får ikke -ni
+- nr: 9
+  type: let
+  maerke: → swahili
+  spm: Mikkel er på markedet.
+  svar: Mikkel <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> sokoni
+  hint: soko + ni → på markedet
+- nr: 10
+  type: let
+  maerke: → swahili
+  spm: Ole er i skolen.
+  svar: Ole <span style="color:#2747d6;font-weight:600">yu</span><b>po</b> shuleni
+  hint: shule + ni → i skolen
+- nr: 11
+  type: let
+  maerke: → swahili
+  spm: Hun er hjemme.
+  svar: <span style="color:#2747d6;font-weight:600">Yu</span><b>po</b> nyumbani
+  hint: a → yu
+- nr: 12
+  type: let
+  maerke: → swahili
+  spm: Monica er her.
+  svar: Monica <span style="color:#2747d6;font-weight:600">yu</span><b>po</b> hapa
+  hint: hapa – her
+- nr: 13
+  type: let
+  maerke: → swahili
+  spm: De er i butikken.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><b>po</b> dukani
+  hint: wa → wapo / wako · duka – butik
+- nr: 14
+  type: let
+  maerke: → swahili
+  spm: Hvor er Mille?
+  svar: Mille <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> wapi?
+  hint: Spørg med ko
+- nr: 15
+  type: let
+  maerke: → swahili
+  spm: Er du derovre?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><b>ko</b> pale?
+  hint: pale – derovre
+- nr: 16
+  type: let
+  maerke: → swahili
+  spm: Vi er her!
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><b>po</b> hapa!
+  hint: tu → tupo / tuko
+- nr: 17
+  type: let
+  maerke: → swahili
+  spm: De er der!
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><b>ko</b> huko!
+  hint: huko – der
+- nr: 18
+  type: let
+  maerke: → swahili
+  spm: Mor er i skolen.
+  svar: Mama <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> shuleni
+  hint: a → yu
+- nr: 19
+  type: let
+  maerke: → swahili
+  spm: Far er hjemme.
+  svar: Baba <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> nyumbani
+  hint: a → yu
+- nr: 20
+  type: let
+  maerke: → swahili
+  spm: Hvor er de?
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><b>ko</b> wapi?
+  hint: Spørg med ko
+- nr: 21
+  type: let
+  maerke: → swahili
+  spm: Hun er på markedet.
+  svar: <span style="color:#2747d6;font-weight:600">Yu</span><b>ko</b> sokoni
+  hint: a → yu · soko – marked
+- nr: 22
+  type: let
+  maerke: → swahili
+  spm: Fred er i kirken.
+  svar: Fred <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> kanisani
+  hint: kanisa – kirke
+- nr: 23
+  type: let
+  maerke: → swahili
+  spm: Hvor er far?
+  svar: Baba <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> wapi?
+  hint: Spørg med ko
+- nr: 24
+  type: let
+  spm: '*Tuko wapi?*'
+  svar: Hvor er vi?<br><span style="color:#2747d6;font-weight:600">Tu</span><b>ko</b> wapi?
+  hint: tu – vi
+- nr: 25
+  type: let
+  spm: '*Tupo mjini.*'
+  svar: Vi er i byen.<br><span style="color:#2747d6;font-weight:600">Tu</span><b>po</b> mjini.
+  hint: mji – by
+- nr: 26
+  type: let
+  spm: '*Watoto wako wapi?*'
+  svar: Hvor er børnene?<br>Watoto <span style="color:#2747d6;font-weight:600">wa</span><b>ko</b> wapi?
+  hint: watoto – børn
+- nr: 27
+  type: let
+  spm: '*Mama yuko shuleni?*'
+  svar: Er mor i skolen?<br>Mama <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> shuleni?
+  hint: shule – skole
+- nr: 28
+  type: let
+  spm: '*Kaka na dada wako wapi?*'
+  svar: Hvor er bror og søster?<br>Kaka na dada <span style="color:#2747d6;font-weight:600">wa</span><b>ko</b> wapi?
+  hint: kaka – bror · dada – søster
+- nr: 29
+  type: let
+  spm: '*Simba yuko wapi?!*'
+  svar: Hvor er løven?!<br>Simba <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> wapi?!
+  hint: simba – løve
+- nr: 30
+  type: let
+  spm: '*Nipo hapa mjini.*'
+  svar: Jeg er her i byen.<br><span style="color:#2747d6;font-weight:600">Ni</span><b>po</b> hapa mjini.
+  hint: hapa – her
+- nr: 31
+  type: let
+  spm: '*Yupo pale shuleni.*'
+  svar: Hun er derovre ved skolen.<br><span style="color:#2747d6;font-weight:600">Yu</span><b>po</b> pale shuleni.
+  hint: pale – derovre
+- nr: 32
+  type: let
+  spm: '*Wapo pale.*'
+  svar: De er derovre.<br><span style="color:#2747d6;font-weight:600">Wa</span><b>po</b> pale.
+  hint: wa – de
+- nr: 33
+  type: let
+  spm: '*Yuko pale?*'
+  svar: Er han derovre?<br><span style="color:#2747d6;font-weight:600">Yu</span><b>ko</b> pale?
+  hint: yu – han/hun
+- nr: 34
+  type: let
+  maerke: → swahili
+  spm: Løven er i klassen!
+  svar: Simba <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> darasani!
+  hint: simba – løve · darasa – klasse
+- nr: 35
+  type: let
+  maerke: → swahili
+  spm: Geden er derovre på markedet.
+  svar: Mbuzi <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b> pale sokoni
+  hint: mbuzi – ged · a → yu
+- nr: 36
+  type: let
+  maerke: → swahili
+  spm: Er I i kirken?
+  svar: <span style="color:#2747d6;font-weight:600">M</span><b>ko</b> kanisani?
+  hint: m → mpo / mko (I = flertal)
+- nr: 37
+  type: mellem
+  maerke: → swahili
+  spm: Ole var der.
+  svar: Ole <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa huko
+  hint: 'Fortid: almindeligt kuwa – ikke po/ko'
+- nr: 38
+  type: mellem
+  maerke: → swahili
+  spm: Hun var der.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa huko
+  hint: kuwa – være (beholder ku)
+- nr: 39
+  type: mellem
+  maerke: → swahili
+  spm: Monica var her.
+  svar: Monica <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa hapa
+  hint: kuwa – være
+- nr: 40
+  type: mellem
+  maerke: → swahili
+  spm: De var her.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa hapa
+  hint: kuwa – være
+- nr: 41
+  type: mellem
+  maerke: → swahili
+  spm: Vi var der.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa huko
+  hint: kuwa – være
+- nr: 42
+  type: mellem
+  maerke: → swahili
+  spm: Far var hjemme.
+  svar: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa nyumbani
+  hint: kuwa – være
+- nr: 43
+  type: mellem
+  maerke: → swahili
+  spm: Bill var på markedet.
+  svar: Bill <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa sokoni
+  hint: kuwa – være
+- nr: 44
+  type: mellem
+  maerke: → swahili
+  spm: Jeg var i butikken.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa dukani
+  hint: kuwa – være
+- nr: 45
+  type: mellem
+  spm: '*Mtoto alikuwa hapa jana.*'
+  svar: Barnet var her i går.<br>Mtoto <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa hapa
+    jana.
+  hint: mtoto – barn
+- nr: 46
+  type: mellem
+  spm: '*Walicheza hapa.*'
+  svar: De legede her.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">li</span>cheza hapa.
+  hint: kucheza – lege
+- nr: 47
+  type: mellem
+  maerke: → swahili
+  spm: Jeg vil være der.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa huko
+  hint: 'Fremtid: almindeligt kuwa'
+- nr: 48
+  type: mellem
+  spm: '*Wanasoma pale.*'
+  svar: De studerer derovre.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span>soma pale.
+  hint: kusoma – læse / studere
+- nr: 49
+  type: mellem
+  maerke: → swahili
+  spm: Du er her derhjemme.
+  svar: <span style="color:#2747d6;font-weight:600">U</span><b>po</b> hapa nyumbani
+  hint: u → upo / uko
+- nr: 50
+  type: mellem
+  maerke: → swahili
+  spm: Jeg er her på skolen.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><b>ko</b> hapa shuleni
+  hint: ni → nipo / niko
+- nr: 51
+  type: mellem
+  spm: '*Utakuwa hapa baadaye.*'
+  svar: Du er her senere.<br><span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa hapa baadaye.
+  hint: baadaye – senere
+- nr: 52
+  type: mellem
+  spm: '*Tutakuwa hapa kesho?*'
+  svar: Er vi her i morgen?<br><span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa hapa kesho?
+  hint: kesho – i morgen
+- nr: 53
+  type: mellem
+  maerke: → swahili
+  spm: Var du her i går?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa hapa jana?
+  hint: kuwa – være · jana – i går
+- nr: 54
+  type: mellem
+  maerke: → swahili
+  spm: Var du der?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa huko?
+  hint: kuwa – være
+- nr: 55
+  type: mellem
+  maerke: → swahili
+  spm: Vil de være der?
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa huko?
+  hint: kuwa – være
+- nr: 56
+  type: mellem
+  maerke: → swahili
+  spm: Var hun her?
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa hapa?
+  hint: kuwa – være
+- nr: 57
+  type: mellem
+  maerke: → swahili
+  spm: Kommer du derhen?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja huko?
+  hint: kuja – komme (beholder ku)
+- nr: 58
+  type: mellem
+  maerke: → swahili
+  spm: Var løven derovre?
+  svar: Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa pale?
+  hint: simba – løve
+- nr: 59
+  type: mellem
+  maerke: → swahili
+  spm: Kom hun her?
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja hapa?
+  hint: kuja – komme
+- nr: 60
+  type: mellem
+  maerke: → swahili
+  spm: Hun kommer her i morgen.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja hapa kesho
+  hint: kuja – komme
+- nr: 61
+  type: mellem
+  spm: '*Watakuja pale leo jioni.*'
+  svar: De kommer derover i aften.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja pale
+    leo jioni.
+  hint: leo jioni – i aften
+- nr: 62
+  type: mellem
+  maerke: → swahili
+  spm: Kommer du tilbage dertil senere?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi huko baadaye?
+  hint: kurudi – komme tilbage
+- nr: 63
+  type: mellem
+  spm: '*Tutarudi hapa baadaye jioni.*'
+  svar: Vi kommer tilbage hertil senere i aften.<br><span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi hapa baadaye jioni.
+  hint: baadaye – senere
+- nr: 64
+  type: mellem
+  maerke: → swahili
+  spm: De kommer tilbage hertil i aften.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi hapa leo jioni
+  hint: kurudi – komme tilbage
+- nr: 65
+  type: mellem
+  maerke: → swahili
+  spm: Hun sov her derhjemme.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">li</span>lala hapa nyumbani
+  hint: kulala – sove (lala mister ku)
+- nr: 66
+  type: svaer
+  maerke: → swahili
+  spm: Vi tager derhen for at synge.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>enda huko <span style="color:#2f8a2f;font-weight:600">ku</span>imba
+  hint: Kun det første verbum bøjes
+- nr: 67
+  type: svaer
+  maerke: → swahili
+  spm: Vi er derovre på skolen for at læse bøger.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><b>ko</b> pale shuleni <span style="color:#2f8a2f;font-weight:600">ku</span>soma vitabu
+  hint: kusoma – læse · vitabu – bøger
+- nr: 68
+  type: svaer
+  maerke: → swahili
+  spm: Børnene spiser der i morgen aften.
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la huko kesho jioni
+  hint: kula – spise (beholder ku)
+- nr: 69
+  type: svaer
+  maerke: → swahili
+  spm: Far og mor tager derover for at synge.
+  svar: Baba na mama <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>enda pale <span style="color:#2f8a2f;font-weight:600">ku</span>imba
+  hint: kwenda – gå · kuimba – synge
+- nr: 70
+  type: svaer
+  maerke: → swahili
+  spm: Hun er her derhjemme for at læse bøger.
+  svar: <span style="color:#2747d6;font-weight:600">Yu</span><b>ko</b> hapa nyumbani <span style="color:#2f8a2f;font-weight:600">ku</span>soma vitabu
+  hint: a → yu · kusoma – læse
+- nr: 71
+  type: svaer
+  maerke: → swahili
+  spm: Kan vi sove her?
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>weza <span style="color:#2f8a2f;font-weight:600">ku</span>lala hapa?
+  hint: kuweza – kunne · kulala – sove
+- nr: 72
+  type: svaer
+  spm: '*Watoto wanaweza kucheza pale.*'
+  svar: Børnene kan lege derovre.<br>Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>weza <span style="color:#2f8a2f;font-weight:600">ku</span>cheza
+    pale.
+  hint: kuweza – kunne
+- nr: 73
+  type: svaer
+  maerke: → swahili
+  spm: Kan vi købe mad her?
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>weza <span style="color:#2f8a2f;font-weight:600">ku</span>nunua chakula hapa?
+  hint: kuweza – kunne · kununua – købe
+- nr: 74
+  type: svaer
+  maerke: → swahili
+  spm: Jeg vil kunne læse swahili der.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">ta</span>weza <span style="color:#2f8a2f;font-weight:600">ku</span>soma kiswahili huko
+  hint: kuweza – kunne · kiswahili – swahili
+- nr: 75
+  type: svaer
+  maerke: → swahili
+  spm: Vi er her for at købe en bog.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><b>ko</b> hapa <span style="color:#2f8a2f;font-weight:600">ku</span>nunua kitabu
+  hint: kununua – købe · kitabu – bog
+- nr: 76
+  type: svaer
+  maerke: → swahili
+  spm: Er du her for at købe bøger?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><b>ko</b> hapa <span style="color:#2f8a2f;font-weight:600">ku</span>nunua vitabu?
+  hint: kununua – købe
+- nr: 77
+  type: svaer
+  spm: '*Uko hapa kuimba wimbo?*'
+  svar: Er du her for at synge en sang?<br><span style="color:#2747d6;font-weight:600">U</span><b>ko</b> hapa <span style="color:#2f8a2f;font-weight:600">ku</span>imba wimbo?
+  hint: wimbo – sang
+- nr: 78
+  type: svaer
+  maerke: → swahili
+  spm: Er de her i kirken for at synge en sang?
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><b>ko</b> hapa kanisani <span style="color:#2f8a2f;font-weight:600">ku</span>imba wimbo?
+  hint: kuimba – synge · wimbo – sang
+- nr: 79
+  type: svaer
+  maerke: → swahili
+  spm: Kommer de derhen for at spise?
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja huko <span style="color:#2f8a2f;font-weight:600">ku</span>la?
+  hint: kuja – komme · kula – spise
+- nr: 80
+  type: svaer
+  spm: '*Wako pale sokoni kula?*'
+  svar: Er de derovre på markedet for at spise?<br><span style="color:#2747d6;font-weight:600">Wa</span><b>ko</b> pale sokoni <span style="color:#2f8a2f;font-weight:600">ku</span>la?
+  hint: kula – spise
+- nr: 81
+  type: svaer
+  maerke: → swahili
+  spm: Tager de derover for at spise (fremtid)?
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">ta</span>enda pale <span style="color:#2f8a2f;font-weight:600">ku</span>la?
+  hint: kwenda – gå
+- nr: 82
+  type: svaer
+  maerke: → swahili
+  spm: Kom vi her for at spise?
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja hapa <span style="color:#2f8a2f;font-weight:600">ku</span>la?
+  hint: kuja – komme
+- nr: 83
+  type: svaer
+  maerke: → swahili
+  spm: Jeg kommer derhen for at købe en motorcykel.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja huko <span style="color:#2f8a2f;font-weight:600">ku</span>nunua
+    pikipiki
+  hint: kununua – købe
+- nr: 84
+  type: svaer
+  maerke: → swahili
+  spm: Er de der for at sælge øl?
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><b>ko</b> huko <span style="color:#2f8a2f;font-weight:600">ku</span>uza bia?
+  hint: kuuza – sælge
+- nr: 85
+  type: svaer
+  maerke: → swahili
+  spm: Jeg er der i morgen for at spise pizza.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa huko kesho <span style="color:#2f8a2f;font-weight:600">ku</span>la
+    pizza
+  hint: kuwa – være · kula – spise
+- nr: 86
+  type: svaer
+  maerke: → swahili
+  spm: Kom du her for at købe en motorcykel?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja hapa <span style="color:#2f8a2f;font-weight:600">ku</span>nunua
+    pikipiki?
+  hint: kuja – komme · kununua – købe
+- nr: 87
+  type: svaer
+  maerke: → swahili
+  spm: Tog hun derover for at købe en motorcykel?
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">li</span>enda pale <span style="color:#2f8a2f;font-weight:600">ku</span>nunua pikipiki?
+  hint: kwenda – gå · kununua – købe
+- nr: 88
+  type: svaer
+  spm: '*Simba alikuja hapa kula mbuzi!*'
+  svar: Løven kom her for at spise geden!<br>Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja
+    hapa <span style="color:#2f8a2f;font-weight:600">ku</span>la mbuzi!
+  hint: simba – løve · mbuzi – ged
+- nr: 89
+  type: svaer
+  maerke: → swahili
+  spm: De bliver glade derovre derhjemme.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">ta</span>furahi pale nyumbani
+  hint: kufurahi – blive glad
+- nr: 90
+  type: naegt
+  maerke: → swahili
+  spm: Jeg er ikke her.
+  svar: <span style="color:#8e44ad;font-weight:600">Si</span><b>po</b> hapa
+  hint: ni → si
+- nr: 91
+  type: naegt
+  maerke: → swahili
+  spm: Ole er ikke i kirken.
+  svar: Ole <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">yu</span><b>po</b> kanisani
+  hint: ha + yupo
+- nr: 92
+  type: naegt
+  maerke: → swahili
+  spm: Jeg er ikke i skolen.
+  svar: <span style="color:#8e44ad;font-weight:600">Si</span><b>po</b> shuleni
+  hint: ni → si
+- nr: 93
+  type: naegt
+  maerke: → swahili
+  spm: Trine er ikke her.
+  svar: Trine <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">yu</span><b>po</b> hapa
+  hint: ha + yupo
+- nr: 94
+  type: naegt
+  maerke: → swahili
+  spm: Du er ikke i skolen.
+  svar: <span style="color:#8e44ad;font-weight:600">Hu</span><b>po</b> shuleni
+  hint: ha + u → hu
+- nr: 95
+  type: naegt
+  maerke: → swahili
+  spm: Martin er ikke derovre.
+  svar: Martin <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">yu</span><b>po</b> pale
+  hint: ha + yupo · pale – derovre
+- nr: 96
+  type: naegt
+  maerke: → swahili
+  spm: Er Martin her ikke?
+  svar: Martin <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">yu</span><b>po</b>?
+  hint: ha + yupo
+- nr: 97
+  type: naegt
+  maerke: → swahili
+  spm: Ib er ikke i klassen.
+  svar: Ib <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">yu</span><b>po</b> darasani
+  hint: darasa – klasse
+- nr: 98
+  type: naegt
+  maerke: → swahili
+  spm: Mor er ikke i Moshi.
+  svar: Mama <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">yu</span><b>po</b> Moshi
+  hint: Bynavne får ikke -ni
+- nr: 99
+  type: naegt
+  maerke: → swahili
+  spm: Vi er ikke her.
+  svar: <span style="color:#8e44ad;font-weight:600">Ha</span><span style="color:#2747d6;font-weight:600">tu</span><b>po</b> hapa
+  hint: ha + tupo
+- nr: 100
+  type: naegt
+  maerke: → swahili
+  spm: Børnene er ikke i skolen.
+  svar: Watoto <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">wa</span><b>po</b> shuleni
+  hint: ha + wapo
+- nr: 101
+  type: naegt
+  maerke: → swahili
+  spm: Hvorfor er børnene ikke i skolen?
+  svar: Kwa nini watoto <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">wa</span><b>po</b> shuleni?
+  hint: kwa nini – hvorfor
+- nr: 102
+  type: naegt
+  maerke: → swahili
+  spm: Bill er ikke i butikken.
+  svar: Bill <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">yu</span><b>po</b> dukani
+  hint: duka – butik
+- nr: 103
+  type: naegt
+  maerke: → swahili
+  spm: Der er ingen børn.
+  svar: <span style="color:#8e44ad;font-weight:600">Ha</span>kuna watoto
+  hint: hakuna – der er ingen
+- nr: 104
+  type: naegt
+  spm: '*Upo? – Sipo!*'
+  svar: Er du her? – Nej, jeg er her ikke!<br><span style="color:#2747d6;font-weight:600">U</span><b>po</b>? – <span style="color:#8e44ad;font-weight:600">Si</span><b>po</b>!
+  hint: ni → si
+- nr: 105
+  type: naegt
+  spm: '*Hapa kuna watoto?*'
+  svar: Er der børn her?<br>Hapa kuna watoto?
+  hint: kuna – der er
+- nr: 106
+  type: naegt
+  spm: '*Hakuna, hawapo!*'
+  svar: Nej, der er ingen – de er her ikke!<br><span style="color:#8e44ad;font-weight:600">Ha</span>kuna, <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">wa</span><b>po</b>!
+  hint: hakuna – der er ingen
+- nr: 107
+  type: naegt
+  maerke: → swahili
+  spm: Nej, I er her ikke.
+  svar: Hapana, <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">m</span><b>po</b>
+  hint: hapana – nej · ha + mpo
+- nr: 108
+  type: naegt
+  maerke: → swahili
+  spm: Løven er ikke i klassen – den er derovre på markedet!
+  svar: Simba <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">yu</span><b>po</b> darasani – <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b>
+    pale sokoni!
+  hint: ha + yupo · pale – derovre
+- nr: 109
+  type: naegt
+  spm: '*Mbuzi hayupo kanisani, yuko sokoni.*'
+  svar: Geden er ikke i kirken, den er på markedet.<br>Mbuzi <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">yu</span><b>po</b> kanisani, <span style="color:#2747d6;font-weight:600">yu</span><b>ko</b>
+    sokoni.
+  hint: mbuzi – ged
+- nr: 110
+  type: naegt
+  maerke: → swahili
+  spm: Du er der ikke!
+  svar: <span style="color:#8e44ad;font-weight:600">Hu</span><b>po</b> huko!
+  hint: ha + u → hu
+- nr: 111
+  type: naegt
+  spm: '*Darasa: Mpo huko?*'
+  svar: 'Klasse: Er I der?<br>Darasa: <span style="color:#2747d6;font-weight:600">M</span><b>po</b> huko?'
+  hint: m – I (flertal)
+- nr: 112
+  type: naegt
+  maerke: → swahili
+  spm: Læreren er her ikke i dag.
+  svar: Mwalimu <span style="color:#8e44ad;font-weight:600">ha</span><span style="color:#2747d6;font-weight:600">yu</span><b>po</b> leo
+  hint: mwalimu – lærer · leo – i dag

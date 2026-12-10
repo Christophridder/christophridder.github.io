@@ -1,0 +1,668 @@
+# Quiz og byt – Swahili 1-3: hele sætninger i nutid + tal og priser
+# Print: kun hint. Web: svar med farver (blå hvem, rød tid, grøn ku, orange objekt).
+# Print-PDF: python3 scripts/quizkort/build_pdf.py swahili-nutid
+
+titel: 'Quiz og byt – Swahili: sætninger i nutid'
+maerke_filter: Dansk → swahili
+print_kun_hint: true
+print_kolonner: 2
+print_raekker: 7
+print_skrift: \LARGE
+print_skrift_lang: \Large
+print_lang_graense: 42
+typer:
+  let:
+    label: Let
+    farve: 1E8449
+  mellem:
+    label: Mellem
+    farve: D68910
+  svaer:
+    label: Svær
+    farve: C0392B
+  tal:
+    label: Tal og priser
+    farve: 2471A3
+kort:
+- nr: 1
+  type: let
+  maerke: → swahili
+  spm: Jeg hedder Ole.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>itwa Ole
+  hint: ninaitwa – jeg hedder
+- nr: 2
+  type: let
+  maerke: → swahili
+  spm: Hvad hedder du?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>itwa nani?
+  hint: u = du · nani – hvem
+- nr: 3
+  type: let
+  maerke: → swahili
+  spm: Jeg kommer fra Danmark.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>toka Denimarka
+  hint: kutoka – komme fra (drop ku)
+- nr: 4
+  type: let
+  maerke: → swahili
+  spm: Hvor kommer du fra?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>toka wapi?
+  hint: kutoka – komme fra · wapi – hvor
+- nr: 5
+  type: let
+  maerke: → swahili
+  spm: Jeg bor i Viborg.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>ishi Viborg
+  hint: kuishi – bo (drop ku) · bynavne får ikke -ni
+- nr: 6
+  type: let
+  maerke: → swahili
+  spm: Hvor bor du?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>ishi wapi?
+  hint: kuishi – bo · wapi – hvor
+- nr: 7
+  type: let
+  maerke: → swahili
+  spm: Jeg er dansker.
+  svar: Mimi ni mdanish
+  hint: ni – er · mdanish – dansker
+- nr: 8
+  type: let
+  maerke: → swahili
+  spm: Er du tysker?
+  svar: Wewe ni mjerumani?
+  hint: ni – er · mjerumani – tysker
+- nr: 9
+  type: let
+  spm: '*Ninakaa Zanzibar.*'
+  svar: Jeg opholder mig på Zanzibar.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>kaa Zanzibar.
+  hint: kukaa – opholde sig / bo midlertidigt
+- nr: 10
+  type: let
+  spm: '*Unaenda wapi?*'
+  svar: Hvor skal du hen?<br><span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>enda wapi?
+  hint: kwenda – gå / tage hen
+- nr: 11
+  type: let
+  maerke: → swahili
+  spm: Jeg tager til Bagamoyo med bussen.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>enda Bagamoyo na basi
+  hint: kwenda – gå (drop kw) · na basi – med bussen
+- nr: 12
+  type: let
+  spm: '*Ninaenda sokoni kwa mguu.*'
+  svar: Jeg går til markedet til fods.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>enda sokoni kwa mguu.
+  hint: kwa mguu – til fods
+- nr: 13
+  type: let
+  maerke: → swahili
+  spm: Jeg vil gerne have en kold sodavand.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba soda baridi
+  hint: ninaomba – jeg vil gerne have · baridi – kold
+- nr: 14
+  type: let
+  maerke: → swahili
+  spm: Jeg vil have vand, tak.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>taka maji tafadhali
+  hint: ninataka – jeg vil have · tafadhali – vær så venlig
+- nr: 15
+  type: let
+  maerke: → swahili
+  spm: Jeg kan lide pilau.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>penda pilau
+  hint: ninapenda – jeg kan lide
+- nr: 16
+  type: let
+  spm: '*Ninaomba chipsi na kuku.*'
+  svar: Jeg vil gerne have pommes frites og kylling.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba chipsi na kuku.
+  hint: chipsi – pommes frites · na – og
+- nr: 17
+  type: let
+  spm: '*Ninapenda nyama ya mbuzi.*'
+  svar: Jeg kan lide gedekød.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>penda nyama ya mbuzi.
+  hint: nyama – kød · ya – af · mbuzi – ged
+- nr: 18
+  type: let
+  maerke: → swahili
+  spm: Børnene kan lide slik.
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>penda pipi
+  hint: pipi – slik · wa = de
+- nr: 19
+  type: let
+  maerke: → swahili
+  spm: Mor spiser hjemme.
+  svar: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la nyumbani
+  hint: kula – spise (beholder ku!)
+- nr: 20
+  type: let
+  maerke: → swahili
+  spm: Vi drikker mælk i skolen.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maziwa shuleni
+  hint: kunywa – drikke (beholder ku!) · maziwa – mælk
+- nr: 21
+  type: let
+  spm: '*Dada anaimba kanisani.*'
+  svar: Søster synger i kirken.<br>Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>imba kanisani.
+  hint: kuimba – synge
+- nr: 22
+  type: let
+  spm: '*Watoto wanacheza sokoni.*'
+  svar: Børnene leger på markedet.<br>Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>cheza sokoni.
+  hint: kucheza – lege
+- nr: 23
+  type: let
+  maerke: → swahili
+  spm: Trine læser hjemme.
+  svar: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>soma nyumbani
+  hint: kusoma – læse (drop ku)
+- nr: 24
+  type: let
+  maerke: → swahili
+  spm: Jeg elsker dig.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ku</span>penda
+  hint: -ku- = dig (objekt)
+- nr: 25
+  type: let
+  spm: '*Mama ananipenda.*'
+  svar: Mor elsker mig.<br>Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ni</span>penda.
+  hint: -ni- = mig (objekt)
+- nr: 26
+  type: let
+  maerke: → swahili
+  spm: Jeg giver dig en cola.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ku</span>pa koka
+  hint: kupa – at give (drop ku) · -ku- = dig
+- nr: 27
+  type: let
+  spm: '*Bibi ni mzee.*'
+  svar: Bedstemor er gammel.<br>Bibi ni mzee.
+  hint: bibi – bedstemor · mzee – gammel
+- nr: 28
+  type: let
+  maerke: → swahili
+  spm: Dette er en motorcykel.
+  svar: Hii ni pikipiki
+  hint: hii – dette · ni – er
+- nr: 29
+  type: let
+  spm: '*Karibu Tanzania, rafiki!*'
+  svar: Velkommen til Tanzania, min ven!<br>Karibu Tanzania, rafiki!
+  hint: karibu – velkommen
+- nr: 30
+  type: let
+  maerke: → swahili
+  spm: Tak, min ven – vi ses!
+  svar: Asante rafiki, <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">ta</span>onana!
+  hint: asante – tak · tutaonana – vi ses
+- nr: 31
+  type: mellem
+  maerke: → swahili
+  spm: Hun giver ham en ged.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">m</span>pa mbuzi
+  hint: kupa – give (drop ku) · -m- = ham/hende (objekt)
+- nr: 32
+  type: mellem
+  maerke: → swahili
+  spm: De giver mig en ged.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ni</span>pa mbuzi
+  hint: kupa – give · -ni- = mig (objekt)
+- nr: 33
+  type: mellem
+  spm: '*Ninawapa koka mbili.*'
+  svar: Jeg giver dem to colaer.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">wa</span>pa koka
+    mbili.
+  hint: -wa- = dem (objekt) · mbili – 2
+- nr: 34
+  type: mellem
+  maerke: → swahili
+  spm: Børnene elsker læreren.
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">m</span>penda mwalimu
+  hint: -m- = ham/hende (objekt) · mwalimu – lærer
+- nr: 35
+  type: mellem
+  maerke: → swahili
+  spm: Elsker du David?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">m</span>penda David?
+  hint: -m- = ham (objekt)
+- nr: 36
+  type: mellem
+  spm: '*David anakupenda?*'
+  svar: Elsker David dig?<br>David <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ku</span>penda?
+  hint: -ku- = dig (objekt)
+- nr: 37
+  type: mellem
+  maerke: → swahili
+  spm: Jeg elsker jer!
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">wa</span>pend<span style="color:#e67e22;font-weight:600">eni</span>
+  hint: jer = -wa- … -eni
+- nr: 38
+  type: mellem
+  spm: '*Mwalimu anawapeni pipi.*'
+  svar: Læreren giver jer slik.<br>Mwalimu <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">wa</span>p<span
+    style="color:#e67e22;font-weight:600">eni</span> pipi.
+  hint: -wa- … -eni = jer · pipi – slik
+- nr: 39
+  type: mellem
+  maerke: → swahili
+  spm: Trine giver hende en bog.
+  svar: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">m</span>pa kitabu
+  hint: -m- = hende · kitabu – bog
+- nr: 40
+  type: mellem
+  maerke: → swahili
+  spm: John giver børnene en bog.
+  svar: John <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">wa</span>pa watoto kitabu
+  hint: -wa- = dem (børnene)
+- nr: 41
+  type: mellem
+  maerke: → swahili
+  spm: Mor og far elsker mig.
+  svar: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ni</span>penda
+  hint: -ni- = mig · wa = de
+- nr: 42
+  type: mellem
+  spm: '*Tunakupa zawadi.*'
+  svar: Vi giver dig en gave.<br><span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ku</span>pa zawadi.
+  hint: zawadi – gave · -ku- = dig
+- nr: 43
+  type: mellem
+  maerke: → swahili
+  spm: Jeg kan lide kold øl.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>penda bia baridi
+  hint: bia – øl · baridi – kold
+- nr: 44
+  type: mellem
+  maerke: → swahili
+  spm: Jeg vil gerne have et rent værelse.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba chumba safi
+  hint: chumba – værelse · safi – ren
+- nr: 45
+  type: mellem
+  spm: '*Ninataka chumba rahisi.*'
+  svar: Jeg vil have et billigt værelse.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>taka chumba rahisi.
+  hint: rahisi – billig
+- nr: 46
+  type: mellem
+  maerke: → swahili
+  spm: Jeg vil gerne have en ny motorcykel.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba pikipiki mpya
+  hint: mpya – ny · tillægsord står bagefter
+- nr: 47
+  type: mellem
+  spm: '*Ninaomba samaki freshi.*'
+  svar: Jeg vil gerne have en frisk fisk.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba samaki freshi.
+  hint: samaki – fisk · freshi – frisk
+- nr: 48
+  type: mellem
+  maerke: → swahili
+  spm: Maden er lækker!
+  svar: Chakula ni tamu!
+  hint: chakula – mad · tamu – lækker
+- nr: 49
+  type: mellem
+  spm: '*Maji ni bure?*'
+  svar: Er vandet gratis?<br>Maji ni bure?
+  hint: bure – gratis
+- nr: 50
+  type: mellem
+  maerke: → swahili
+  spm: Øllet er dyrt.
+  svar: Bia ni ghali
+  hint: ghali – dyr
+- nr: 51
+  type: mellem
+  maerke: → swahili
+  spm: Ib og Jens tager til byen med tuktuk.
+  svar: Ib na Jens <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>enda mjini na bajaji
+  hint: mji – by · na bajaji – med tuktuk
+- nr: 52
+  type: mellem
+  spm: '*Wanaishi barabarani?*'
+  svar: Bor de på gaden?<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span>ishi barabarani?
+  hint: barabara – vej / gade
+- nr: 53
+  type: mellem
+  maerke: → swahili
+  spm: Spiller du tromme i kirken?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>cheza ngoma kanisani?
+  hint: kucheza – spille · ngoma – tromme
+- nr: 54
+  type: mellem
+  spm: '*Ninapenda kucheza ngoma.*'
+  svar: Jeg kan lide at spille tromme.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>cheza
+    ngoma.
+  hint: 'Efter penda: verbet i grundform med ku'
+- nr: 55
+  type: mellem
+  maerke: → swahili
+  spm: Vi spiller tromme på markedet.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>cheza ngoma sokoni
+  hint: tu = vi · soko – marked
+- nr: 56
+  type: mellem
+  maerke: → swahili
+  spm: Barnet læser bogen.
+  svar: Mtoto <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>soma kitabu
+  hint: mtoto – barn · kitabu – bog
+- nr: 57
+  type: mellem
+  spm: '*Wanasoma vitabu?*'
+  svar: Læser de bøger?<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span>soma vitabu?
+  hint: vitabu – bøger
+- nr: 58
+  type: mellem
+  maerke: → swahili
+  spm: Geder drikker mælk.
+  svar: Mbuzi <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maziwa
+  hint: kunywa – drikke (beholder ku)
+- nr: 59
+  type: mellem
+  spm: '*Baba anakunywa bia nyumbani.*'
+  svar: Far drikker øl hjemme.<br>Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa
+    bia nyumbani.
+  hint: kunywa – drikke · bia – øl
+- nr: 60
+  type: mellem
+  maerke: → swahili
+  spm: Jeg spiser chapati i skolen.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chapati shuleni
+  hint: kula – spise (beholder ku)
+- nr: 61
+  type: mellem
+  spm: '*Ninakaa nyumbani leo.*'
+  svar: Jeg bliver hjemme i dag.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>kaa nyumbani leo.
+  hint: kukaa – blive / opholde sig · leo – i dag
+- nr: 62
+  type: mellem
+  maerke: → swahili
+  spm: Søster bor i Mwanza.
+  svar: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>ishi Mwanza
+  hint: dada – søster · kuishi – bo
+- nr: 63
+  type: svaer
+  maerke: → swahili
+  spm: Jeg elsker mor, og mor elsker mig.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">m</span>penda mama na mama <span style="color:#2747d6;font-weight:600">a</span><span
+    style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ni</span>penda
+  hint: -m- = hende · -ni- = mig
+- nr: 64
+  type: svaer
+  spm: '*Wanampenda Mungu.*'
+  svar: De elsker Gud.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">m</span>penda Mungu.
+  hint: Mungu – Gud · -m- = ham (objekt)
+- nr: 65
+  type: svaer
+  maerke: → swahili
+  spm: Han kan lide kylling.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">na</span>penda kuku
+  hint: Mad man kan lide → intet objekt · kuku – kylling
+- nr: 66
+  type: svaer
+  maerke: → swahili
+  spm: Kan du lide slik?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>penda pipi?
+  hint: pipi – slik · intet objekt
+- nr: 67
+  type: svaer
+  maerke: → swahili
+  spm: Jeg kommer fra kirken.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>toka kanisani
+  hint: kutoka – komme fra · kanisa – kirke
+- nr: 68
+  type: svaer
+  maerke: → swahili
+  spm: Jeg hedder Trine. Og hvad med dig?
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>itwa Trine. Na wewe je?
+  hint: na wewe je? – og hvad med dig?
+- nr: 69
+  type: svaer
+  spm: '*Jina langu ni Ole. Jina lako ni nani?*'
+  svar: Mit navn er Ole. Hvad er dit navn?<br>Jina langu ni Ole. Jina lako ni nani?
+  hint: jina – navn · langu – min · lako – din
+- nr: 70
+  type: svaer
+  maerke: → swahili
+  spm: Jeg bor i Tanzania og opholder mig på Zanzibar.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>ishi Tanzania na <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>kaa
+    Zanzibar
+  hint: kuishi – bo · kukaa – opholde sig
+- nr: 71
+  type: svaer
+  maerke: → swahili
+  spm: Bror, hvor skal du hen i dag?
+  svar: Kaka, <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">na</span>enda wapi leo?
+  hint: kaka – bror · kwenda – gå · leo – i dag
+- nr: 72
+  type: svaer
+  spm: '*Ninaenda Dar es Salaam na ndege kesho.*'
+  svar: Jeg flyver til Dar es Salaam i morgen.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>enda Dar es Salaam na ndege kesho.
+  hint: na ndege – med fly · kesho – i morgen
+- nr: 73
+  type: svaer
+  maerke: → swahili
+  spm: Jeg vil gerne have en meget kold øl.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba bia baridi sana
+  hint: sana – meget (står bagerst)
+- nr: 74
+  type: svaer
+  maerke: → swahili
+  spm: Jeg vil gerne have ris og kylling, tak.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba wali na kuku tafadhali
+  hint: wali – kogte ris · kuku – kylling
+- nr: 75
+  type: svaer
+  spm: '*Ninataka maji baridi haraka!*'
+  svar: Jeg vil have koldt vand hurtigt!<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>taka maji baridi haraka!
+  hint: haraka – hurtigt
+- nr: 76
+  type: svaer
+  maerke: → swahili
+  spm: Langsomt, min ven!
+  svar: Polepole, rafiki!
+  hint: polepole – langsomt
+- nr: 77
+  type: svaer
+  maerke: → swahili
+  spm: Læreren giver børnene slik.
+  svar: Mwalimu <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">wa</span>pa watoto pipi
+  hint: kupa – give · -wa- = dem (børnene)
+- nr: 78
+  type: svaer
+  spm: '*Wanampa mwalimu zawadi.*'
+  svar: De giver læreren en gave.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">m</span>pa mwalimu
+    zawadi.
+  hint: -m- = ham/hende · zawadi – gave
+- nr: 79
+  type: svaer
+  maerke: → swahili
+  spm: Jeg giver jer en ged.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">wa</span>p<span style="color:#e67e22;font-weight:600">eni</span>
+    mbuzi
+  hint: jer = -wa- … -eni · kupa – give
+- nr: 80
+  type: svaer
+  maerke: → swahili
+  spm: Mor giver mig mangojuice.
+  svar: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ni</span>pa juici ya embe
+  hint: -ni- = mig · embe – mango · ya – af
+- nr: 81
+  type: svaer
+  spm: '*Simba anapenda nyama ya ng''ombe.*'
+  svar: Løven kan lide oksekød.<br>Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>penda nyama ya ng'ombe.
+  hint: simba – løve · ng'ombe – ko
+- nr: 82
+  type: svaer
+  maerke: → swahili
+  spm: Geden kan lide bananer.
+  svar: Mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>penda ndizi
+  hint: mbuzi – ged · ndizi – banan
+- nr: 83
+  type: svaer
+  spm: '*Mbuzi anakula kitabu!*'
+  svar: Geden spiser bogen!<br>Mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la kitabu!
+  hint: kula – spise · kitabu – bog
+- nr: 84
+  type: svaer
+  maerke: → swahili
+  spm: Løven drikker øl på markedet!
+  svar: Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa bia sokoni!
+  hint: kunywa – drikke (beholder ku)
+- nr: 85
+  type: svaer
+  maerke: → swahili
+  spm: Ole og Ib synger på vejen.
+  svar: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>imba barabarani
+  hint: kuimba – synge · barabara – vej
+- nr: 86
+  type: svaer
+  spm: '*Dada anasoma kitabu kanisani.*'
+  svar: Søster læser en bog i kirken.<br>Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>soma kitabu kanisani.
+  hint: kusoma – læse
+- nr: 87
+  type: svaer
+  maerke: → swahili
+  spm: Elsker hun ham?
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">m</span>penda?
+  hint: -m- = ham/hende (objekt)
+- nr: 88
+  type: svaer
+  spm: '*Ninakupenda, mama!*'
+  svar: Jeg elsker dig, mor!<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ku</span>penda, mama!
+  hint: -ku- = dig
+- nr: 89
+  type: svaer
+  maerke: → swahili
+  spm: Vi kan lide at spise ugali og fisk.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>la ugali na samaki
+  hint: 'Efter penda: kula i grundform'
+- nr: 90
+  type: svaer
+  spm: '*Wanapenda kunywa soda baridi.*'
+  svar: De kan lide at drikke kolde sodavand.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>nywa
+    soda baridi.
+  hint: 'Efter penda: kunywa i grundform'
+- nr: 91
+  type: svaer
+  maerke: → swahili
+  spm: Du giver ham en ged, og han giver dig en kylling.
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">m</span>pa mbuzi na <span style="color:#2747d6;font-weight:600">a</span><span
+    style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ku</span>pa kuku
+  hint: -m- = ham · -ku- = dig · kupa – give
+- nr: 92
+  type: svaer
+  spm: '*Mama anaishi Bukoba na baba anaishi Mwanza.*'
+  svar: Mor bor i Bukoba, og far bor i Mwanza.<br>Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>ishi Bukoba na baba <span style="color:#2747d6;font-weight:600">a</span><span
+    style="color:#d62f2f;font-weight:600">na</span>ishi Mwanza.
+  hint: kuishi – bo
+- nr: 93
+  type: tal
+  maerke: → swahili
+  spm: En kold sodavand koster 800 shilling.
+  svar: Soda baridi ni shilingi mia nane
+  hint: mia – hundrede · nane – 8 · shilingi – shilling
+- nr: 94
+  type: tal
+  spm: '*Chupa ya maji ni shilingi mia nane.*'
+  svar: En flaske vand koster 800 shilling.<br>Chupa ya maji ni shilingi mia nane.
+  hint: chupa – flaske · mia nane – 800
+- nr: 95
+  type: tal
+  maerke: → swahili
+  spm: En halv liter vand koster 500 shilling.
+  svar: Nusu lita ya maji ni shilingi mia tano
+  hint: nusu – halv · lita – liter · tano – 5
+- nr: 96
+  type: tal
+  maerke: → swahili
+  spm: To øl koster 4000 shilling.
+  svar: Bia mbili ni shilingi elfu nne
+  hint: elfu – tusind · nne – 4
+- nr: 97
+  type: tal
+  spm: '*Bia moja ni shilingi elfu mbili.*'
+  svar: Én øl koster 2000 shilling.<br>Bia moja ni shilingi elfu mbili.
+  hint: elfu – tusind · mbili – 2
+- nr: 98
+  type: tal
+  maerke: → swahili
+  spm: Han vil have ti kolde øl.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">na</span>taka bia baridi kumi
+  hint: kumi – 10 · tallet står bagerst
+- nr: 99
+  type: tal
+  maerke: → swahili
+  spm: Jeg vil gerne have tre øl og én sodavand.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba bia tatu na soda moja
+  hint: tatu – 3 · moja – 1
+- nr: 100
+  type: tal
+  spm: '*Chapati moja ni shilingi mia tano.*'
+  svar: Én chapati koster 500 shilling.<br>Chapati moja ni shilingi mia tano.
+  hint: mia – hundrede · tano – 5
+- nr: 101
+  type: tal
+  maerke: → swahili
+  spm: Fem bananer koster 1000 shilling.
+  svar: Ndizi tano ni shilingi elfu moja
+  hint: elfu moja – 1000
+- nr: 102
+  type: tal
+  maerke: → swahili
+  spm: Pilau koster 4500 shilling.
+  svar: Pilau ni shilingi elfu nne na mia tano
+  hint: 4500 = 4000 na 500 · na – og
+- nr: 103
+  type: tal
+  spm: '*Kanga moja ni shilingi elfu kumi.*'
+  svar: Én kanga koster 10.000 shilling.<br>Kanga moja ni shilingi elfu kumi.
+  hint: elfu kumi – 10.000
+- nr: 104
+  type: tal
+  maerke: → swahili
+  spm: Jeg vil gerne have to æg.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba mayai mawili
+  hint: 'ma-ord: mbili → mawili'
+- nr: 105
+  type: tal
+  spm: '*Ninaomba maandazi matatu.*'
+  svar: Jeg vil gerne have tre maandazi.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba maandazi matatu.
+  hint: 'ma-ord: tatu → matatu'
+- nr: 106
+  type: tal
+  maerke: → swahili
+  spm: Tuktukken koster 2000 shilling.
+  svar: Bajaji ni shilingi elfu mbili
+  hint: bajaji – tuktuk · elfu – tusind
+- nr: 107
+  type: tal
+  spm: '*Taksi ni shilingi elfu kumi na mbili.*'
+  svar: Taxaen koster 12.000 shilling.<br>Taksi ni shilingi elfu kumi na mbili.
+  hint: kumi na mbili – 12
+- nr: 108
+  type: tal
+  maerke: → swahili
+  spm: Sæben koster 1500 shilling.
+  svar: Sabuni ni shilingi elfu moja na mia tano
+  hint: 1500 = 1000 na 500 · sabuni – sæbe
+- nr: 109
+  type: tal
+  maerke: → swahili
+  spm: Hvad koster en kold øl?
+  svar: Bia baridi ni shilingi ngapi?
+  hint: ngapi – hvor mange?
+- nr: 110
+  type: tal
+  spm: '*Samaki ni shilingi elfu tano na mia tano.*'
+  svar: Fisken koster 5500 shilling.<br>Samaki ni shilingi elfu tano na mia tano.
+  hint: elfu tano – 5000 · mia tano – 500
+- nr: 111
+  type: tal
+  maerke: → swahili
+  spm: Jeg vil have to chapati og én kold sodavand.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>taka chapati mbili na soda baridi moja
+  hint: mbili – 2 · moja – 1
+- nr: 112
+  type: tal
+  spm: '*Soda ni shilingi elfu sita? Ni ghali sana!*'
+  svar: Koster en sodavand 6000? Det er alt for dyrt!<br>Soda ni shilingi elfu sita? Ni ghali sana!
+  hint: sita – 6 · ghali – dyr · sana – meget
