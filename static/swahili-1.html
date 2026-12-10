@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swahili 1 – Hvem er du? + Ninaomba chips</title>
+<style>
+:root{
+  --bg:#f6f5f1; --card:#ffffff; --ink:#1d1f22; --muted:#626872; --line:#e2e0da;
+  --accent:#1f6f5c; --accent2:#c9772b; --sel:#eef5f1; --bad:#b4483c;
+  --c-subj:#2747d6; --c-tense:#d62f2f; --c-ku:#2f8a2f; --c-loc:#9b2fd6; --c-obj:#c9772b;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#15171a; --card:#1e2125; --ink:#eceae4; --muted:#a3a8b0; --line:#30343a;
+    --accent:#5cc3a4; --accent2:#e2a15f; --sel:#1d2d28; --bad:#e07b6e;
+    --c-subj:#7f97ff; --c-tense:#ff7a7a; --c-ku:#6fd06f; --c-loc:#d08bff; --c-obj:#f0a95c;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.45rem;margin:.2rem 0 .2rem}
+.sub{color:var(--muted);margin:0 0 1rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:.5rem 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:.9rem}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:.6rem 0}
+button{font:inherit}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 14px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.prog{height:10px;background:var(--line);border-radius:6px;overflow:hidden;flex:1;min-width:120px}
+.prog>div{height:100%;background:var(--accent);width:0;transition:width .3s}
+.stat{color:var(--muted);font-size:.9rem;white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;min-height:330px;padding:22px 20px;margin:12px 0;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;user-select:none;
+  box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.cat{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.front{font-size:2.1rem;font-weight:650;line-height:1.2}
+.front.long{font-size:1.55rem}
+.hint{font-size:3.6rem;margin-top:14px;min-height:1em}
+.hint.txt{font-size:1.4rem;color:var(--muted)}
+.back{margin-top:12px;font-size:1.4rem;color:var(--accent);font-weight:600}
+.note{margin-top:6px;color:var(--muted);font-size:.92rem}
+.ex{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line);width:100%}
+.ex .s{font-size:1.15rem;font-weight:600}
+.ex .d{color:var(--muted)}
+.tap{margin-top:16px;color:var(--muted);font-size:.85rem}
+.hidden{display:none!important}
+.grade{display:flex;gap:10px}
+.grade .btn{flex:1;padding:14px;font-size:1.05rem;border-radius:12px}
+.again{border-color:var(--bad)!important;color:var(--bad)}
+.good{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+.subj{color:var(--c-subj)} .tense{color:var(--c-tense)} .ku{color:var(--c-ku)} .loc{color:var(--c-loc)} .obj{color:var(--c-obj)}
+.legend{font-size:.85rem;color:var(--muted);margin:.2rem 0 .6rem}
+.legend span{font-weight:700}
+.done{text-align:center;padding:30px 10px}
+.done .big{font-size:3rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:14px}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin-top:8px}
+td{border-top:1px solid var(--line);padding:4px 6px;vertical-align:top}
+td:first-child{font-weight:600;width:45%}
+kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:.8rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Swahili 1 – Hvem er du? + Ninaomba chips</h1>
+  <p class="sub">Flashcards: se swahili-ordet → sig det højt → tryk for hint → tryk for svar og en lille sætning. Vælg emner herunder.</p>
+  <div class="legend">Farver som i hæftet: <span class="subj">blå = hvem</span> · <span class="tense">rød = nutid (na)</span> · <span class="ku">grøn = ku</span> · <span class="loc">lilla = sted (-ni)</span> · <span class="obj">orange = objekt</span></div>
+
+  <div class="chips" id="cats"></div>
+  <div class="row">
+    <button class="btn" id="dir">🔁 Retning: Swahili → dansk</button>
+    <button class="btn" id="restart">↺ Start forfra</button>
+    <button class="btn hidden" id="say">🔊 Udtal</button>
+  </div>
+  <div class="row">
+    <div class="prog"><div id="bar"></div></div>
+    <span class="stat" id="stat"></span>
+  </div>
+
+  <div class="card" id="card">
+    <div class="cat" id="ccat"></div>
+    <div class="front" id="front"></div>
+    <div class="hint hidden" id="hint"></div>
+    <div class="back hidden" id="back"></div>
+    <div class="note hidden" id="note"></div>
+    <div class="ex hidden" id="ex"><div class="s" id="exs"></div><div class="d" id="exd"></div></div>
+    <div class="tap" id="tap">Sig ordet højt – tryk så for et hint 👆</div>
+  </div>
+  <div class="done hidden" id="done"><div class="big">🎉</div><p><b>Hongera!</b> (Tillykke!) Du kunne alle kortene i denne bunke.</p><button class="btn good" id="again2">Øv igen</button></div>
+
+  <div class="grade hidden" id="grade">
+    <button class="btn again" id="bAgain">😕 Igen</button>
+    <button class="btn good" id="bGood">🙂 Kunne den</button>
+  </div>
+  <p class="stat" style="text-align:center;margin-top:10px">Tastatur: <kbd>mellemrum</kbd> vend · <kbd>1</kbd> igen · <kbd>2</kbd> kunne den</p>
+
+  <details><summary>Se hele gloselisten</summary><table id="list"></table></details>
+</div>
+
+<script>
+const PAGE_ID = "swahili-1";
+const DATA = [{"c": "Hilsner & personer", "sw": "asante", "da": "tak", "e": "🙏", "ex": "Asante rafiki", "exda": "Tak, min ven"}, {"c": "Hilsner & personer", "sw": "karibu", "da": "velkommen", "e": "🤗", "ex": "Karibu Tanzania!", "exda": "Velkommen til Tanzania!"}, {"c": "Hilsner & personer", "sw": "kwa heri", "da": "farvel", "e": "👋", "ex": "Kwa heri, rafiki!", "exda": "Farvel, min ven!"}, {"c": "Hilsner & personer", "sw": "tutaonana", "da": "vi ses", "e": "🙌", "ex": "Asante rafiki, tutaonana!", "exda": "Tak, min ven – vi ses!", "n": "Fast udtryk"}, {"c": "Hilsner & personer", "sw": "tafadhali", "da": "vær så venlig / tak", "e": "🙏", "ex": "Ninataka maji tafadhali", "exda": "Jeg vil gerne have vand, tak"}, {"c": "Hilsner & personer", "sw": "mimi", "da": "jeg", "e": "🙋", "ex": "Mimi ni mdanish", "exda": "Jeg er dansker"}, {"c": "Hilsner & personer", "sw": "wewe", "da": "du", "e": "🫵", "ex": "Wewe ni mtanzania?", "exda": "Er du tanzanianer?"}, {"c": "Hilsner & personer", "sw": "sisi", "da": "vi", "e": "👥", "ex": "Sisi ni rafiki", "exda": "Vi er venner"}, {"c": "Hilsner & personer", "sw": "ni", "da": "er", "e": "🟰", "ex": "Mimi ni Ole", "exda": "Jeg er Ole"}, {"c": "Hilsner & personer", "sw": "jina", "da": "navn", "e": "🏷️", "ex": "Jina langu ni Ole", "exda": "Mit navn er Ole"}, {"c": "Hilsner & personer", "sw": "langu", "da": "min / mit", "e": "👈", "ex": "Jina langu ni Trine", "exda": "Mit navn er Trine"}, {"c": "Hilsner & personer", "sw": "lako", "da": "din / dit", "e": "👉", "ex": "Jina lako ni nani?", "exda": "Hvad er dit navn?"}, {"c": "Hilsner & personer", "sw": "nani", "da": "hvem", "e": "❓", "ex": "Jina lako ni nani?", "exda": "Hvad hedder du? (ordret: dit navn er hvem?)"}, {"c": "Hilsner & personer", "sw": "^ni^~na~itwa", "da": "jeg hedder", "e": "📛", "ex": "^Ni^~na~itwa Ole", "exda": "Jeg hedder Ole"}, {"c": "Hilsner & personer", "sw": "^u^~na~itwa", "da": "du hedder", "e": "📛", "ex": "^U^~na~itwa nani?", "exda": "Hvad hedder du?"}, {"c": "Hilsner & personer", "sw": "na wewe je?", "da": "og hvad med dig?", "e": "🔄", "ex": "^Ni^~na~itwa Ole. Na wewe je?", "exda": "Jeg hedder Ole. Og hvad med dig?"}, {"c": "Hilsner & personer", "sw": "rafiki", "da": "ven", "e": "🤝", "ex": "Asante rafiki", "exda": "Tak, min ven"}, {"c": "Hilsner & personer", "sw": "baba", "da": "far", "e": "👨", "ex": "Baba ni mtanzania", "exda": "Far er tanzanianer"}, {"c": "Hilsner & personer", "sw": "mama", "da": "mor / fru", "e": "👩", "ex": "Mama ^a^~na~kaa Bukoba", "exda": "Mor bor i Bukoba"}, {"c": "Hilsner & personer", "sw": "kaka", "da": "bror", "e": "👦", "ex": "Kaka ^a^~na~ishi Mwanza", "exda": "Bror bor i Mwanza"}, {"c": "Hilsner & personer", "sw": "dada", "da": "søster", "e": "👧", "ex": "Dada ^a^~na~ishi Mwanza", "exda": "Søster bor i Mwanza"}, {"c": "Hilsner & personer", "sw": "bwana", "da": "hr. (herre)", "e": "🎩", "ex": "Karibu bwana!", "exda": "Velkommen, hr.!"}, {"c": "Hilsner & personer", "sw": "mdanish", "da": "dansker", "e": "🇩🇰", "ex": "Mimi ni mdanish", "exda": "Jeg er dansker"}, {"c": "Hilsner & personer", "sw": "mtanzania", "da": "tanzanianer", "e": "🇹🇿", "ex": "Baba ni mtanzania", "exda": "Far er tanzanianer"}, {"c": "Hilsner & personer", "sw": "mjerumani", "da": "tysker", "e": "🇩🇪", "ex": "Mimi ni mjerumani", "exda": "Jeg er tysker"}, {"c": "Hvor fra – hvor hen", "sw": "wapi", "da": "hvor", "e": "📍", "ex": "^U^~na~toka wapi?", "exda": "Hvor kommer du fra?"}, {"c": "Hvor fra – hvor hen", "sw": "^ni^~na~toka", "da": "jeg kommer fra", "e": "🧭", "ex": "^Ni^~na~toka Denimarka", "exda": "Jeg kommer fra Danmark"}, {"c": "Hvor fra – hvor hen", "sw": "^u^~na~toka", "da": "du kommer fra", "e": "🧭", "ex": "^U^~na~toka wapi?", "exda": "Hvor kommer du fra?"}, {"c": "Hvor fra – hvor hen", "sw": "^ni^~na~ishi", "da": "jeg bor (i)", "e": "🏠", "ex": "^Ni^~na~ishi Denimarka", "exda": "Jeg bor i Danmark"}, {"c": "Hvor fra – hvor hen", "sw": "^u^~na~ishi", "da": "du bor (i)", "e": "🏠", "ex": "^U^~na~ishi wapi?", "exda": "Hvor bor du?"}, {"c": "Hvor fra – hvor hen", "sw": "^ni^~na~kaa", "da": "jeg opholder mig (i)", "e": "🛏️", "ex": "^Ni^~na~kaa Zanzibar", "exda": "Jeg opholder mig på Zanzibar", "n": "Om at bo midlertidigt, fx på hotel"}, {"c": "Hvor fra – hvor hen", "sw": "^u^~na~kaa", "da": "du opholder dig (i)", "e": "🛏️", "ex": "^U^~na~kaa wapi?", "exda": "Hvor bor du (nu)?"}, {"c": "Hvor fra – hvor hen", "sw": "^ni^~na~enda", "da": "jeg tager (hen) til", "e": "👣", "ex": "^Ni^~na~enda Bagamoyo", "exda": "Jeg tager til Bagamoyo"}, {"c": "Hvor fra – hvor hen", "sw": "^u^~na~enda", "da": "du tager (hen) til", "e": "👣", "ex": "^U^~na~enda wapi?", "exda": "Hvor skal du hen?"}, {"c": "Hvor fra – hvor hen", "sw": "Denimarka", "da": "Danmark", "e": "🇩🇰", "ex": "^Ni^~na~toka Denimarka", "exda": "Jeg kommer fra Danmark"}, {"c": "Hvor fra – hvor hen", "sw": "leo", "da": "i dag", "e": "📅", "ex": "^U^~na~enda wapi leo?", "exda": "Hvor skal du hen i dag?"}, {"c": "Hvor fra – hvor hen", "sw": "kesho", "da": "i morgen", "e": "⏩", "ex": "^Ni^~na~enda Zanzibar kesho", "exda": "Jeg tager til Zanzibar i morgen"}, {"c": "Hvor fra – hvor hen", "sw": "jana", "da": "i går", "e": "⏪"}, {"c": "Hvor fra – hvor hen", "sw": "jioni", "da": "aften", "e": "🌆", "ex": "^U^~na~enda wapi jioni?", "exda": "Hvor skal du hen i aften?"}, {"c": "Hvor fra – hvor hen", "sw": "mwaka kesho", "da": "næste år", "e": "🗓️", "ex": "^Ni^~na~enda Tanzania mwaka kesho", "exda": "Jeg tager til Tanzania næste år"}, {"c": "Hvor fra – hvor hen", "sw": "kwa mguu", "da": "til fods", "e": "🚶", "ex": "^Ni^~na~enda sokoni kwa mguu", "exda": "Jeg går til markedet til fods"}, {"c": "Hvor fra – hvor hen", "sw": "na basi", "da": "med bussen", "e": "🚌", "ex": "^Ni^~na~enda Dar es Salaam na basi", "exda": "Jeg tager til Dar es Salaam med bussen"}, {"c": "Hvor fra – hvor hen", "sw": "na ndege", "da": "med flyet", "e": "✈️", "ex": "^Ni^~na~enda Zanzibar na ndege", "exda": "Jeg flyver til Zanzibar"}, {"c": "Hvor fra – hvor hen", "sw": "na pikipiki", "da": "med motorcyklen", "e": "🏍️", "ex": "^Ni^~na~enda mjini na pikipiki", "exda": "Jeg kører til byen på motorcykel"}, {"c": "Hvor fra – hvor hen", "sw": "na bajaji", "da": "med tuktuk", "e": "🛺", "ex": "^Ni^~na~enda sokoni na bajaji", "exda": "Jeg tager til markedet med tuktuk"}, {"c": "Hvor fra – hvor hen", "sw": "haraka", "da": "hurtigt", "e": "🏃", "ex": "^Ni^~na~taka maji haraka", "exda": "Jeg vil have vand hurtigt"}, {"c": "Hvor fra – hvor hen", "sw": "polepole", "da": "langsomt", "e": "🐢", "ex": "Polepole, rafiki!", "exda": "Langsomt, min ven!"}, {"c": "Jeg vil gerne …", "sw": "^ni^~na~omba", "da": "jeg vil gerne bede om", "e": "🙏", "ex": "^Ni^~na~omba soda", "exda": "Jeg vil gerne have en sodavand", "n": "Den høflige måde at bestille på"}, {"c": "Jeg vil gerne …", "sw": "^ni^~na~taka", "da": "jeg vil have", "e": "👉", "ex": "^Ni^~na~taka chapati mbili", "exda": "Jeg vil have to chapati", "n": "Mere direkte end ninaomba"}, {"c": "Jeg vil gerne …", "sw": "^ni^~na~penda", "da": "jeg kan lide / elsker", "e": "❤️", "ex": "^Ni^~na~penda pilau", "exda": "Jeg kan lide pilau"}, {"c": "Jeg vil gerne …", "sw": "na", "da": "og", "e": "➕", "ex": "^Ni^~na~omba chumvi na sukari", "exda": "Jeg vil gerne have salt og sukker"}, {"c": "Jeg vil gerne …", "sw": "ya", "da": "af / med (ejefald)", "e": "🔗", "ex": "^Ni^~na~penda nyama ya mbuzi", "exda": "Jeg kan lide gedekød", "n": "nyama ya mbuzi = kød af ged"}, {"c": "Mad & drikke", "sw": "soda", "da": "sodavand", "e": "🥤", "ex": "^Ni^~na~omba soda baridi", "exda": "Jeg vil gerne have en kold sodavand"}, {"c": "Mad & drikke", "sw": "koka", "da": "cola", "e": "🥫", "ex": "^Ni^~na~taka koka na maji", "exda": "Jeg vil have cola og vand"}, {"c": "Mad & drikke", "sw": "maji", "da": "vand", "e": "💧", "ex": "^Ni^~na~taka maji baridi tafadhali", "exda": "Jeg vil gerne have koldt vand, tak"}, {"c": "Mad & drikke", "sw": "bia", "da": "øl", "e": "🍺", "ex": "^Ni^~na~penda bia baridi", "exda": "Jeg kan lide kold øl"}, {"c": "Mad & drikke", "sw": "juici", "da": "juice", "e": "🧃", "ex": "^Ni^~na~omba juici ya embe", "exda": "Jeg vil gerne have mangojuice"}, {"c": "Mad & drikke", "sw": "chakula", "da": "mad", "e": "🍽️", "ex": "^Ni^~na~penda chakula", "exda": "Jeg kan lide mad"}, {"c": "Mad & drikke", "sw": "chipsi", "da": "pommes frites", "e": "🍟", "ex": "^Ni^~na~omba chipsi", "exda": "Jeg vil gerne have pommes frites"}, {"c": "Mad & drikke", "sw": "pilau", "da": "krydret ris (pilaf)", "e": "🍛", "ex": "^Ni^~na~omba pilau", "exda": "Jeg vil gerne have pilau"}, {"c": "Mad & drikke", "sw": "wali", "da": "kogte ris", "e": "🍚", "ex": "^Ni^~na~taka wali na kuku", "exda": "Jeg vil have ris og kylling"}, {"c": "Mad & drikke", "sw": "biryani", "da": "biryani (ris med kød)", "e": "🥘", "ex": "^Ni^~na~penda biryani", "exda": "Jeg kan lide biryani"}, {"c": "Mad & drikke", "sw": "ugali", "da": "majsgrød", "e": "🌽", "ex": "^Ni^~na~penda ugali na samaki", "exda": "Jeg kan lide ugali og fisk"}, {"c": "Mad & drikke", "sw": "chapati", "da": "chapati (fladbrød)", "e": "🫓", "ex": "^Ni^~na~taka chapati mbili", "exda": "Jeg vil have to chapati"}, {"c": "Mad & drikke", "sw": "andazi (maandazi)", "da": "andazi – stegt bolle (flere)", "e": "🍩", "ex": "^Ni^~na~omba maandazi matatu", "exda": "Jeg vil gerne have tre maandazi", "n": "ma- foran = flertal"}, {"c": "Mad & drikke", "sw": "kachumbali", "da": "tomat-løg-salat", "e": "🥗", "ex": "^Ni^~na~omba kachumbali", "exda": "Jeg vil gerne have kachumbali"}, {"c": "Mad & drikke", "sw": "mchicha", "da": "spinat / grønne blade", "e": "🥬", "ex": "^Ni^~na~penda mchicha", "exda": "Jeg kan lide mchicha"}, {"c": "Mad & drikke", "sw": "nyama", "da": "kød", "e": "🥩", "ex": "^Ni^~na~penda nyama", "exda": "Jeg kan lide kød"}, {"c": "Mad & drikke", "sw": "kuku", "da": "kylling / høne", "e": "🐔", "ex": "^Ni^~na~taka wali na kuku", "exda": "Jeg vil have ris og kylling"}, {"c": "Mad & drikke", "sw": "samaki", "da": "fisk", "e": "🐟", "ex": "^Ni^~na~omba samaki freshi", "exda": "Jeg vil gerne have en frisk fisk"}, {"c": "Mad & drikke", "sw": "mbuzi", "da": "ged", "e": "🐐", "ex": "^Ni^~na~penda nyama ya mbuzi", "exda": "Jeg kan lide gedekød"}, {"c": "Mad & drikke", "sw": "ng'ombe", "da": "ko", "e": "🐄", "ex": "^Ni^~na~omba nyama ya ng'ombe", "exda": "Jeg vil gerne have oksekød"}, {"c": "Mad & drikke", "sw": "yai (mayai)", "da": "æg (flere æg)", "e": "🥚", "ex": "^Ni^~na~omba mayai mawili", "exda": "Jeg vil gerne have to æg", "n": "ma- foran = flertal"}, {"c": "Mad & drikke", "sw": "ndizi", "da": "banan", "e": "🍌", "ex": "^Ni^~na~omba ndizi mbili", "exda": "Jeg vil gerne have to bananer"}, {"c": "Mad & drikke", "sw": "embe (maembe)", "da": "mango (flere)", "e": "🥭", "ex": "^Ni^~na~omba juici ya embe", "exda": "Jeg vil gerne have mangojuice"}, {"c": "Mad & drikke", "sw": "chungwa (machungwa)", "da": "appelsin (flere)", "e": "🍊", "ex": "^Ni^~na~omba machungwa", "exda": "Jeg vil gerne have nogle appelsiner"}, {"c": "Mad & drikke", "sw": "papai (mapapai)", "da": "papaya (flere)", "e": "🍈", "ex": "^Ni^~na~penda papai", "exda": "Jeg kan lide papaya"}, {"c": "Mad & drikke", "sw": "pilipili", "da": "peber / chili", "e": "🌶️", "ex": "^Ni^~na~penda pilipili", "exda": "Jeg kan lide chili"}, {"c": "Mad & drikke", "sw": "chumvi", "da": "salt", "e": "🧂", "ex": "^Ni^~na~omba chumvi na sukari", "exda": "Jeg vil gerne have salt og sukker"}, {"c": "Mad & drikke", "sw": "sukari", "da": "sukker", "e": "🍬", "ex": "^Ni^~na~omba chumvi na sukari", "exda": "Jeg vil gerne have salt og sukker"}, {"c": "Ting & transport", "sw": "pikipiki", "da": "motorcykel", "e": "🏍️", "ex": "^Ni^~na~omba pikipiki mpya", "exda": "Jeg vil gerne have en ny motorcykel"}, {"c": "Ting & transport", "sw": "taksi", "da": "taxa", "e": "🚕", "ex": "^Ni^~na~taka taksi", "exda": "Jeg vil have en taxa"}, {"c": "Ting & transport", "sw": "basi", "da": "bus", "e": "🚌", "ex": "^Ni^~na~enda Moshi na basi", "exda": "Jeg tager til Moshi med bus"}, {"c": "Ting & transport", "sw": "bajaji", "da": "tuktuk", "e": "🛺", "ex": "^Ni^~na~taka bajaji", "exda": "Jeg vil have en tuktuk"}, {"c": "Ting & transport", "sw": "baisikeli", "da": "cykel", "e": "🚲", "ex": "^Ni^~na~penda baisikeli", "exda": "Jeg kan lide cykler"}, {"c": "Ting & transport", "sw": "ndege", "da": "fly / fugl", "e": "✈️", "ex": "^Ni^~na~enda Zanzibar na ndege", "exda": "Jeg flyver til Zanzibar"}, {"c": "Ting & transport", "sw": "lifti", "da": "lift (et lift)", "e": "🚗", "ex": "^Ni^~na~omba lifti", "exda": "Jeg vil gerne have et lift"}, {"c": "Ting & transport", "sw": "kanga", "da": "kanga (farvet stofklæde)", "e": "👘", "ex": "^Ni^~na~omba kanga tano", "exda": "Jeg vil gerne have fem kangaer"}, {"c": "Ting & transport", "sw": "sabuni", "da": "sæbe", "e": "🧼", "ex": "^Ni^~na~taka sabuni", "exda": "Jeg vil have sæbe"}, {"c": "Ting & transport", "sw": "mkaa", "da": "trækul", "e": "⚫", "ex": "^Ni^~na~omba mkaa", "exda": "Jeg vil gerne have trækul"}, {"c": "Ting & transport", "sw": "zawadi", "da": "gave", "e": "🎁", "ex": "^Ni^~na~penda zawadi", "exda": "Jeg kan lide gaver"}, {"c": "Ting & transport", "sw": "chumba", "da": "værelse", "e": "🛏️", "ex": "^Ni^~na~omba chumba safi", "exda": "Jeg vil gerne have et rent værelse"}, {"c": "Ting & transport", "sw": "pesa", "da": "penge", "e": "💰", "ex": "^Ni^~na~taka pesa", "exda": "Jeg vil have penge"}, {"c": "Tillægsord", "sw": "baridi", "da": "kold", "e": "🧊", "ex": "^Ni^~na~omba soda baridi", "exda": "Jeg vil gerne have en kold sodavand"}, {"c": "Tillægsord", "sw": "ghali", "da": "dyr", "e": "💸", "ex": "^Ni^~na~omba bia ghali", "exda": "Jeg vil gerne have en dyr øl"}, {"c": "Tillægsord", "sw": "rahisi", "da": "billig / nem", "e": "🏷️", "ex": "^Ni^~na~taka chumba rahisi", "exda": "Jeg vil have et billigt værelse"}, {"c": "Tillægsord", "sw": "bure", "da": "gratis", "e": "🆓", "ex": "Maji ni bure?", "exda": "Er vandet gratis?"}, {"c": "Tillægsord", "sw": "tamu", "da": "sød / lækker", "e": "😋", "ex": "Chakula ni tamu", "exda": "Maden er lækker"}, {"c": "Tillægsord", "sw": "safi", "da": "ren", "e": "✨", "ex": "^Ni^~na~omba chumba safi", "exda": "Jeg vil gerne have et rent værelse"}, {"c": "Tillægsord", "sw": "nzuri", "da": "god / fin", "e": "👍", "ex": "Pikipiki ni nzuri", "exda": "Motorcyklen er fin"}, {"c": "Tillægsord", "sw": "freshi", "da": "frisk", "e": "🌿", "ex": "^Ni^~na~omba samaki freshi", "exda": "Jeg vil gerne have en frisk fisk"}, {"c": "Tillægsord", "sw": "mpya", "da": "ny", "e": "🆕", "ex": "^Ni^~na~omba pikipiki mpya", "exda": "Jeg vil gerne have en ny motorcykel"}, {"c": "Tillægsord", "sw": "sana", "da": "meget", "e": "❗", "ex": "^Ni^~na~taka bia baridi sana", "exda": "Jeg vil have en meget kold øl"}, {"c": "Tal", "sw": "moja", "da": "1", "e": "1", "ex": "^Ni^~na~omba soda moja", "exda": "Jeg vil gerne have én sodavand", "et": true}, {"c": "Tal", "sw": "mbili", "da": "2", "e": "2", "ex": "^Ni^~na~omba ndizi mbili", "exda": "Jeg vil gerne have to bananer", "et": true}, {"c": "Tal", "sw": "tatu", "da": "3", "e": "3", "ex": "^Ni^~na~omba bia tatu na soda moja", "exda": "Jeg vil gerne have tre øl og én sodavand", "et": true}, {"c": "Tal", "sw": "nne", "da": "4", "e": "4", "ex": "^Ni^~na~omba soda nne", "exda": "Jeg vil gerne have fire sodavand", "et": true}, {"c": "Tal", "sw": "tano", "da": "5", "e": "5", "ex": "^Ni^~na~omba kanga tano", "exda": "Jeg vil gerne have fem kangaer", "et": true}, {"c": "Tal", "sw": "sita", "da": "6", "e": "6", "et": true}, {"c": "Tal", "sw": "saba", "da": "7", "e": "7", "et": true}, {"c": "Tal", "sw": "nane", "da": "8", "e": "8", "et": true}, {"c": "Tal", "sw": "tisa", "da": "9", "e": "9", "et": true}, {"c": "Tal", "sw": "kumi", "da": "10", "e": "10", "et": true}, {"c": "Tal", "sw": "kumi na moja", "da": "11", "e": "11", "et": true}, {"c": "Tal", "sw": "kumi na mbili", "da": "12", "e": "12", "et": true}, {"c": "Tal", "sw": "mia", "da": "100", "e": "100", "et": true}, {"c": "Tal", "sw": "elfu", "da": "1.000", "e": "1.000", "et": true}, {"c": "Tal", "sw": "laki", "da": "100.000", "e": "100.000", "et": true}, {"c": "Tal", "sw": "nusu", "da": "halv", "e": "½", "et": true}];
+
+// ^subj^  ~tense~  _ku_  |loc|  +obj+
+function fmt(s){
+  if(!s) return "";
+  return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")
+    .replace(/\^([^^]+)\^/g,'<span class="subj">$1</span>')
+    .replace(/~([^~]+)~/g,'<span class="tense">$1</span>')
+    .replace(/_([^_]+)_/g,'<span class="ku">$1</span>')
+    .replace(/\|([^|]+)\|/g,'<span class="loc">$1</span>')
+    .replace(/\+([^+]+)\+/g,'<span class="obj">$1</span>');
+}
+function plain(s){return (s||"").replace(/[\^~_|+]/g,"");}
+
+const store={get(k,d){try{const v=localStorage.getItem(PAGE_ID+k);return v?JSON.parse(v):d}catch(e){return d}},
+             set(k,v){try{localStorage.setItem(PAGE_ID+k,JSON.stringify(v))}catch(e){}}};
+
+const cats=[...new Set(DATA.map(d=>d.c))];
+let active=new Set(store.get("cats",[cats[0]]).filter(c=>cats.includes(c)));
+if(!active.size) active=new Set(cats);
+let dirSw=store.get("dir",true);
+let queue=[], known=0, total=0, cur=null, step=0;
+
+const $=id=>document.getElementById(id);
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+function drawCats(){
+  const box=$("cats"); box.innerHTML="";
+  const all=document.createElement("button"); all.className="chip"+(active.size===cats.length?" on":""); all.textContent="Alle";
+  all.onclick=()=>{active=new Set(active.size===cats.length?[]:cats); if(!active.size) active=new Set([cats[0]]); save(); drawCats(); start();};
+  box.appendChild(all);
+  cats.forEach(c=>{
+    const b=document.createElement("button"); b.className="chip"+(active.has(c)?" on":"");
+    b.textContent=c+" ("+DATA.filter(d=>d.c===c).length+")";
+    b.onclick=()=>{ if(active.has(c)&&active.size>1) active.delete(c); else active.add(c); save(); drawCats(); start(); };
+    box.appendChild(b);
+  });
+}
+function save(){store.set("cats",[...active]);store.set("dir",dirSw);}
+
+function start(){
+  queue=shuffle(DATA.filter(d=>active.has(d.c)).slice());
+  total=queue.length; known=0;
+  $("done").classList.add("hidden"); $("card").classList.remove("hidden");
+  next();
+}
+function next(){
+  updateBar();
+  if(!queue.length){ $("card").classList.add("hidden"); $("grade").classList.add("hidden"); $("done").classList.remove("hidden"); return;}
+  cur=queue[0]; step=0; render();
+}
+function render(){
+  const front=dirSw?fmt(cur.sw):cur.da;
+  $("ccat").textContent=cur.c;
+  $("front").innerHTML=front;
+  $("front").classList.toggle("long",plain(dirSw?cur.sw:cur.da).length>18);
+  const h=$("hint"); h.textContent=cur.e||"💡"; h.classList.toggle("txt",!!cur.et);
+  h.classList.toggle("hidden",step<1);
+  $("back").innerHTML=dirSw?cur.da:fmt(cur.sw);
+  ["back","note"].forEach(id=>$(id).classList.toggle("hidden",step<2));
+  $("note").textContent=cur.n||""; if(!cur.n) $("note").classList.add("hidden");
+  const hasEx=!!cur.ex;
+  $("exs").innerHTML=fmt(cur.ex||""); $("exd").textContent=cur.exda||"";
+  $("ex").classList.toggle("hidden",step<2||!hasEx);
+  $("tap").textContent=step===0?"Sig svaret højt – tryk så for et hint 👆":step===1?"Tryk igen for at se svaret 👆":"Var du rigtig? Vælg nedenfor";
+  $("grade").classList.toggle("hidden",step<2);
+}
+function flip(){ if(!cur||step>=2) return; step++; render(); }
+function grade(ok){
+  if(step<2) return;
+  const c=queue.shift();
+  if(ok){known++;}
+  else{ const pos=Math.min(queue.length,3+Math.floor(Math.random()*3)); queue.splice(pos,0,c); }
+  next();
+}
+function updateBar(){
+  $("bar").style.width=(total?known/total*100:0)+"%";
+  $("stat").textContent=known+" / "+total+" kort kan du";
+}
+
+$("card").onclick=flip;
+$("bAgain").onclick=()=>grade(false);
+$("bGood").onclick=()=>grade(true);
+$("restart").onclick=start; $("again2").onclick=start;
+function setDirLabel(){$("dir").textContent="🔁 Retning: "+(dirSw?"Swahili → dansk":"Dansk → swahili");}
+$("dir").onclick=()=>{dirSw=!dirSw; save(); setDirLabel(); if(cur&&!$("card").classList.contains("hidden")){step=0;render();}};
+document.addEventListener("keydown",e=>{
+  if(e.key===" "){e.preventDefault();flip();}
+  else if(e.key==="1") grade(false);
+  else if(e.key==="2") grade(true);
+});
+
+// Udtale – kun hvis browseren har en swahili-stemme
+let swVoice=null;
+function findVoice(){
+  try{ const v=speechSynthesis.getVoices(); swVoice=v.find(x=>/^sw/i.test(x.lang))||null;
+       $("say").classList.toggle("hidden",!swVoice);}catch(e){}
+}
+if("speechSynthesis" in window){ findVoice(); speechSynthesis.onvoiceschanged=findVoice; }
+$("say").onclick=e=>{ e.stopPropagation(); if(!swVoice||!cur) return;
+  const u=new SpeechSynthesisUtterance(plain(step>=2&&cur.ex?cur.ex:cur.sw)); u.voice=swVoice; u.lang=swVoice.lang; u.rate=.85; speechSynthesis.speak(u); };
+
+// Liste
+$("list").innerHTML=cats.map(c=>`<tr><td colspan="2" style="color:var(--accent);padding-top:10px">${c}</td></tr>`+
+  DATA.filter(d=>d.c===c).map(d=>`<tr><td>${fmt(d.sw)}</td><td>${d.da}${d.e&&!d.et?" "+d.e:""}</td></tr>`).join("")).join("");
+
+setDirLabel(); drawCats(); start();
+</script>
+</body>
+</html>

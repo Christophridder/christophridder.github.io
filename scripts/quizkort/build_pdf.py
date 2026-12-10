@@ -34,11 +34,19 @@ def tex(s):
             ud.append(d)
     return "".join(ud)
 
-W, H = 105.0, 297.0 / 4   # kortstørrelse i mm
+KOL = int(data.get("print_kolonner", 2))   # kort pr. række
+RK = int(data.get("print_raekker", 4))      # rækker pr. side
+W, H = 210.0 / KOL, 297.0 / RK              # kortstørrelse i mm
+PR_SIDE = KOL * RK
+KUN_HINT = bool(data.get("print_kun_hint"))  # print: intet svar, kun hint (uden ordet "Hint:")
+SKRIFT = data.get("print_skrift", r"\Large")            # skriftstørrelse til spørgsmålet
+SKRIFT_LANG = data.get("print_skrift_lang", SKRIFT)     # ... når spørgsmålet er langt
+LANG_GRAENSE = int(data.get("print_lang_graense", 10**6))  # antal tegn før SKRIFT_LANG bruges
+STRIBE = 9.0 if KUN_HINT else 16.0          # højde på feltet nederst (mm)
 pages = []
 kort = sorted(data["kort"], key=lambda k: k["nr"])
-for i in range(0, len(kort), 8):
-    pages.append(kort[i:i + 8])
+for i in range(0, len(kort), PR_SIDE):
+    pages.append(kort[i:i + PR_SIDE])
 
 def card(k, col, row):
     x0, y0 = col * W, row * H           # øverste venstre hjørne (y nedad)
@@ -50,28 +58,30 @@ def card(k, col, row):
         badge += rf"\ \colorbox{{enhed}}{{\sffamily\bfseries\footnotesize\,{tex(maerke)}\,}}"
     har_bill = bool(k.get("billede"))
     uden_svar = bool(data.get("print_uden_svar"))  # kun spørgsmål på printet – svar/hint står på hjemmesiden
-    spm_str = r"\small" if har_bill else r"\Large"
+    spm_str = r"\small" if har_bill else (SKRIFT_LANG if len(str(k["spm"])) > LANG_GRAENSE else SKRIFT)
     bill = ""
     if har_bill:
         bh = 52 if uden_svar else 37
         bill = rf"\par\vspace{{1mm}}\centering\includegraphics[height={bh}mm,width=90mm,keepaspectratio]{{{os.path.join(IMG, k['billede'])}.pdf}}"
-    body = (rf"\begin{{minipage}}[t][{H-(10 if uden_svar else 24):.1f}mm][t]{{{W-10:.1f}mm}}{badge}\par\vspace{{{1.5 if har_bill else 4}mm}}"
+    body = (rf"\begin{{minipage}}[t][{H-(10 if uden_svar else STRIBE+8):.1f}mm][t]{{{W-10:.1f}mm}}{badge}\par\vspace{{{1.5 if har_bill else (2 if KUN_HINT else 4)}mm}}"
             rf"{{{spm_str}\raggedright {tex(k['spm'])}\par}}{bill}\end{{minipage}}")
     if uden_svar:
         return rf"""
 \node[anchor=north west,inner sep=0] at ([xshift={x0+5}mm,yshift=-{y0+4}mm]current page.north west) {{{body}}};
 """
-    if k.get("svar"):
+    if KUN_HINT:
+        indhold = rf"\small {tex(k.get('hint', ''))}"
+    elif k.get("svar"):
         indhold = (rf"\textbf{{Svar:}} {tex(k['svar'])}"
                    + (rf"\par\vspace{{0.6mm}}{{\scriptsize\color{{black!65}}\textbf{{Hint:}} {tex(k['hint'])}}}" if k.get('hint') else ""))
     else:  # kun hint (fx flashcards uden svar)
         indhold = rf"\textbf{{Hint:}} {tex(k.get('hint', ''))}"
-    svar = (rf"\rotatebox{{180}}{{\begin{{minipage}}[c][14mm][c]{{{W-14:.1f}mm}}\footnotesize\raggedright"
+    svar = (rf"\rotatebox{{180}}{{\begin{{minipage}}[c][{STRIBE-2:.0f}mm][c]{{{W-14:.1f}mm}}\footnotesize\raggedright"
             + indhold + r"\end{minipage}}")
     return rf"""
 \node[anchor=north west,inner sep=0] at ([xshift={x0+5}mm,yshift=-{y0+4}mm]current page.north west) {{{body}}};
-\fill[svarbg] ([xshift={x0+3}mm,yshift=-{y0+H-3}mm]current page.north west) rectangle ([xshift={x0+W-3}mm,yshift=-{y0+H-19}mm]current page.north west);
-\node[anchor=center,inner sep=0] at ([xshift={x0+W/2}mm,yshift=-{y0+H-11}mm]current page.north west) {{{svar}}};
+\fill[svarbg] ([xshift={x0+3}mm,yshift=-{y0+H-3}mm]current page.north west) rectangle ([xshift={x0+W-3}mm,yshift=-{y0+H-3-STRIBE}mm]current page.north west);
+\node[anchor=center,inner sep=0] at ([xshift={x0+W/2}mm,yshift=-{y0+H-3-STRIBE/2}mm]current page.north west) {{{svar}}};
 """
 
 doc = [r"""\documentclass[a4paper]{article}
@@ -86,11 +96,12 @@ doc = [r"""\documentclass[a4paper]{article}
 for p in pages:
     doc.append(r"\null\begin{tikzpicture}[remember picture,overlay]")
     # klippelinjer
-    doc.append(r"\draw[black!35,dashed,line width=0.3pt] (current page.north) -- (current page.south);")
-    for r in range(1, 4):
+    for c in range(1, KOL):
+        doc.append(rf"\draw[black!35,dashed,line width=0.3pt] ([xshift={c*W}mm]current page.north west) -- ([xshift={c*W}mm]current page.south west);")
+    for r in range(1, RK):
         doc.append(rf"\draw[black!35,dashed,line width=0.3pt] ([yshift=-{r*H}mm]current page.north west) -- ([yshift=-{r*H}mm]current page.north east);")
     for j, k in enumerate(p):
-        doc.append(card(k, j % 2, j // 2))
+        doc.append(card(k, j % KOL, j // KOL))
     doc.append(rf"\node[anchor=south,font=\tiny\sffamily,text=black!40] at ([yshift=1mm]current page.south) {{{tex(data['titel'])}}};")
     doc.append(r"\end{tikzpicture}\newpage")
 doc.append(r"\end{document}")

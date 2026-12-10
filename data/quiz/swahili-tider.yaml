@@ -1,0 +1,680 @@
+# Quiz og byt – Swahili: tiderne na, ta og li
+# Farve = sværhedsgrad (let/mellem/svær). maerke '→ swahili' = kortet skal oversættes fra dansk.
+# Hint = verbet i grundform (står på hovedet nederst på printkortet).
+# Print-PDF: python3 scripts/quizkort/build_pdf.py swahili-tider
+
+titel: 'Quiz og byt – Swahili: na, ta og li'
+maerke_filter: Dansk → swahili
+print_kun_hint: true
+print_kolonner: 2
+print_raekker: 7
+print_skrift: \LARGE
+print_skrift_lang: \Large
+print_lang_graense: 42
+typer:
+  let:
+    label: Let
+    farve: 1E8449
+  mellem:
+    label: Mellem
+    farve: D68910
+  svaer:
+    label: Svær
+    farve: C0392B
+kort:
+- nr: 1
+  type: let
+  maerke: → swahili
+  spm: Jeg synger i kirken.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>imba kanisani
+  hint: kuimba – synge
+- nr: 2
+  type: let
+  maerke: → swahili
+  spm: I morgen synger jeg i kirken.
+  svar: Kesho <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>imba kanisani
+  hint: kuimba – synge · kesho – i morgen
+- nr: 3
+  type: let
+  maerke: → swahili
+  spm: I går sang jeg i kirken.
+  svar: Jana <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>imba kanisani
+  hint: kuimba – synge · jana – i går
+- nr: 4
+  type: let
+  spm: '*Kesho nitacheza.*'
+  svar: I morgen danser jeg.<br>Kesho <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza
+  hint: kucheza – danse / lege
+- nr: 5
+  type: let
+  spm: '*Tuliimba.*'
+  svar: Vi sang.<br><span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">li</span>imba
+  hint: tu- = vi · -li- = fortid
+- nr: 6
+  type: let
+  spm: '*Aliimba.*'
+  svar: Han/hun sang.<br><span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">li</span>imba
+  hint: a- = han/hun
+- nr: 7
+  type: let
+  maerke: → swahili
+  spm: Hun vil synge.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">ta</span>imba
+  hint: kuimba – synge
+- nr: 8
+  type: let
+  maerke: → swahili
+  spm: Du sang.
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>imba
+  hint: kuimba – synge
+- nr: 9
+  type: let
+  spm: '*Tutacheza.*'
+  svar: Vi vil danse.<br><span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza
+  hint: kucheza – danse
+- nr: 10
+  type: let
+  maerke: → swahili
+  spm: De dansede.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">li</span>cheza
+  hint: kucheza – danse
+- nr: 11
+  type: let
+  spm: '*Utaimba.*'
+  svar: Du vil synge.<br><span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>imba
+  hint: u- = du
+- nr: 12
+  type: let
+  maerke: → swahili
+  spm: I morgen går jeg til butikken.
+  svar: Kesho <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>enda dukani
+  hint: kwenda – gå · duka – butik
+- nr: 13
+  type: let
+  spm: '*Mwaka kesho nitaenda Arusha.*'
+  svar: Næste år tager jeg til Arusha.<br>Mwaka kesho <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>enda Arusha
+  hint: mwaka kesho – næste år
+- nr: 14
+  type: let
+  spm: '*Jana Mathias alienda kanisani.*'
+  svar: I går gik Mathias i kirke.<br>Jana Mathias <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>enda kanisani
+  hint: kwenda – gå
+- nr: 15
+  type: let
+  maerke: → swahili
+  spm: Vi kommer tilbage i morgen.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi kesho
+  hint: kurudi – komme tilbage
+- nr: 16
+  type: let
+  spm: '*Watarudi jioni.*'
+  svar: De kommer tilbage i aften.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi jioni
+  hint: kurudi – komme tilbage · jioni – aften
+- nr: 17
+  type: let
+  maerke: → swahili
+  spm: Du vender hjem (fremtid).
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi nyumbani
+  hint: kurudi – komme tilbage
+- nr: 18
+  type: let
+  spm: '*Walirudi nyumbani.*'
+  svar: De vendte hjem.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">li</span>rudi nyumbani
+  hint: kurudi – komme tilbage
+- nr: 19
+  type: let
+  spm: '*Kesho Martin atacheza.*'
+  svar: I morgen danser Martin.<br>Kesho Martin <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza
+  hint: kucheza – danse
+- nr: 20
+  type: let
+  maerke: → swahili
+  spm: De sang i kirken.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">li</span>imba kanisani
+  hint: kuimba – synge
+- nr: 21
+  type: let
+  maerke: → swahili
+  spm: I morgen synger de i kirken.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">ta</span>imba kanisani kesho
+  hint: kuimba – synge
+- nr: 22
+  type: let
+  maerke: → swahili
+  spm: Børnene synger på markedet.
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>imba sokoni
+  hint: kuimba – synge · soko – marked
+- nr: 23
+  type: mellem
+  maerke: → swahili
+  spm: I går var jeg i butikken.
+  svar: Jana <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa dukani
+  hint: kuwa – være (beholder ku)
+- nr: 24
+  type: mellem
+  spm: '*Kesho tutakuwa Bukoba.*'
+  svar: I morgen er vi i Bukoba.<br>Kesho <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    Bukoba
+  hint: Bynavne får ikke -ni
+- nr: 25
+  type: mellem
+  maerke: → swahili
+  spm: Er du hjemme i morgen?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa nyumbani kesho?
+  hint: kuwa – være
+- nr: 26
+  type: mellem
+  spm: '*Watoto walikuwa shuleni.*'
+  svar: Børnene var i skolen.<br>Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    shuleni
+  hint: kuwa – være
+- nr: 27
+  type: mellem
+  maerke: → swahili
+  spm: Børnene er i butikken i morgen.
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa dukani kesho
+  hint: kuwa – være · duka – butik
+- nr: 28
+  type: mellem
+  maerke: → swahili
+  spm: Jeg er Ole.
+  svar: Mimi ni Ole
+  hint: 'Nutid af kuwa er bare: ni'
+- nr: 29
+  type: mellem
+  maerke: → swahili
+  spm: Bedstemor er gammel.
+  svar: Bibi ni mzee
+  hint: 'Nutid af kuwa er bare: ni'
+- nr: 30
+  type: mellem
+  maerke: → swahili
+  spm: I går var Monica her.
+  svar: Jana Monica <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa hapa
+  hint: hapa – her (får ikke -ni)
+- nr: 31
+  type: mellem
+  maerke: → swahili
+  spm: I morgen er Ib her.
+  svar: Kesho Ib <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa hapa
+  hint: hapa – her
+- nr: 32
+  type: mellem
+  spm: '*Alikuwa sokoni jana?*'
+  svar: Var hun på markedet i går?<br><span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa sokoni
+    jana?
+  hint: kuwa – være
+- nr: 33
+  type: mellem
+  maerke: → swahili
+  spm: Var børnene på markedet i går?
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa sokoni jana?
+  hint: kuwa – være
+- nr: 34
+  type: mellem
+  maerke: → swahili
+  spm: Er I på skolen i morgen?
+  svar: <span style="color:#2747d6;font-weight:600">M</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa shuleni kesho?
+  hint: m- = I (flertal af du)
+- nr: 35
+  type: mellem
+  maerke: → swahili
+  spm: Er mor og far i byen i morgen?
+  svar: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa mjini kesho?
+  hint: mji – by
+- nr: 36
+  type: mellem
+  maerke: → swahili
+  spm: Er du her i morgen aften?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa hapa kesho jioni?
+  hint: kesho jioni – i morgen aften
+- nr: 37
+  type: mellem
+  maerke: → swahili
+  spm: I går spiste jeg kød.
+  svar: Jana <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la nyama
+  hint: kula – spise (beholder ku)
+- nr: 38
+  type: mellem
+  spm: '*Jana nilikunywa maji.*'
+  svar: I går drak jeg vand.<br>Jana <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maji
+  hint: kunywa – drikke
+- nr: 39
+  type: mellem
+  maerke: → swahili
+  spm: I morgen drikker jeg fem colaer.
+  svar: Kesho <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa koka tano
+  hint: kunywa – drikke (beholder ku)
+- nr: 40
+  type: mellem
+  spm: '*Jioni nitakula samaki.*'
+  svar: I aften spiser jeg fisk.<br>Jioni <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la
+    samaki
+  hint: kula – spise
+- nr: 41
+  type: mellem
+  maerke: → swahili
+  spm: I går spiste jeg to bananer.
+  svar: Jana <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la ndizi mbili
+  hint: kula – spise
+- nr: 42
+  type: mellem
+  spm: '*Kesho asubuhi nitakunywa chai.*'
+  svar: I morgen tidlig drikker jeg te.<br>Kesho asubuhi <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa
+    chai
+  hint: asubuhi – morgen · chai – te
+- nr: 43
+  type: mellem
+  maerke: → swahili
+  spm: Hun spiste ris.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la wali
+  hint: kula – spise · wali – kogte ris
+- nr: 44
+  type: mellem
+  spm: '*Walikunywa juice sokoni.*'
+  svar: De drak juice på markedet.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa
+    juice sokoni
+  hint: kunywa – drikke
+- nr: 45
+  type: mellem
+  maerke: → swahili
+  spm: Vi drikker juice i morgen.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa juice kesho
+  hint: kunywa – drikke
+- nr: 46
+  type: mellem
+  maerke: → swahili
+  spm: Jeg spiste kylling i skolen.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la kuku shuleni
+  hint: kula – spise · kuku – kylling
+- nr: 47
+  type: mellem
+  spm: '*Nilikunywa bia tatu kanisani.*'
+  svar: Jeg drak tre øl i kirken.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa bia
+    tatu kanisani
+  hint: kunywa – drikke
+- nr: 48
+  type: mellem
+  maerke: → swahili
+  spm: I morgen er Erik i kirken.
+  svar: Erik <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa kanisani kesho
+  hint: kuwa – være
+- nr: 49
+  type: mellem
+  spm: '*Juzi nilikuwa kanisani.*'
+  svar: I forgårs var jeg i kirken.<br>Juzi <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    kanisani
+  hint: juzi – i forgårs
+- nr: 50
+  type: mellem
+  spm: '*Kesho wazee watakuwa sokoni.*'
+  svar: I morgen er de gamle på markedet.<br>Kesho wazee <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    sokoni
+  hint: wazee – gamle mennesker
+- nr: 51
+  type: mellem
+  maerke: → swahili
+  spm: Vi kommer i morgen.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja kesho
+  hint: kuja – komme (beholder ku)
+- nr: 52
+  type: mellem
+  spm: '*Watoto watakuja nyumbani kesho.*'
+  svar: Børnene kommer hjem i morgen.<br>Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja
+    nyumbani kesho
+  hint: kuja – komme
+- nr: 53
+  type: mellem
+  maerke: → swahili
+  spm: Mor og far kom i går aftes.
+  svar: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja jana jioni
+  hint: kuja – komme
+- nr: 54
+  type: svaer
+  maerke: → swahili
+  spm: Jeg går hen og spiser (fremtid).
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">ta</span>enda <span style="color:#2f8a2f;font-weight:600">ku</span>la
+  hint: Kun det første verbum bøjes
+- nr: 55
+  type: svaer
+  spm: '*Tulienda kula wali.*'
+  svar: Vi gik hen for at spise ris.<br><span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">li</span>enda <span style="color:#2f8a2f;font-weight:600">ku</span>la
+    wali
+  hint: kula – spise · wali – ris
+- nr: 56
+  type: svaer
+  maerke: → swahili
+  spm: I morgen tager jeg til Bukoba for at spise.
+  svar: Kesho <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>enda Bukoba <span style="color:#2f8a2f;font-weight:600">ku</span>la
+  hint: kwenda – gå · kula – spise
+- nr: 57
+  type: svaer
+  maerke: → swahili
+  spm: I går tog jeg til Dar for at sove.
+  svar: Jana <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>enda Dar <span style="color:#2f8a2f;font-weight:600">ku</span>lala
+  hint: kulala – sove
+- nr: 58
+  type: svaer
+  maerke: → swahili
+  spm: I morgen tager hun til Mwanza for at danse.
+  svar: Kesho <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>enda Mwanza <span style="color:#2f8a2f;font-weight:600">ku</span>cheza
+  hint: kucheza – danse
+- nr: 59
+  type: svaer
+  maerke: → swahili
+  spm: I går tog du til Bukoba for at købe en ged.
+  svar: Jana <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span>enda Bukoba <span style="color:#2f8a2f;font-weight:600">ku</span>nunua mbuzi
+  hint: kununua – købe · mbuzi – ged
+- nr: 60
+  type: svaer
+  spm: '*Jana nilikuwa dukani kununua kuku.*'
+  svar: I går var jeg i butikken for at købe kylling.<br>Jana <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    dukani <span style="color:#2f8a2f;font-weight:600">ku</span>nunua kuku
+  hint: kununua – købe
+- nr: 61
+  type: svaer
+  maerke: → swahili
+  spm: I går var hun i butikken for at købe medicin.
+  svar: Jana <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa dukani <span style="color:#2f8a2f;font-weight:600">ku</span>nunua
+    dawa
+  hint: kununua – købe · dawa – medicin
+- nr: 62
+  type: svaer
+  spm: '*Simba alikuja kula nyama ya mbuzi.*'
+  svar: Løven kom for at spise gedekød.<br>Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja
+    <span style="color:#2f8a2f;font-weight:600">ku</span>la nyama ya mbuzi
+  hint: simba – løve · kuja – komme
+- nr: 63
+  type: svaer
+  spm: '*Watoto walilala usiku baada ya kula.*'
+  svar: Børnene sov om natten efter at have spist.<br>Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>lala usiku baada ya <span style="color:#2f8a2f;font-weight:600">ku</span>la
+  hint: kulala – sove · usiku – nat · baada ya – efter
+- nr: 64
+  type: svaer
+  spm: '*Simba alilala mchana, baadaye alicheza mpira.*'
+  svar: Løven sov midt på dagen – bagefter spillede den fodbold.<br>Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>lala mchana, baadaye <span
+    style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>cheza mpira
+  hint: mchana – midt på dagen · baadaye – bagefter · mpira – bold
+- nr: 65
+  type: svaer
+  spm: '*Watoto wanapenda kucheza mpira baada ya kulala.*'
+  svar: Børnene kan lide at spille fodbold efter at have sovet.<br>Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>cheza
+    mpira baada ya <span style="color:#2f8a2f;font-weight:600">ku</span>lala
+  hint: baada ya – efter · kulala – sove
+- nr: 66
+  type: svaer
+  maerke: → swahili
+  spm: I morgen er vi på markedet for at sælge mangoer.
+  svar: Kesho <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa sokoni <span style="color:#2f8a2f;font-weight:600">ku</span>uza
+    maembe
+  hint: kuuza – sælge · (ma)embe – mango
+- nr: 67
+  type: svaer
+  maerke: → swahili
+  spm: Geden ankommer.
+  svar: Mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>fika
+  hint: kufika – ankomme
+- nr: 68
+  type: svaer
+  maerke: → swahili
+  spm: I går ankom børnene til markedet.
+  svar: Jana watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>fika sokoni
+  hint: kufika – ankomme
+- nr: 69
+  type: svaer
+  maerke: → swahili
+  spm: Vi tager af sted i morgen tidlig.
+  svar: Kesho asubuhi <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">ta</span>ondoka
+  hint: kuondoka – tage af sted
+- nr: 70
+  type: svaer
+  maerke: → swahili
+  spm: Hun tog af sted i går aftes.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">li</span>ondoka jana jioni
+  hint: kuondoka – tage af sted
+- nr: 71
+  type: svaer
+  spm: '*Wazee walipenda kula wali na nyama.*'
+  svar: De gamle kunne lide at spise ris og kød.<br>Wazee <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>la
+    wali na nyama
+  hint: kupenda – kunne lide
+- nr: 72
+  type: svaer
+  maerke: → swahili
+  spm: I går kom geden til markedet.
+  svar: Jana mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja sokoni
+  hint: kuja – komme (beholder ku)
+- nr: 73
+  type: svaer
+  spm: '*Vijana watacheza mpira kesho.*'
+  svar: De unge spiller fodbold i morgen.<br>Vijana <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza mpira kesho
+  hint: vijana – unge
+- nr: 74
+  type: svaer
+  maerke: → swahili
+  spm: I morgen aften spiser du hjemme med mor og far.
+  svar: Kesho jioni <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la nyumbani na mama na baba
+  hint: kula – spise · na – med/og
+- nr: 75
+  type: svaer
+  spm: '*Dada alikuwa mjini jana kununua mbuzi.*'
+  svar: Søster var i byen i går for at købe en ged.<br>Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    mjini jana <span style="color:#2f8a2f;font-weight:600">ku</span>nunua mbuzi
+  hint: kununua – købe
+- nr: 76
+  type: svaer
+  spm: '*Watoto wanakula matunda na maandazi.*'
+  svar: Børnene spiser frugt og maandazi.<br>Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la
+    matunda na maandazi
+  hint: (ma)tunda – frugt · (ma)andazi – stegte boller
+- nr: 77
+  type: svaer
+  maerke: → swahili
+  spm: I går tog John til Bukoba på motorcykel.
+  svar: Jana John <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>enda Bukoba na pikipiki
+  hint: kwenda – gå/tage
+- nr: 78
+  type: svaer
+  spm: '*John ataenda mjini kesho asubuhi na pikipiki.*'
+  svar: John kører til byen i morgen tidlig på motorcykel.<br>John <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>enda mjini kesho asubuhi na pikipiki
+  hint: asubuhi – morgen
+- nr: 79
+  type: svaer
+  maerke: → swahili
+  spm: I går gik børnene på markedet for at spise kylling med ris.
+  svar: Jana watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>enda sokoni <span style="color:#2f8a2f;font-weight:600">ku</span>la kuku na
+    wali
+  hint: kwenda – gå · kula – spise
+- nr: 80
+  type: svaer
+  spm: '*Namara na Stella walikuwa kazini.*'
+  svar: Namara og Stella var på arbejde.<br>Namara na Stella <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    kazini
+  hint: kazi – arbejde · kazini – på arbejde
+- nr: 81
+  type: let
+  maerke: → swahili
+  spm: Jeg danser i dag.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>cheza leo
+  hint: kucheza – danse · leo – i dag
+- nr: 82
+  type: let
+  maerke: → swahili
+  spm: Du synger i kirken.
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>imba kanisani
+  hint: kuimba – synge
+- nr: 83
+  type: let
+  maerke: → swahili
+  spm: I går dansede vi.
+  svar: Jana <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">li</span>cheza
+  hint: kucheza – danse
+- nr: 84
+  type: let
+  maerke: → swahili
+  spm: Hun kommer tilbage i morgen.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi kesho
+  hint: kurudi – komme tilbage
+- nr: 85
+  type: let
+  spm: '*Wanacheza sokoni.*'
+  svar: De danser på markedet.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span>cheza sokoni
+  hint: kucheza – danse · soko – marked
+- nr: 86
+  type: let
+  spm: '*Nilirudi nyumbani jana.*'
+  svar: Jeg kom hjem i går.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">li</span>rudi nyumbani jana
+  hint: kurudi – komme tilbage
+- nr: 87
+  type: let
+  maerke: → swahili
+  spm: Vi synger i aften.
+  svar: Jioni <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">ta</span>imba
+  hint: kuimba – synge · jioni – aften
+- nr: 88
+  type: let
+  spm: '*Unaenda dukani?*'
+  svar: Går du i butikken?<br><span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>enda dukani?
+  hint: kwenda – gå
+- nr: 89
+  type: let
+  maerke: → swahili
+  spm: De går i kirke i morgen.
+  svar: Kesho <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>enda kanisani
+  hint: kwenda – gå
+- nr: 90
+  type: let
+  maerke: → swahili
+  spm: I går gik du på markedet.
+  svar: Jana <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span>enda sokoni
+  hint: kwenda – gå
+- nr: 91
+  type: mellem
+  maerke: → swahili
+  spm: Vi var hjemme i går.
+  svar: Jana <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa nyumbani
+  hint: kuwa – være (beholder ku)
+- nr: 92
+  type: mellem
+  maerke: → swahili
+  spm: Han spiser fisk i dag.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la samaki leo
+  hint: kula – spise (beholder ku)
+- nr: 93
+  type: mellem
+  spm: '*Tutakula wali kesho.*'
+  svar: Vi spiser ris i morgen.<br><span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la wali
+    kesho
+  hint: kula – spise · wali – ris
+- nr: 94
+  type: mellem
+  maerke: → swahili
+  spm: Drak du te i morges?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa chai asubuhi?
+  hint: kunywa – drikke · chai – te
+- nr: 95
+  type: mellem
+  spm: '*Wanakunywa maziwa shuleni.*'
+  svar: De drikker mælk i skolen.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maziwa
+    shuleni
+  hint: kunywa – drikke · maziwa – mælk
+- nr: 96
+  type: mellem
+  maerke: → swahili
+  spm: Jeg kommer hjem i morgen aften.
+  svar: Kesho jioni <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja nyumbani
+  hint: kuja – komme (beholder ku)
+- nr: 97
+  type: mellem
+  spm: '*Alikuja hapa jana.*'
+  svar: Han/hun kom her i går.<br><span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja hapa jana
+  hint: kuja – komme · hapa – her
+- nr: 98
+  type: mellem
+  maerke: → swahili
+  spm: De er her i morgen.
+  svar: Kesho <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa hapa
+  hint: kuwa – være · hapa – her
+- nr: 99
+  type: mellem
+  maerke: → swahili
+  spm: Var du i kirken i forgårs?
+  svar: Juzi <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa kanisani?
+  hint: kuwa – være · juzi – i forgårs
+- nr: 100
+  type: mellem
+  spm: '*Nitakunywa koka mbili jioni.*'
+  svar: I aften drikker jeg to colaer.<br><span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa
+    koka mbili jioni
+  hint: kunywa – drikke
+- nr: 101
+  type: mellem
+  maerke: → swahili
+  spm: Vi spiste kylling og ris i går.
+  svar: Jana <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la kuku na wali
+  hint: kula – spise
+- nr: 102
+  type: svaer
+  maerke: → swahili
+  spm: I morgen går vi i kirke for at synge.
+  svar: Kesho <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">ta</span>enda kanisani <span style="color:#2f8a2f;font-weight:600">ku</span>imba
+  hint: Kun det første verbum bøjes
+- nr: 103
+  type: svaer
+  spm: '*Jana alienda sokoni kununua ndizi.*'
+  svar: I går gik hun på markedet for at købe bananer.<br>Jana <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>enda sokoni <span style="color:#2f8a2f;font-weight:600">ku</span>nunua
+    ndizi
+  hint: kununua – købe · ndizi – banan
+- nr: 104
+  type: svaer
+  maerke: → swahili
+  spm: I går sov du hjemme.
+  svar: Jana <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span>lala nyumbani
+  hint: kulala – sove (lala mister ku)
+- nr: 105
+  type: svaer
+  maerke: → swahili
+  spm: De sover efter at have spist.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span>lala baada ya <span style="color:#2f8a2f;font-weight:600">ku</span>la
+  hint: kulala – sove · baada ya – efter
+- nr: 106
+  type: svaer
+  spm: '*Kesho tutaondoka asubuhi kwenda Bukoba.*'
+  svar: I morgen tidlig tager vi af sted til Bukoba.<br>Kesho <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">ta</span>ondoka asubuhi <span style="color:#2f8a2f;font-weight:600">kw</span>enda
+    Bukoba
+  hint: kuondoka – tage af sted
+- nr: 107
+  type: svaer
+  maerke: → swahili
+  spm: I går aftes ankom han til skolen.
+  svar: Jana jioni <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>fika shuleni
+  hint: kufika – ankomme
+- nr: 108
+  type: svaer
+  maerke: → swahili
+  spm: I morgen kommer jeg på markedet for at sælge bananer.
+  svar: Kesho <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja sokoni <span style="color:#2f8a2f;font-weight:600">ku</span>uza
+    ndizi
+  hint: kuja – komme · kuuza – sælge
+- nr: 109
+  type: svaer
+  spm: '*Watafika nyumbani jioni.*'
+  svar: De kommer hjem i aften.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">ta</span>fika nyumbani jioni
+  hint: kufika – ankomme
+- nr: 110
+  type: svaer
+  maerke: → swahili
+  spm: I går tog vi af sted for at købe en ged.
+  svar: Jana <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">li</span>ondoka <span style="color:#2f8a2f;font-weight:600">ku</span>nunua mbuzi
+  hint: kuondoka – tage af sted · kununua – købe
+- nr: 111
+  type: let
+  spm: '*Wataimba kesho.*'
+  svar: De synger i morgen.<br><span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">ta</span>imba kesho
+  hint: kuimba – synge
+- nr: 112
+  type: svaer
+  spm: '*Unapenda kula samaki?*'
+  svar: Kan du lide at spise fisk?<br><span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>la
+    samaki?
+  hint: kupenda – kunne lide

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swahili 2 – Verber og sætninger i nutid</title>
+<style>
+:root{
+  --bg:#f6f5f1; --card:#ffffff; --ink:#1d1f22; --muted:#626872; --line:#e2e0da;
+  --accent:#1f6f5c; --accent2:#c9772b; --sel:#eef5f1; --bad:#b4483c;
+  --c-subj:#2747d6; --c-tense:#d62f2f; --c-ku:#2f8a2f; --c-loc:#9b2fd6; --c-obj:#c9772b;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#15171a; --card:#1e2125; --ink:#eceae4; --muted:#a3a8b0; --line:#30343a;
+    --accent:#5cc3a4; --accent2:#e2a15f; --sel:#1d2d28; --bad:#e07b6e;
+    --c-subj:#7f97ff; --c-tense:#ff7a7a; --c-ku:#6fd06f; --c-loc:#d08bff; --c-obj:#f0a95c;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.45rem;margin:.2rem 0 .2rem}
+.sub{color:var(--muted);margin:0 0 1rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:.5rem 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:.9rem}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:.6rem 0}
+button{font:inherit}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 14px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.prog{height:10px;background:var(--line);border-radius:6px;overflow:hidden;flex:1;min-width:120px}
+.prog>div{height:100%;background:var(--accent);width:0;transition:width .3s}
+.stat{color:var(--muted);font-size:.9rem;white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;min-height:330px;padding:22px 20px;margin:12px 0;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;user-select:none;
+  box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.cat{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.front{font-size:2.1rem;font-weight:650;line-height:1.2}
+.front.long{font-size:1.55rem}
+.hint{font-size:3.6rem;margin-top:14px;min-height:1em}
+.hint.txt{font-size:1.4rem;color:var(--muted)}
+.back{margin-top:12px;font-size:1.4rem;color:var(--accent);font-weight:600}
+.note{margin-top:6px;color:var(--muted);font-size:.92rem}
+.ex{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line);width:100%}
+.ex .s{font-size:1.15rem;font-weight:600}
+.ex .d{color:var(--muted)}
+.tap{margin-top:16px;color:var(--muted);font-size:.85rem}
+.hidden{display:none!important}
+.grade{display:flex;gap:10px}
+.grade .btn{flex:1;padding:14px;font-size:1.05rem;border-radius:12px}
+.again{border-color:var(--bad)!important;color:var(--bad)}
+.good{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+.subj{color:var(--c-subj)} .tense{color:var(--c-tense)} .ku{color:var(--c-ku)} .loc{color:var(--c-loc)} .obj{color:var(--c-obj)}
+.legend{font-size:.85rem;color:var(--muted);margin:.2rem 0 .6rem}
+.legend span{font-weight:700}
+.done{text-align:center;padding:30px 10px}
+.done .big{font-size:3rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:14px}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin-top:8px}
+td{border-top:1px solid var(--line);padding:4px 6px;vertical-align:top}
+td:first-child{font-weight:600;width:45%}
+kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:.8rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Swahili 2 – Verber og sætninger i nutid</h1>
+  <p class="sub">Flashcards med byggeklodserne ni-/u-/a-/tu-/wa- + na + verbet. Start med Byggeklodser og Verber – slut med Sætninger.</p>
+  <div class="legend">Farver som i hæftet: <span class="subj">blå = hvem</span> · <span class="tense">rød = nutid (na)</span> · <span class="ku">grøn = ku</span> · <span class="loc">lilla = sted (-ni)</span> · <span class="obj">orange = objekt</span></div>
+
+  <div class="chips" id="cats"></div>
+  <div class="row">
+    <button class="btn" id="dir">🔁 Retning: Swahili → dansk</button>
+    <button class="btn" id="restart">↺ Start forfra</button>
+    <button class="btn hidden" id="say">🔊 Udtal</button>
+  </div>
+  <div class="row">
+    <div class="prog"><div id="bar"></div></div>
+    <span class="stat" id="stat"></span>
+  </div>
+
+  <div class="card" id="card">
+    <div class="cat" id="ccat"></div>
+    <div class="front" id="front"></div>
+    <div class="hint hidden" id="hint"></div>
+    <div class="back hidden" id="back"></div>
+    <div class="note hidden" id="note"></div>
+    <div class="ex hidden" id="ex"><div class="s" id="exs"></div><div class="d" id="exd"></div></div>
+    <div class="tap" id="tap">Sig ordet højt – tryk så for et hint 👆</div>
+  </div>
+  <div class="done hidden" id="done"><div class="big">🎉</div><p><b>Hongera!</b> (Tillykke!) Du kunne alle kortene i denne bunke.</p><button class="btn good" id="again2">Øv igen</button></div>
+
+  <div class="grade hidden" id="grade">
+    <button class="btn again" id="bAgain">😕 Igen</button>
+    <button class="btn good" id="bGood">🙂 Kunne den</button>
+  </div>
+  <p class="stat" style="text-align:center;margin-top:10px">Tastatur: <kbd>mellemrum</kbd> vend · <kbd>1</kbd> igen · <kbd>2</kbd> kunne den</p>
+
+  <details><summary>Se hele gloselisten</summary><table id="list"></table></details>
+</div>
+
+<script>
+const PAGE_ID = "swahili-2";
+const DATA = [{"c": "Byggeklodser", "sw": "^ni^-", "da": "jeg …", "e": "🙋", "ex": "^Ni^~na~soma", "exda": "Jeg læser", "n": "Subjekt-forstavelse"}, {"c": "Byggeklodser", "sw": "^u^-", "da": "du …", "e": "🫵", "ex": "^U^~na~soma", "exda": "Du læser", "n": "Subjekt-forstavelse"}, {"c": "Byggeklodser", "sw": "^a^-", "da": "han / hun …", "e": "🧍", "ex": "^A^~na~soma", "exda": "Han/hun læser", "n": "Subjekt-forstavelse – samme for han og hun"}, {"c": "Byggeklodser", "sw": "^tu^-", "da": "vi …", "e": "👥", "ex": "^Tu^~na~soma", "exda": "Vi læser", "n": "Subjekt-forstavelse"}, {"c": "Byggeklodser", "sw": "^wa^-", "da": "de …", "e": "👨‍👩‍👧", "ex": "^Wa^~na~soma", "exda": "De læser", "n": "Subjekt-forstavelse"}, {"c": "Byggeklodser", "sw": "-~na~-", "da": "nutid (gør nu / plejer)", "e": "⏱️", "ex": "^Ni^~na~imba", "exda": "Jeg synger", "n": "Står lige efter subjektet"}, {"c": "Byggeklodser", "sw": "-|ni|", "da": "i / på / ved (sted)", "e": "📍", "ex": "shule → shule|ni|", "exda": "skole → i skolen", "n": "Sættes bag på et navneord"}, {"c": "Byggeklodser", "sw": "-+ni+-", "da": "mig", "e": "👈", "ex": "Mama ^a^~na~+ni+penda", "exda": "Mor elsker mig", "n": "Objekt – står lige foran verbet"}, {"c": "Byggeklodser", "sw": "-+ku+-", "da": "dig", "e": "🫵", "ex": "^Ni^~na~+ku+penda", "exda": "Jeg elsker dig", "n": "Objekt"}, {"c": "Byggeklodser", "sw": "-+m+-", "da": "ham / hende", "e": "🧍", "ex": "^Ni^~na~+m+pa mbuzi", "exda": "Jeg giver hende en ged", "n": "Objekt"}, {"c": "Byggeklodser", "sw": "-+wa+-", "da": "dem", "e": "👨‍👩‍👧", "ex": "^Ni^~na~+wa+pa koka mbili", "exda": "Jeg giver dem to colaer", "n": "Objekt"}, {"c": "Byggeklodser", "sw": "-+wa+- … -eni", "da": "jer", "e": "🧑‍🤝‍🧑", "ex": "^Ni^~na~+wa+pend+eni+", "exda": "Jeg elsker jer", "n": "Objekt flertal 'jer' = wa + -eni bagpå"}, {"c": "Verber", "sw": "_ku_la", "da": "at spise", "e": "🍽️", "ex": "^Ni^~na~_ku_la chapati", "exda": "Jeg spiser chapati", "n": "Korte verber beholder ku-: ninakula"}, {"c": "Verber", "sw": "_ku_nywa", "da": "at drikke", "e": "🥛", "ex": "^Wa^~na~_ku_nywa maziwa", "exda": "De drikker mælk", "n": "Korte verber beholder ku-: ninakunywa"}, {"c": "Verber", "sw": "_ku_imba", "da": "at synge", "e": "🎤", "ex": "^Ni^~na~imba", "exda": "Jeg synger"}, {"c": "Verber", "sw": "_ku_cheza", "da": "at lege / spille", "e": "⚽", "ex": "^Ni^~na~cheza", "exda": "Jeg leger"}, {"c": "Verber", "sw": "_ku_soma", "da": "at læse / studere", "e": "📖", "ex": "^A^~na~soma", "exda": "Han/hun læser"}, {"c": "Verber", "sw": "_ku_ishi", "da": "at bo", "e": "🏠", "ex": "^Ni^~na~ishi Bukoba", "exda": "Jeg bor i Bukoba"}, {"c": "Verber", "sw": "_ku_kaa", "da": "at opholde sig / blive", "e": "🛏️", "ex": "^Ni^~na~kaa nyumba|ni| leo", "exda": "Jeg bliver hjemme i dag"}, {"c": "Verber", "sw": "_ku_toka", "da": "at komme fra", "e": "🧭", "ex": "^Ni^~na~toka kanisa|ni|", "exda": "Jeg kommer fra kirken"}, {"c": "Verber", "sw": "_kw_enda", "da": "at gå / tage hen", "e": "👣", "ex": "^A^~na~enda soko|ni|", "exda": "Han/hun går til markedet", "n": "I bøjet form: ninaenda"}, {"c": "Verber", "sw": "_ku_penda", "da": "at elske / kunne lide", "e": "❤️", "ex": "^Ni^~na~penda pipi", "exda": "Jeg kan lide slik"}, {"c": "Verber", "sw": "_ku_pa", "da": "at give", "e": "🎁", "ex": "^Ni^~na~+ku+pa koka", "exda": "Jeg giver dig en cola", "n": "Bruges altid med et objekt: ninakupa"}, {"c": "Steder", "sw": "kanisa|ni|", "da": "i kirken", "e": "⛪", "ex": "^Wa^~na~imba kanisa|ni|", "exda": "De synger i kirken"}, {"c": "Steder", "sw": "shule|ni|", "da": "i skolen", "e": "🏫", "ex": "^Ni^~na~cheza shule|ni|", "exda": "Jeg leger i skolen"}, {"c": "Steder", "sw": "nyumba|ni|", "da": "hjemme", "e": "🏠", "ex": "Watoto ^wa^~na~_ku_la nyumba|ni|", "exda": "Børnene spiser hjemme"}, {"c": "Steder", "sw": "soko|ni|", "da": "på markedet", "e": "🛒", "ex": "^Wa^~na~cheza soko|ni|", "exda": "De leger på markedet"}, {"c": "Steder", "sw": "mji|ni|", "da": "i byen", "e": "🏙️", "ex": "Ib na Jens ^wa^~na~enda mji|ni|", "exda": "Ib og Jens tager til byen"}, {"c": "Steder", "sw": "barabara|ni|", "da": "på vejen / gaden", "e": "🛣️", "ex": "Mama ^a^~na~_ku_la barabara|ni|", "exda": "Mor spiser på vejen"}, {"c": "Steder", "sw": "kijiji|ni|", "da": "i landsbyen", "e": "🛖", "ex": "Dada ^a^~na~imba kijiji|ni|", "exda": "Søster synger i landsbyen"}, {"c": "Steder", "sw": "mlango|ni|", "da": "ved døren", "e": "🚪", "ex": "^A^~na~enda mlango|ni|", "exda": "Hun går hen til døren"}, {"c": "Steder", "sw": "duka|ni|", "da": "i butikken", "e": "🏪"}, {"c": "Steder", "sw": "hapa", "da": "her", "e": "📍", "ex": "Monica ^a^~na~kaa hapa", "exda": "Monica bor her"}, {"c": "Ord i sætningerne", "sw": "maziwa", "da": "mælk", "e": "🥛", "ex": "^Tu^~na~_ku_nywa maziwa shule|ni|", "exda": "Vi drikker mælk i skolen"}, {"c": "Ord i sætningerne", "sw": "ngoma", "da": "tromme", "e": "🥁", "ex": "^Ni^~na~penda _ku_cheza ngoma", "exda": "Jeg kan lide at spille tromme"}, {"c": "Ord i sætningerne", "sw": "kitabu", "da": "bog", "e": "📕", "ex": "Mtoto ^a^~na~soma kitabu", "exda": "Barnet læser bogen"}, {"c": "Ord i sætningerne", "sw": "vitabu", "da": "bøger", "e": "📚", "ex": "^Wa^~na~soma vitabu?", "exda": "Læser de bøger?", "n": "ki- → vi- i flertal"}, {"c": "Ord i sætningerne", "sw": "mtoto", "da": "barn", "e": "🧒", "ex": "Mtoto ^a^~na~soma kitabu", "exda": "Barnet læser bogen"}, {"c": "Ord i sætningerne", "sw": "watoto", "da": "børn", "e": "👧👦", "ex": "Watoto ^wa^~na~imba kanisa|ni|", "exda": "Børnene synger i kirken", "n": "m- → wa- i flertal"}, {"c": "Ord i sætningerne", "sw": "mwalimu", "da": "lærer", "e": "🧑‍🏫", "ex": "Watoto ^wa^~na~+m+penda mwalimu", "exda": "Børnene elsker læreren"}, {"c": "Ord i sætningerne", "sw": "mungu", "da": "gud", "e": "🙏", "ex": "^Wa^~na~+m+penda mungu", "exda": "De elsker gud"}, {"c": "Ord i sætningerne", "sw": "pipi", "da": "slik", "e": "🍬", "ex": "Watoto ^wa^~na~penda pipi", "exda": "Børnene kan lide slik"}, {"c": "Ord i sætningerne", "sw": "bibi", "da": "bedstemor", "e": "👵", "ex": "Bibi ni mzee", "exda": "Bedstemor er gammel"}, {"c": "Ord i sætningerne", "sw": "mzee", "da": "gammel / ældre", "e": "👴", "ex": "Bibi ni mzee", "exda": "Bedstemor er gammel"}, {"c": "Ord i sætningerne", "sw": "hii", "da": "dette / denne", "e": "👇", "ex": "Hii ni pikipiki", "exda": "Dette er en motorcykel"}, {"c": "Sætninger", "sw": "^U^~na~_ku_la kanisa|ni|?", "da": "Spiser du i kirken?", "e": "⛪🍽️"}, {"c": "Sætninger", "sw": "Trine ^a^~na~_ku_la shule|ni|?", "da": "Spiser Trine i skolen?", "e": "🏫🍽️"}, {"c": "Sætninger", "sw": "Watoto ^wa^~na~_ku_la nyumba|ni|", "da": "Børnene spiser hjemme", "e": "👧👦🏠"}, {"c": "Sætninger", "sw": "Baba ^a^~na~_ku_la nyumba|ni|", "da": "Far spiser hjemme", "e": "👨🏠"}, {"c": "Sætninger", "sw": "^Ni^~na~_ku_la chapati shule|ni|", "da": "Jeg spiser chapati i skolen", "e": "🫓🏫"}, {"c": "Sætninger", "sw": "^U^~na~_ku_la chakula shule|ni|?", "da": "Spiser du mad i skolen?", "e": "🍽️🏫"}, {"c": "Sætninger", "sw": "^Wa^~na~_ku_nywa maziwa shule|ni|", "da": "De drikker mælk i skolen", "e": "🥛🏫"}, {"c": "Sætninger", "sw": "Mbuzi ^wa^~na~_ku_nywa maziwa?", "da": "Drikker geder mælk?", "e": "🐐🥛"}, {"c": "Sætninger", "sw": "^U^~na~_ku_nywa bia nyumba|ni|?", "da": "Drikker du øl hjemme?", "e": "🍺🏠"}, {"c": "Sætninger", "sw": "^Tu^~na~_ku_nywa maziwa shule|ni|", "da": "Vi drikker mælk i skolen", "e": "👥🥛"}, {"c": "Sætninger", "sw": "^Wa^~na~_ku_nywa maji nyumba|ni|", "da": "De drikker vand hjemme", "e": "💧🏠"}, {"c": "Sætninger", "sw": "Dada ^a^~na~imba kijiji|ni|", "da": "Søster synger i landsbyen", "e": "👧🎤"}, {"c": "Sætninger", "sw": "Watoto ^wa^~na~imba kanisa|ni|", "da": "Børnene synger i kirken", "e": "👧👦⛪"}, {"c": "Sætninger", "sw": "^U^~na~imba soko|ni|?", "da": "Synger du på markedet?", "e": "🎤🛒"}, {"c": "Sætninger", "sw": "^Tu^~na~imba shule|ni| leo?", "da": "Synger vi i skolen i dag?", "e": "👥🎤"}, {"c": "Sætninger", "sw": "Mama ^a^~na~ishi nyumba|ni|", "da": "Mor bor hjemme", "e": "👩🏠"}, {"c": "Sætninger", "sw": "^Wa^~na~ishi barabara|ni|", "da": "De bor på gaden", "e": "🛣️"}, {"c": "Sætninger", "sw": "Dada ^a^~na~ishi Mwanza", "da": "Søster bor i Mwanza", "e": "👧📍"}, {"c": "Sætninger", "sw": "^Ni^~na~kaa nyumba|ni| leo", "da": "Jeg bliver hjemme i dag", "e": "🏠📅"}, {"c": "Sætninger", "sw": "Ib na Monica ^wa^~na~kaa mji|ni|", "da": "Ib og Monica bor i byen", "e": "🏙️"}, {"c": "Sætninger", "sw": "^Ni^~na~cheza shule|ni|", "da": "Jeg leger i skolen", "e": "⚽🏫"}, {"c": "Sætninger", "sw": "^U^~na~cheza ngoma kanisa|ni|?", "da": "Spiller du tromme i kirken?", "e": "🥁⛪"}, {"c": "Sætninger", "sw": "^Tu^~na~cheza ngoma soko|ni|", "da": "Vi spiller tromme på markedet", "e": "🥁🛒"}, {"c": "Sætninger", "sw": "^Ni^~na~penda _ku_cheza ngoma", "da": "Jeg kan lide at spille tromme", "e": "❤️🥁"}, {"c": "Sætninger", "sw": "Trine ^a^~na~soma nyumba|ni|", "da": "Trine læser hjemme", "e": "📖🏠"}, {"c": "Sætninger", "sw": "^Tu^~na~soma kitabu", "da": "Vi læser bogen", "e": "👥📕"}, {"c": "Sætninger", "sw": "^Wa^~na~soma vitabu?", "da": "Læser de bøger?", "e": "📚"}, {"c": "Sætninger", "sw": "Marcus ^a^~na~enda kanisa|ni|", "da": "Marcus går i kirke", "e": "👣⛪"}, {"c": "Sætninger", "sw": "Ib na Jens ^wa^~na~enda mji|ni|", "da": "Ib og Jens tager til byen", "e": "👣🏙️"}, {"c": "Sætninger", "sw": "^Tu^~na~enda soko|ni|?", "da": "Tager vi på markedet?", "e": "👥🛒"}, {"c": "Sætninger", "sw": "^Wa^~na~enda kanisa|ni|?", "da": "Går de i kirke?", "e": "⛪"}, {"c": "Sætninger", "sw": "^Ni^~na~toka kanisa|ni|", "da": "Jeg kommer fra kirken", "e": "🧭⛪"}, {"c": "Give & elske", "sw": "^Ni^~na~+ku+pa koka", "da": "Jeg giver dig en cola", "e": "🎁🥫"}, {"c": "Give & elske", "sw": "^A^~na~+ku+pa koka", "da": "Hun giver dig en cola", "e": "🎁🥫"}, {"c": "Give & elske", "sw": "^Ni^~na~+wa+pa koka mbili", "da": "Jeg giver dem to colaer", "e": "🎁🥫🥫"}, {"c": "Give & elske", "sw": "^Wa^~na~+ni+pa mbuzi", "da": "De giver mig en ged", "e": "🎁🐐"}, {"c": "Give & elske", "sw": "^Ni^~na~+m+pa mbuzi", "da": "Jeg giver hende/ham en ged", "e": "🎁🐐"}, {"c": "Give & elske", "sw": "^U^~na~+m+pa mbuzi", "da": "Du giver ham en ged", "e": "🎁🐐"}, {"c": "Give & elske", "sw": "Trine ^a^~na~+m+pa kitabu", "da": "Trine giver hende en bog", "e": "🎁📕"}, {"c": "Give & elske", "sw": "John ^a^~na~+wa+pa watoto kitabu", "da": "John giver børnene en bog", "e": "🎁📕"}, {"c": "Give & elske", "sw": "^Ni^~na~+wa+p+eni+ mbuzi", "da": "Jeg giver jer en ged", "e": "🎁🐐"}, {"c": "Give & elske", "sw": "^Ni^~na~+ku+penda", "da": "Jeg elsker dig", "e": "❤️"}, {"c": "Give & elske", "sw": "^A^~na~+m+penda", "da": "Han elsker hende / hun elsker ham", "e": "❤️"}, {"c": "Give & elske", "sw": "Mama ^a^~na~+ni+penda", "da": "Mor elsker mig", "e": "👩❤️"}, {"c": "Give & elske", "sw": "Mama na baba ^wa^~na~+ni+penda", "da": "Mor og far elsker mig", "e": "👩👨❤️"}, {"c": "Give & elske", "sw": "^Ni^~na~+m+penda mama", "da": "Jeg elsker mor", "e": "❤️👩"}, {"c": "Give & elske", "sw": "Watoto ^wa^~na~+m+penda mwalimu", "da": "Børnene elsker læreren", "e": "❤️🧑‍🏫"}, {"c": "Give & elske", "sw": "^U^~na~+m+penda David?", "da": "Elsker du David?", "e": "❤️❓"}, {"c": "Give & elske", "sw": "David ^a^~na~+ku+penda?", "da": "Elsker David dig?", "e": "❤️❓"}, {"c": "Give & elske", "sw": "^Ni^~na~+wa+pend+eni+", "da": "Jeg elsker jer (fx en klasse)", "e": "❤️🧑‍🤝‍🧑"}, {"c": "Give & elske", "sw": "^Ni^~na~penda pipi", "da": "Jeg kan lide slik (uden objekt)", "e": "🍬", "n": "Ting man kan lide → intet objekt-led"}, {"c": "Give & elske", "sw": "^U^~na~penda pipi?", "da": "Kan du lide slik?", "e": "🍬❓"}, {"c": "Give & elske", "sw": "^Wa^~na~penda pikipiki", "da": "De kan lide motorcykler", "e": "🏍️"}, {"c": "At være (ni)", "sw": "ni", "da": "er (nutid af kuwa)", "e": "🟰", "ex": "Mimi ni Ole", "exda": "Jeg er Ole", "n": "I nutid bliver 'ninakuwa' bare til ni"}, {"c": "At være (ni)", "sw": "Mimi ni Ole", "da": "Jeg er Ole", "e": "🙋"}, {"c": "At være (ni)", "sw": "Hii ni pikipiki", "da": "Dette er en motorcykel", "e": "🏍️"}, {"c": "At være (ni)", "sw": "Bibi ni mzee", "da": "Bedstemor er gammel", "e": "👵"}, {"c": "At være (ni)", "sw": "Mimi ni mdanish", "da": "Jeg er dansker", "e": "🇩🇰"}, {"c": "At være (ni)", "sw": "Wewe ni mtanzania?", "da": "Er du tanzanianer?", "e": "🇹🇿"}, {"c": "At være (ni)", "sw": "Chakula ni tamu", "da": "Maden er lækker", "e": "😋"}, {"c": "At være (ni)", "sw": "Hii ni zawadi", "da": "Dette er en gave", "e": "🎁"}];
+
+// ^subj^  ~tense~  _ku_  |loc|  +obj+
+function fmt(s){
+  if(!s) return "";
+  return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")
+    .replace(/\^([^^]+)\^/g,'<span class="subj">$1</span>')
+    .replace(/~([^~]+)~/g,'<span class="tense">$1</span>')
+    .replace(/_([^_]+)_/g,'<span class="ku">$1</span>')
+    .replace(/\|([^|]+)\|/g,'<span class="loc">$1</span>')
+    .replace(/\+([^+]+)\+/g,'<span class="obj">$1</span>');
+}
+function plain(s){return (s||"").replace(/[\^~_|+]/g,"");}
+
+const store={get(k,d){try{const v=localStorage.getItem(PAGE_ID+k);return v?JSON.parse(v):d}catch(e){return d}},
+             set(k,v){try{localStorage.setItem(PAGE_ID+k,JSON.stringify(v))}catch(e){}}};
+
+const cats=[...new Set(DATA.map(d=>d.c))];
+let active=new Set(store.get("cats",[cats[0]]).filter(c=>cats.includes(c)));
+if(!active.size) active=new Set(cats);
+let dirSw=store.get("dir",true);
+let queue=[], known=0, total=0, cur=null, step=0;
+
+const $=id=>document.getElementById(id);
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+function drawCats(){
+  const box=$("cats"); box.innerHTML="";
+  const all=document.createElement("button"); all.className="chip"+(active.size===cats.length?" on":""); all.textContent="Alle";
+  all.onclick=()=>{active=new Set(active.size===cats.length?[]:cats); if(!active.size) active=new Set([cats[0]]); save(); drawCats(); start();};
+  box.appendChild(all);
+  cats.forEach(c=>{
+    const b=document.createElement("button"); b.className="chip"+(active.has(c)?" on":"");
+    b.textContent=c+" ("+DATA.filter(d=>d.c===c).length+")";
+    b.onclick=()=>{ if(active.has(c)&&active.size>1) active.delete(c); else active.add(c); save(); drawCats(); start(); };
+    box.appendChild(b);
+  });
+}
+function save(){store.set("cats",[...active]);store.set("dir",dirSw);}
+
+function start(){
+  queue=shuffle(DATA.filter(d=>active.has(d.c)).slice());
+  total=queue.length; known=0;
+  $("done").classList.add("hidden"); $("card").classList.remove("hidden");
+  next();
+}
+function next(){
+  updateBar();
+  if(!queue.length){ $("card").classList.add("hidden"); $("grade").classList.add("hidden"); $("done").classList.remove("hidden"); return;}
+  cur=queue[0]; step=0; render();
+}
+function render(){
+  const front=dirSw?fmt(cur.sw):cur.da;
+  $("ccat").textContent=cur.c;
+  $("front").innerHTML=front;
+  $("front").classList.toggle("long",plain(dirSw?cur.sw:cur.da).length>18);
+  const h=$("hint"); h.textContent=cur.e||"💡"; h.classList.toggle("txt",!!cur.et);
+  h.classList.toggle("hidden",step<1);
+  $("back").innerHTML=dirSw?cur.da:fmt(cur.sw);
+  ["back","note"].forEach(id=>$(id).classList.toggle("hidden",step<2));
+  $("note").textContent=cur.n||""; if(!cur.n) $("note").classList.add("hidden");
+  const hasEx=!!cur.ex;
+  $("exs").innerHTML=fmt(cur.ex||""); $("exd").textContent=cur.exda||"";
+  $("ex").classList.toggle("hidden",step<2||!hasEx);
+  $("tap").textContent=step===0?"Sig svaret højt – tryk så for et hint 👆":step===1?"Tryk igen for at se svaret 👆":"Var du rigtig? Vælg nedenfor";
+  $("grade").classList.toggle("hidden",step<2);
+}
+function flip(){ if(!cur||step>=2) return; step++; render(); }
+function grade(ok){
+  if(step<2) return;
+  const c=queue.shift();
+  if(ok){known++;}
+  else{ const pos=Math.min(queue.length,3+Math.floor(Math.random()*3)); queue.splice(pos,0,c); }
+  next();
+}
+function updateBar(){
+  $("bar").style.width=(total?known/total*100:0)+"%";
+  $("stat").textContent=known+" / "+total+" kort kan du";
+}
+
+$("card").onclick=flip;
+$("bAgain").onclick=()=>grade(false);
+$("bGood").onclick=()=>grade(true);
+$("restart").onclick=start; $("again2").onclick=start;
+function setDirLabel(){$("dir").textContent="🔁 Retning: "+(dirSw?"Swahili → dansk":"Dansk → swahili");}
+$("dir").onclick=()=>{dirSw=!dirSw; save(); setDirLabel(); if(cur&&!$("card").classList.contains("hidden")){step=0;render();}};
+document.addEventListener("keydown",e=>{
+  if(e.key===" "){e.preventDefault();flip();}
+  else if(e.key==="1") grade(false);
+  else if(e.key==="2") grade(true);
+});
+
+// Udtale – kun hvis browseren har en swahili-stemme
+let swVoice=null;
+function findVoice(){
+  try{ const v=speechSynthesis.getVoices(); swVoice=v.find(x=>/^sw/i.test(x.lang))||null;
+       $("say").classList.toggle("hidden",!swVoice);}catch(e){}
+}
+if("speechSynthesis" in window){ findVoice(); speechSynthesis.onvoiceschanged=findVoice; }
+$("say").onclick=e=>{ e.stopPropagation(); if(!swVoice||!cur) return;
+  const u=new SpeechSynthesisUtterance(plain(step>=2&&cur.ex?cur.ex:cur.sw)); u.voice=swVoice; u.lang=swVoice.lang; u.rate=.85; speechSynthesis.speak(u); };
+
+// Liste
+$("list").innerHTML=cats.map(c=>`<tr><td colspan="2" style="color:var(--accent);padding-top:10px">${c}</td></tr>`+
+  DATA.filter(d=>d.c===c).map(d=>`<tr><td>${fmt(d.sw)}</td><td>${d.da}${d.e&&!d.et?" "+d.e:""}</td></tr>`).join("")).join("");
+
+setDirLabel(); drawCats(); start();
+</script>
+</body>
+</html>
