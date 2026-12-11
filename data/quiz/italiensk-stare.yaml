@@ -1,0 +1,567 @@
+# Quiz og byt – Italiensk 5: sto facendo (98 kort)
+# Print: kun hint (nye ord). Web: svar med verbet i fed.
+# Print-PDF: python3 scripts/quizkort/build_pdf.py italiensk-stare
+
+titel: 'Quiz og byt – Italiensk 5: sto facendo'
+maerke_filter: Dansk → italiensk
+print_kun_hint: true
+print_svar_kant: true
+print_kolonner: 2
+print_raekker: 6
+print_skrift: \huge
+print_skrift_lang: \LARGE
+print_lang_graense: 32
+print_svar_hoejde: 9
+print_hint_hoejde: 9
+print_kant_skrift: \small
+typer:
+  let:
+    label: Let
+    farve: 1E8449
+  mellem:
+    label: Mellem
+    farve: D68910
+  svaer:
+    label: Svær
+    farve: C0392B
+kort:
+- nr: 1
+  type: let
+  spm: Jeg er ved at lave mad.
+  svar: '**Sto cucinando**.'
+  hint: stare + gerundium · cucinare → cucinando
+- nr: 2
+  type: let
+  spm: Hvad laver du (lige nu)?
+  svar: Che cosa **stai facendo**?
+  hint: fare → facendo (uregelm.)
+- nr: 3
+  type: let
+  spm: Ulla sidder og læser.
+  svar: Ulla **sta leggendo**.
+  hint: leggere → leggendo
+- nr: 4
+  type: let
+  spm: Vi spiser lige nu.
+  svar: '**Stiamo mangiando**.'
+  hint: mangiare → mangiando
+- nr: 5
+  type: let
+  spm: Børnene sover.
+  svar: I bambini **stanno dormendo**.
+  hint: dormire → dormendo
+- nr: 6
+  type: let
+  spm: Jeg er ved at skrive en besked.
+  svar: '**Sto scrivendo** un messaggio.'
+  hint: scrivere → scrivendo
+- nr: 7
+  type: let
+  spm: Det regner lige nu.
+  svar: '**Sta piovendo**.'
+  hint: piovere → piovendo
+- nr: 8
+  type: let
+  spm: Han står og venter på bussen.
+  svar: '**Sta aspettando** l''autobus.'
+  hint: aspettare → aspettando
+- nr: 9
+  type: let
+  spm: Vi ser en film.
+  svar: '**Stiamo guardando** un film.'
+  hint: guardare → guardando
+- nr: 10
+  type: let
+  spm: Hvem taler du med?
+  svar: Con chi **stai parlando**?
+  hint: parlare → parlando
+- nr: 11
+  type: let
+  spm: Jeg leder efter mine nøgler.
+  svar: '**Sto cercando** le chiavi.'
+  hint: cercare → cercando
+- nr: 12
+  type: let
+  spm: De er ved at gøre rent.
+  svar: '**Stanno pulendo**.'
+  hint: pulire – gøre rent → pulendo
+- nr: 13
+  type: let
+  spm: Jeg kommer nu! (jeg er på vej)
+  svar: '**Sto arrivando**!'
+  hint: sto arrivando – jeg er på vej
+- nr: 14
+  type: let
+  spm: Vandet er ved at koge.
+  svar: L'acqua **sta bollendo**.
+  hint: bollire → bollendo
+- nr: 15
+  type: let
+  spm: Ulla taler i telefon.
+  svar: Ulla **sta parlando** al telefono.
+  hint: al telefono – i telefon
+- nr: 16
+  type: let
+  spm: Vi er ved at lære italiensk.
+  svar: '**Stiamo imparando** l''italiano.'
+  hint: imparare → imparando
+- nr: 17
+  type: let
+  spm: Toget er ved at køre.
+  svar: Il treno **sta partendo**.
+  hint: partire → partendo
+- nr: 18
+  type: let
+  spm: Hun står og vasker op.
+  svar: '**Sta lavando** i piatti.'
+  hint: lavare i piatti → lavando
+- nr: 19
+  type: let
+  spm: Hvad drikker I?
+  svar: Che cosa **state bevendo**?
+  hint: bere → bevendo (uregelm.)
+- nr: 20
+  type: let
+  spm: Jeg arbejder lige nu.
+  svar: '**Sto lavorando**.'
+  hint: lavorare → lavorando
+- nr: 21
+  type: let
+  spm: Solen er ved at gå ned.
+  svar: Il sole **sta tramontando**.
+  hint: tramontare – gå ned (sol)
+- nr: 22
+  type: let
+  spm: Vi går en tur langs floden.
+  svar: '**Stiamo facendo** una passeggiata lungo il fiume.'
+  hint: fare una passeggiata · il fiume – flod
+- nr: 23
+  type: let
+  spm: Han er ved at betale.
+  svar: '**Sta pagando**.'
+  hint: pagare → pagando
+- nr: 24
+  type: let
+  spm: Jeg er ved at lære en ny sang.
+  svar: '**Sto imparando** una canzone nuova.'
+  hint: la canzone – sang
+- nr: 25
+  type: mellem
+  spm: Hvad er det, du siger?
+  svar: Che cosa **stai dicendo**?
+  hint: dire → dicendo (uregelm.)
+- nr: 26
+  type: mellem
+  spm: Jeg er ved at gøre mig klar.
+  svar: Mi **sto preparando**.
+  hint: prepararsi – gøre sig klar · mi står foran
+- nr: 27
+  type: mellem
+  spm: Vi er ved at klæde os på.
+  svar: Ci **stiamo vestendo**.
+  hint: vestirsi → ci stiamo vestendo
+- nr: 28
+  type: mellem
+  spm: Hun står i brusebad.
+  svar: '**Sta facendo** la doccia.'
+  hint: fare la doccia – tage brusebad
+- nr: 29
+  type: mellem
+  spm: De er ved at pakke kufferterne.
+  svar: '**Stanno facendo** le valigie.'
+  hint: fare le valigie – pakke
+- nr: 30
+  type: mellem
+  spm: Jeg er ved at blive træt.
+  svar: Mi **sto stancando**.
+  hint: stancarsi – blive træt
+- nr: 31
+  type: mellem
+  spm: Jeg er ved at falde i søvn.
+  svar: Mi **sto addormentando**.
+  hint: addormentarsi – falde i søvn
+- nr: 32
+  type: mellem
+  spm: Børnene sidder og keder sig.
+  svar: I bambini si **stanno annoiando**.
+  hint: annoiarsi – kede sig
+- nr: 33
+  type: mellem
+  spm: Jeg er ved at lave den (pastaen).
+  svar: La **sto preparando**.
+  hint: la sto … = sto preparandola
+- nr: 34
+  type: mellem
+  spm: Vi er ved at drikke den (vinen).
+  svar: Lo **stiamo bevendo**.
+  hint: il vino → lo
+- nr: 35
+  type: mellem
+  spm: Han er ved at sætte bilen i garagen.
+  svar: '**Sta mettendo** la macchina in garage.'
+  hint: mettere → mettendo
+- nr: 36
+  type: mellem
+  spm: Hvem venter du på?
+  svar: Chi **stai aspettando**?
+  hint: aspettare qcn – vente på nogen
+- nr: 37
+  type: mellem
+  spm: Ulla er ved at vælge en kjole.
+  svar: Ulla **sta scegliendo** un vestito.
+  hint: scegliere → scegliendo · il vestito – kjole
+- nr: 38
+  type: mellem
+  spm: Vi kører på motorvejen.
+  svar: '**Stiamo guidando** in autostrada.'
+  hint: guidare – køre (bil)
+- nr: 39
+  type: mellem
+  spm: Jeg er ved at lade telefonen op.
+  svar: '**Sto caricando** il telefono.'
+  hint: caricare – lade op
+- nr: 40
+  type: mellem
+  spm: Det er ved at blive mørkt.
+  svar: '**Sta facendo** buio.'
+  hint: fare buio – blive mørkt
+- nr: 41
+  type: mellem
+  spm: Det er ved at blive koldt.
+  svar: '**Sta facendo** freddo.'
+  hint: fare freddo
+- nr: 42
+  type: mellem
+  spm: Hun er ved at åbne pakken.
+  svar: '**Sta aprendo** il pacco.'
+  hint: aprire → aprendo · il pacco – pakke
+- nr: 43
+  type: mellem
+  spm: De står og ryger udenfor.
+  svar: '**Stanno fumando** fuori.'
+  hint: fumare – ryge
+- nr: 44
+  type: mellem
+  spm: Jeg er ved at vande blomsterne.
+  svar: '**Sto annaffiando** i fiori.'
+  hint: annaffiare – vande
+- nr: 45
+  type: mellem
+  spm: Hvad tænker du på?
+  svar: A che cosa **stai pensando**?
+  hint: pensare a – tænke på
+- nr: 46
+  type: mellem
+  spm: Vi er ved at spare op.
+  svar: '**Stiamo risparmiando**.'
+  hint: risparmiare – spare (op)
+- nr: 47
+  type: mellem
+  spm: Han er ved at fortælle en historie.
+  svar: '**Sta raccontando** una storia.'
+  hint: raccontare – fortælle
+- nr: 48
+  type: mellem
+  spm: Butikken er ved at lukke.
+  svar: Il negozio **sta chiudendo**.
+  hint: chiudere → chiudendo
+- nr: 49
+  type: mellem
+  spm: Jeg er ved at oversætte et brev.
+  svar: '**Sto traducendo** una lettera.'
+  hint: tradurre → traducendo (uregelm.!)
+- nr: 50
+  type: mellem
+  spm: Vi er ved at bestille.
+  svar: '**Stiamo ordinando**.'
+  hint: ordinare – bestille (mad)
+- nr: 51
+  type: mellem
+  spm: De er ved at bygge et hus.
+  svar: '**Stanno costruendo** una casa.'
+  hint: costruire → costruendo
+- nr: 52
+  type: mellem
+  spm: Hun er ved at tørre håret.
+  svar: Si **sta asciugando** i capelli.
+  hint: asciugarsi – tørre sig · i capelli – hår
+- nr: 53
+  type: mellem
+  spm: Jeg leder efter et sted at parkere.
+  svar: '**Sto cercando** un posto per parcheggiare.'
+  hint: il posto – plads / sted
+- nr: 54
+  type: mellem
+  spm: Vi har det sjovt!
+  svar: Ci **stiamo divertendo**!
+  hint: divertirsi – more sig
+- nr: 55
+  type: mellem
+  spm: Hvad er det, der sker?
+  svar: Che cosa **sta succedendo**?
+  hint: succedere → succedendo
+- nr: 56
+  type: mellem
+  spm: Du er ved at lave en fejl.
+  svar: '**Stai sbagliando**.'
+  hint: sbagliare – tage fejl
+- nr: 57
+  type: mellem
+  spm: Han er ved at blive rask.
+  svar: '**Sta guarendo**.'
+  hint: guarire – blive rask
+- nr: 58
+  type: mellem
+  spm: Vi er ved at flytte.
+  svar: Ci **stiamo trasferendo**.
+  hint: trasferirsi – flytte (bolig)
+- nr: 59
+  type: mellem
+  spm: Jeg sad og spiste, da du bankede på døren.
+  svar: '**Stavo mangiando** quando **hai bussato** alla porta.'
+  hint: stavo = imperfetto af stare · bussare – banke på
+- nr: 60
+  type: mellem
+  spm: Vi sov, da telefonen ringede.
+  svar: '**Stavamo dormendo** quando **ha squillato** il telefono.'
+  hint: squillare – ringe (telefon)
+- nr: 61
+  type: mellem
+  spm: Ulla lavede mad, da jeg kom hjem.
+  svar: Ulla **stava cucinando** quando **sono tornato**.
+  hint: tornare → essere
+- nr: 62
+  type: mellem
+  spm: Hvad lavede du, da det skete?
+  svar: Che cosa **stavi facendo** quando **è successo**?
+  hint: succedere → è successo
+- nr: 63
+  type: mellem
+  spm: Det regnede, da vi tog af sted.
+  svar: '**Stava piovendo** quando **siamo partiti**.'
+  hint: partire → essere
+- nr: 64
+  type: mellem
+  spm: Jeg kørte, da jeg så ulykken.
+  svar: '**Stavo guidando** quando **ho visto** l''incidente.'
+  hint: l'incidente – ulykke
+- nr: 65
+  type: mellem
+  spm: Vi gik en tur, da vi mødte Marco.
+  svar: '**Stavamo passeggiando** quando **abbiamo incontrato** Marco.'
+  hint: passeggiare – gå tur · incontrare – møde
+- nr: 66
+  type: mellem
+  spm: Hun talte i telefon, da bussen kom.
+  svar: '**Stava parlando** al telefono quando **è arrivato** l''autobus.'
+  hint: arrivare → essere
+- nr: 67
+  type: mellem
+  spm: Jeg sad og læste, da strømmen gik.
+  svar: '**Stavo leggendo** quando **è andata** via la luce.'
+  hint: è andata via la luce – strømmen gik
+- nr: 68
+  type: mellem
+  spm: De så fjernsyn, da vi ringede.
+  svar: '**Stavano guardando** la televisione quando **abbiamo chiamato**.'
+  hint: chiamare – ringe
+- nr: 69
+  type: mellem
+  spm: Jeg var ved at gå ud, da du kom.
+  svar: '**Stavo uscendo** quando **sei arrivato**.'
+  hint: uscire → uscendo
+- nr: 70
+  type: mellem
+  spm: Vi var ved at spise, da gæsterne kom.
+  svar: '**Stavamo mangiando** quando **sono arrivati** gli ospiti.'
+  hint: l'ospite – gæst
+- nr: 71
+  type: mellem
+  spm: Han sov, da vækkeuret ringede.
+  svar: '**Stava dormendo** quando **ha suonato** la sveglia.'
+  hint: suonare – ringe · la sveglia – vækkeur
+- nr: 72
+  type: mellem
+  spm: Jeg stod i bad, da vandet blev koldt.
+  svar: '**Stavo facendo** la doccia quando l''acqua **è diventata** fredda.'
+  hint: diventare – blive (essere)
+- nr: 73
+  type: mellem
+  spm: Vi pakkede, da taxaen kom.
+  svar: '**Stavamo facendo** le valigie quando **è arrivato** il taxi.'
+  hint: fare le valigie – pakke
+- nr: 74
+  type: mellem
+  spm: Ulla var ved at falde i søvn, da filmen sluttede.
+  svar: Ulla si **stava addormentando** quando **è finito** il film.
+  hint: finire (slutte) → essere
+- nr: 75
+  type: mellem
+  spm: Jeg var ved at betale, da kortet ikke virkede.
+  svar: '**Stavo pagando** quando la carta non **ha funzionato**.'
+  hint: funzionare – virke
+- nr: 76
+  type: mellem
+  spm: Vi gik over gaden, da en bil dyttede.
+  svar: '**Stavamo attraversando** la strada quando una macchina **ha suonato** il clacson.'
+  hint: suonare il clacson – dytte
+- nr: 77
+  type: mellem
+  spm: Hvad tænkte du på, da du sagde det?
+  svar: A che cosa **stavi pensando** quando l'**hai detto**?
+  hint: dire → detto · lo → l'
+- nr: 78
+  type: mellem
+  spm: Jeg ventede på toget, da jeg mødte min nabo.
+  svar: '**Stavo aspettando** il treno quando **ho incontrato** il mio vicino.'
+  hint: il vicino – nabo
+- nr: 79
+  type: mellem
+  spm: Børnene legede, da det begyndte at regne.
+  svar: I bambini **stavano giocando** quando **ha cominciato** a piovere.
+  hint: cominciare a – begynde at
+- nr: 80
+  type: mellem
+  spm: Hun skrev en mail, da computeren gik ned.
+  svar: '**Stava scrivendo** una mail quando il computer si **è bloccato**.'
+  hint: bloccarsi – gå ned / fryse
+- nr: 81
+  type: mellem
+  spm: Vi kørte, da benzinen slap op.
+  svar: '**Stavamo guidando** quando **è finita** la benzina.'
+  hint: finire → è finita (essere)
+- nr: 82
+  type: mellem
+  spm: Jeg lavede kaffe, da kanden gik i stykker.
+  svar: '**Stavo facendo** il caffè quando si **è rotta** la moka.'
+  hint: rompersi → rotta · la moka – kaffekande
+- nr: 83
+  type: mellem
+  spm: Ulla vandede blomsterne, da naboen kom forbi.
+  svar: Ulla **stava annaffiando** i fiori quando **è passato** il vicino.
+  hint: passare (komme forbi) → essere
+- nr: 84
+  type: svaer
+  spm: Vi drak kaffe, da vi hørte nyheden.
+  svar: '**Stavamo bevendo** un caffè quando **abbiamo sentito** la notizia.'
+  hint: la notizia – nyhed
+- nr: 85
+  type: svaer
+  spm: Jeg var ved at lukke døren, da du ringede.
+  svar: '**Stavo chiudendo** la porta quando **hai chiamato**.'
+  hint: chiudere → chiudendo
+- nr: 86
+  type: svaer
+  spm: De spiste, da tjeneren tabte en tallerken.
+  svar: '**Stavano mangiando** quando il cameriere **ha fatto** cadere un piatto.'
+  hint: far cadere – tabe · il piatto – tallerken
+- nr: 87
+  type: svaer
+  spm: Jeg svømmede, da jeg så en delfin.
+  svar: '**Stavo nuotando** quando **ho visto** un delfino.'
+  hint: nuotare – svømme · il delfino
+- nr: 88
+  type: svaer
+  spm: Vi tog billeder, da solen gik ned.
+  svar: '**Stavamo facendo** foto quando il sole **è tramontato**.'
+  hint: tramontare → essere
+- nr: 89
+  type: svaer
+  spm: Hun var ved at falde, da jeg greb hende.
+  svar: '**Stava cadendo** quando l''**ho presa**.'
+  hint: prendere → l'ho presa (hende → -a)
+- nr: 90
+  type: svaer
+  spm: Det var jeg lige ved at glemme!
+  svar: Lo **stavo dimenticando**!
+  hint: dimenticare – glemme
+- nr: 91
+  type: svaer
+  spm: Vi var ved at fare vild, da en mand hjalp os.
+  svar: Ci **stavamo perdendo** quando un signore ci **ha aiutato**.
+  hint: perdersi – fare vild · il signore – herre / mand
+- nr: 92
+  type: svaer
+  spm: Hvad lavede I, da jeg ringede?
+  svar: Che cosa **stavate facendo** quando **ho chiamato**?
+  hint: voi → stavate
+- nr: 93
+  type: svaer
+  spm: Jeg sad og tænkte på dig, da du skrev.
+  svar: '**Stavo pensando** a te quando mi **hai scritto**.'
+  hint: scrivere → scritto
+- nr: 94
+  type: svaer
+  spm: De var ved at gå i seng, da vi kom.
+  svar: '**Stavano andando** a letto quando **siamo arrivati**.'
+  hint: andare a letto – gå i seng
+- nr: 95
+  type: svaer
+  spm: Jeg var ved at oversætte, da Ulla afbrød mig.
+  svar: '**Stavo traducendo** quando Ulla mi **ha interrotto**.'
+  hint: interrompere → interrotto
+- nr: 96
+  type: svaer
+  spm: Vi var ved at bestille, da tjeneren gik.
+  svar: '**Stavamo ordinando** quando il cameriere **è andato** via.'
+  hint: andare via – gå sin vej
+- nr: 97
+  type: svaer
+  spm: Han var ved at parkere, da en anden bil tog pladsen.
+  svar: '**Stava parcheggiando** quando un''altra macchina **ha preso** il posto.'
+  hint: il posto – plads
+- nr: 98
+  type: svaer
+  spm: Jeg var ved at blive våd, da du kom med paraplyen.
+  svar: Mi **stavo bagnando** quando **sei arrivato** con l'ombrello.
+  hint: bagnarsi – blive våd
+- nr: 99
+  type: svaer
+  spm: Hun sang, da vi gik ind.
+  svar: '**Stava cantando** quando **siamo entrati**.'
+  hint: cantare – synge · entrare → essere
+- nr: 100
+  type: svaer
+  spm: Vi grinede, da læreren kom ind.
+  svar: '**Stavamo ridendo** quando **è entrato** l''insegnante.'
+  hint: ridere → ridendo · l'insegnante – lærer
+- nr: 101
+  type: svaer
+  spm: Jeg sad og læste, da flyet lettede.
+  svar: '**Stavo leggendo** quando l''aereo **è decollato**.'
+  hint: decollare – lette (fly)
+- nr: 102
+  type: svaer
+  spm: Vi sov, da flyet landede.
+  svar: '**Stavamo dormendo** quando l''aereo **è atterrato**.'
+  hint: atterrare – lande
+- nr: 103
+  type: svaer
+  spm: Ulla var ved at falde i søvn, da kaptajnen talte.
+  svar: Ulla si **stava addormentando** quando **ha parlato** il comandante.
+  hint: il comandante – kaptajn (fly)
+- nr: 104
+  type: svaer
+  spm: Jeg spiste, da stewardessen kom med kaffen.
+  svar: '**Stavo mangiando** quando l''assistente di volo **ha portato** il caffè.'
+  hint: l'assistente di volo – stewardesse
+- nr: 105
+  type: svaer
+  spm: Mens jeg sov, ringede du tre gange.
+  svar: Mentre **stavo dormendo**, mi **hai chiamato** tre volte.
+  hint: mentre – mens
+- nr: 106
+  type: svaer
+  spm: Mens Ulla kørte, lyttede jeg til musik.
+  svar: Mentre Ulla **stava guidando**, io **stavo ascoltando** la musica.
+  hint: ascoltare – lytte til
+- nr: 107
+  type: svaer
+  spm: Mens vi spiste, begyndte det at sne.
+  svar: Mentre **stavamo mangiando**, **ha cominciato** a nevicare.
+  hint: nevicare – sne
+- nr: 108
+  type: svaer
+  spm: Hvad laver du? – Jeg sidder og lærer italiensk!
+  svar: Che cosa **stai facendo**? – **Sto studiando** l'italiano!
+  hint: studiare → studiando

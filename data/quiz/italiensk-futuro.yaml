@@ -1,0 +1,567 @@
+# Quiz og byt – Italiensk 4: futuro (98 kort)
+# Print: kun hint (nye ord). Web: svar med verbet i fed.
+# Print-PDF: python3 scripts/quizkort/build_pdf.py italiensk-futuro
+
+titel: 'Quiz og byt – Italiensk 4: futuro'
+maerke_filter: Dansk → italiensk
+print_kun_hint: true
+print_svar_kant: true
+print_kolonner: 2
+print_raekker: 6
+print_skrift: \huge
+print_skrift_lang: \LARGE
+print_lang_graense: 32
+print_svar_hoejde: 9
+print_hint_hoejde: 9
+print_kant_skrift: \small
+typer:
+  let:
+    label: Let
+    farve: 1E8449
+  mellem:
+    label: Mellem
+    farve: D68910
+  svaer:
+    label: Svær
+    farve: C0392B
+kort:
+- nr: 1
+  type: let
+  spm: I morgen vil jeg arbejde hjemmefra.
+  svar: Domani **lavorerò** da casa.
+  hint: lavorare → lavorerò
+- nr: 2
+  type: let
+  spm: Vi skal spise på restaurant i aften.
+  svar: Stasera **mangeremo** al ristorante.
+  hint: mangiare → mangerò (i falder væk)
+- nr: 3
+  type: let
+  spm: Hvornår vil du ringe til mig?
+  svar: Quando mi **chiamerai**?
+  hint: chiamare → chiamerai
+- nr: 4
+  type: let
+  spm: Ulla skal købe brød.
+  svar: Ulla **comprerà** il pane.
+  hint: comprare → comprerà · il pane – brød
+- nr: 5
+  type: let
+  spm: Toget kører klokken ni.
+  svar: Il treno **partirà** alle nove.
+  hint: partire → partirà
+- nr: 6
+  type: let
+  spm: Næste år vil vi læse mere italiensk.
+  svar: L'anno prossimo **studieremo** più italiano.
+  hint: studiare → studierò
+- nr: 7
+  type: let
+  spm: Jeg vil skrive til dig fra Rom.
+  svar: Ti **scriverò** da Roma.
+  hint: scrivere → scriverò
+- nr: 8
+  type: let
+  spm: Butikken åbner klokken ti.
+  svar: Il negozio **aprirà** alle dieci.
+  hint: aprire → aprirà
+- nr: 9
+  type: let
+  spm: På søndag vil vi sove længe.
+  svar: Domenica **dormiremo** a lungo.
+  hint: la domenica – søndag · a lungo – længe
+- nr: 10
+  type: let
+  spm: Hvem vil betale regningen?
+  svar: Chi **pagherà** il conto?
+  hint: pagare → pagherà (h!)
+- nr: 11
+  type: let
+  spm: Jeg vil lede efter et billigt hotel.
+  svar: '**Cercherò** un albergo economico.'
+  hint: cercare → cercherò (h!)
+- nr: 12
+  type: let
+  spm: Filmen begynder klokken otte.
+  svar: Il film **comincerà** alle otto.
+  hint: cominciare → comincerà (i falder væk)
+- nr: 13
+  type: let
+  spm: Vi vil leje en lejlighed ved havet.
+  svar: '**Affitteremo** un appartamento al mare.'
+  hint: affittare – leje (bolig) · l'appartamento
+- nr: 14
+  type: let
+  spm: Du vil komme til at kunne lide Bologna.
+  svar: Bologna ti **piacerà**.
+  hint: piacere → piacerà
+- nr: 15
+  type: let
+  spm: Jeg vil invitere mine venner.
+  svar: '**Inviterò** i miei amici.'
+  hint: invitare → inviterò
+- nr: 16
+  type: let
+  spm: De vil sælge deres gamle bil.
+  svar: '**Venderanno** la loro vecchia macchina.'
+  hint: vendere → venderanno
+- nr: 17
+  type: let
+  spm: I aften vil jeg læse en bog.
+  svar: Stasera **leggerò** un libro.
+  hint: leggere → leggerò
+- nr: 18
+  type: let
+  spm: Vi venter på jer på stationen.
+  svar: Vi **aspetteremo** alla stazione.
+  hint: aspettare → aspetteremo · vi – jer
+- nr: 19
+  type: let
+  spm: Hun vil hjælpe os.
+  svar: Ci **aiuterà**.
+  hint: aiutare → aiuterà · ci – os
+- nr: 20
+  type: let
+  spm: I weekenden vil jeg vaske bilen.
+  svar: Nel fine settimana **laverò** la macchina.
+  hint: lavare → laverò
+- nr: 21
+  type: mellem
+  spm: I morgen skal jeg til Milano.
+  svar: Domani **andrò** a Milano.
+  hint: andare → andrò
+- nr: 22
+  type: mellem
+  spm: Vi er hjemme klokken seks.
+  svar: '**Saremo** a casa alle sei.'
+  hint: essere → sarò
+- nr: 23
+  type: mellem
+  spm: Du får brug for en jakke.
+  svar: '**Avrai** bisogno di una giacca.'
+  hint: avere → avrò · avere bisogno di
+- nr: 24
+  type: mellem
+  spm: Hvad skal I lave i sommer?
+  svar: Che cosa **farete** quest'estate?
+  hint: fare → farò · l'estate – sommer
+- nr: 25
+  type: mellem
+  spm: Jeg kommer til jeres fest.
+  svar: '**Verrò** alla vostra festa.'
+  hint: venire → verrò
+- nr: 26
+  type: mellem
+  spm: Vi skal se Den sidste nadver i Milano.
+  svar: '**Vedremo** l''Ultima Cena a Milano.'
+  hint: vedere → vedrò
+- nr: 27
+  type: mellem
+  spm: Hun vil ikke kunne komme.
+  svar: Non **potrà** venire.
+  hint: potere → potrò
+- nr: 28
+  type: mellem
+  spm: Vi bliver nødt til at tage tidligt af sted.
+  svar: '**Dovremo** partire presto.'
+  hint: dovere → dovrò
+- nr: 29
+  type: mellem
+  spm: Jeg får det at vide i morgen.
+  svar: Lo **saprò** domani.
+  hint: sapere → saprò
+- nr: 30
+  type: mellem
+  spm: Hvor længe bliver I?
+  svar: Quanto tempo **rimarrete**?
+  hint: rimanere → rimarrò
+- nr: 31
+  type: mellem
+  spm: Jeg vil drikke et glas vin til maden.
+  svar: '**Berrò** un bicchiere di vino a cena.'
+  hint: bere → berrò · il bicchiere – glas
+- nr: 32
+  type: mellem
+  spm: Vi skal bo i Italien i et år.
+  svar: '**Vivremo** in Italia per un anno.'
+  hint: vivere → vivrò
+- nr: 33
+  type: mellem
+  spm: Jeg giver dig pengene i morgen.
+  svar: Ti **darò** i soldi domani.
+  hint: dare → darò
+- nr: 34
+  type: mellem
+  spm: Hvad vil du sige til ham?
+  svar: Che cosa gli **dirai**?
+  hint: dire → dirò · gli – til ham
+- nr: 35
+  type: mellem
+  spm: Vi holder jer underrettet.
+  svar: Vi **terremo** informati.
+  hint: tenere → terrò · informato – underrettet
+- nr: 36
+  type: mellem
+  spm: Det vil tage to timer.
+  svar: Ci **vorranno** due ore.
+  hint: volerci → ci vorrà / ci vorranno
+- nr: 37
+  type: mellem
+  spm: Hun vil være træt efter rejsen.
+  svar: '**Sarà** stanca dopo il viaggio.'
+  hint: il viaggio – rejse
+- nr: 38
+  type: mellem
+  spm: I morgen vil det regne.
+  svar: Domani **pioverà**.
+  hint: piovere → pioverà
+- nr: 39
+  type: mellem
+  spm: Vi ankommer sent om aftenen.
+  svar: '**Arriveremo** tardi la sera.'
+  hint: arrivare → arriverò
+- nr: 40
+  type: mellem
+  spm: Jeg vil stå op klokken seks.
+  svar: Mi **alzerò** alle sei.
+  hint: alzarsi → mi alzerò
+- nr: 41
+  type: mellem
+  spm: Vi mødes foran museet.
+  svar: Ci **vedremo** davanti al museo.
+  hint: vedersi → ci vedremo
+- nr: 42
+  type: mellem
+  spm: Du vil få en smuk udsigt.
+  svar: '**Avrai** una bella vista.'
+  hint: la vista – udsigt
+- nr: 43
+  type: mellem
+  spm: Jeg vil tage toget til Firenze.
+  svar: '**Prenderò** il treno per Firenze.'
+  hint: prendere → prenderò
+- nr: 44
+  type: mellem
+  spm: På lørdag går de på markedet.
+  svar: Sabato **andranno** al mercato.
+  hint: andare → andranno
+- nr: 45
+  type: mellem
+  spm: Hvornår kommer du tilbage?
+  svar: Quando **tornerai**?
+  hint: tornare → tornerai
+- nr: 46
+  type: mellem
+  spm: Jeg vil prøve at forstå.
+  svar: '**Cercherò** di capire.'
+  hint: cercare di – prøve at
+- nr: 47
+  type: mellem
+  spm: Børnene vil lege i haven.
+  svar: I bambini **giocheranno** in giardino.
+  hint: giocare → giocherò (h!) · il giardino – have
+- nr: 48
+  type: mellem
+  spm: Vi skal sejle til Capri.
+  svar: '**Andremo** in barca a Capri.'
+  hint: andare in barca – sejle
+- nr: 49
+  type: mellem
+  spm: Jeg vil tænke på dig.
+  svar: '**Penserò** a te.'
+  hint: pensare a → penserò
+- nr: 50
+  type: mellem
+  spm: Hun bliver glad.
+  svar: '**Sarà** contenta.'
+  hint: essere → sarà
+- nr: 51
+  type: svaer
+  spm: Han er nok træt.
+  svar: '**Sarà** stanco.'
+  hint: 'futuro = gæt: »han er nok …«'
+- nr: 52
+  type: svaer
+  spm: Hvad mon klokken er? – Den er vel ti.
+  svar: Che ore **saranno**? – **Saranno** le dieci.
+  hint: futuro = formodning
+- nr: 53
+  type: svaer
+  spm: Når jeg kommer til Rom, ringer jeg til dig.
+  svar: Quando **arriverò** a Roma, ti **chiamerò**.
+  hint: quando + futuro – i begge led!
+- nr: 54
+  type: svaer
+  spm: Hvis det regner, bliver vi hjemme.
+  svar: Se **pioverà**, **resteremo** a casa.
+  hint: 'se + futuro (man kan også sige: se piove …)'
+- nr: 55
+  type: svaer
+  spm: Når vi har tid, besøger vi jer.
+  svar: Quando **avremo** tempo, vi **verremo** a trovare.
+  hint: venire a trovare – besøge
+- nr: 56
+  type: svaer
+  spm: I morgen vil jeg fortælle dig det hele.
+  svar: Domani ti **racconterò** tutto.
+  hint: raccontare – fortælle
+- nr: 57
+  type: svaer
+  spm: Vi vil fejre vores bryllupsdag i Venedig.
+  svar: '**Festeggeremo** il nostro anniversario a Venezia.'
+  hint: festeggiare → festeggerò · l'anniversario
+- nr: 58
+  type: svaer
+  spm: Jeg vil aldrig glemme denne aften.
+  svar: Non **dimenticherò** mai questa sera.
+  hint: dimenticare → dimenticherò (h!)
+- nr: 59
+  type: svaer
+  spm: Du kommer til at savne Italien.
+  svar: Ti **mancherà** l'Italia.
+  hint: mancare → mancherà (h!)
+- nr: 60
+  type: svaer
+  spm: Vi vil sætte os i skyggen.
+  svar: Ci **sederemo** all'ombra.
+  hint: sedersi → ci sederemo
+- nr: 61
+  type: svaer
+  spm: Han skal giftes til foråret.
+  svar: Si **sposerà** in primavera.
+  hint: sposarsi · la primavera – forår
+- nr: 62
+  type: svaer
+  spm: Jeg venter, til du kommer.
+  svar: '**Aspetterò** finché non **arriverai**.'
+  hint: finché (non) – indtil
+- nr: 63
+  type: svaer
+  spm: Der vil være mange mennesker på stranden.
+  svar: Ci **sarà** molta gente in spiaggia.
+  hint: ci sarà – der vil være
+- nr: 64
+  type: svaer
+  spm: Det kommer til at koste for meget.
+  svar: '**Costerà** troppo.'
+  hint: costare → costerà
+- nr: 65
+  type: svaer
+  spm: Hun vil vide, hvor vi er.
+  svar: '**Saprà** dove siamo.'
+  hint: sapere → saprà
+- nr: 66
+  type: svaer
+  spm: Jeg tror, at han kommer i morgen.
+  svar: Credo che **verrà** domani.
+  hint: credo che + futuro
+- nr: 67
+  type: svaer
+  spm: Vi lejer cykler og kører langs søen.
+  svar: '**Noleggeremo** le bici e **andremo** lungo il lago.'
+  hint: noleggiare → noleggerò · il lago – sø
+- nr: 68
+  type: svaer
+  spm: I nat vil jeg ikke kunne sove.
+  svar: Stanotte non **riuscirò** a dormire.
+  hint: riuscire a → riuscirò
+- nr: 69
+  type: svaer
+  spm: Om et år vil vi tale bedre italiensk.
+  svar: Tra un anno **parleremo** meglio l'italiano.
+  hint: meglio – bedre · tra – om (tid)
+- nr: 70
+  type: svaer
+  spm: Hvem henter os i lufthavnen?
+  svar: Chi ci **verrà** a prendere all'aeroporto?
+  hint: venire a prendere – hente · l'aeroporto
+- nr: 71
+  type: svaer
+  spm: Jeg lægger nøglerne under dørmåtten.
+  svar: '**Metterò** le chiavi sotto lo zerbino.'
+  hint: mettere → metterò · lo zerbino – dørmåtte
+- nr: 72
+  type: svaer
+  spm: Vi lukker vinduerne, før vi tager af sted.
+  svar: '**Chiuderemo** le finestre prima di partire.'
+  hint: prima di + infinitiv – før
+- nr: 73
+  type: svaer
+  spm: Hun svarer dig i morgen.
+  svar: Ti **risponderà** domani.
+  hint: rispondere → risponderà
+- nr: 74
+  type: svaer
+  spm: De vil spare op til en rejse.
+  svar: '**Risparmieranno** per un viaggio.'
+  hint: risparmiare → risparmierò
+- nr: 75
+  type: svaer
+  spm: Jeg vil klæde mig varmt på.
+  svar: Mi **vestirò** pesante.
+  hint: vestirsi pesante – klæde sig varmt på
+- nr: 76
+  type: let
+  spm: Vi vil drikke kaffe på torvet.
+  svar: '**Prenderemo** un caffè in piazza.'
+  hint: prendere un caffè – drikke en kaffe
+- nr: 77
+  type: let
+  spm: Jeg vil tage mange billeder.
+  svar: '**Farò** molte foto.'
+  hint: fare → farò
+- nr: 78
+  type: mellem
+  spm: Det bliver en lang dag.
+  svar: '**Sarà** una giornata lunga.'
+  hint: lungo – lang · la giornata – dag(en)
+- nr: 79
+  type: mellem
+  spm: Vi vil spise frokost på en bondegård.
+  svar: '**Pranzeremo** in un agriturismo.'
+  hint: l'agriturismo – gård med restaurant
+- nr: 80
+  type: mellem
+  spm: Hvornår lukker butikkerne?
+  svar: A che ora **chiuderanno** i negozi?
+  hint: chiudere → chiuderanno
+- nr: 81
+  type: mellem
+  spm: Jeg vil lære at lave pasta.
+  svar: '**Imparerò** a fare la pasta.'
+  hint: imparare a – lære at
+- nr: 82
+  type: mellem
+  spm: Ulla vil vælge vinen.
+  svar: Ulla **sceglierà** il vino.
+  hint: scegliere → sceglierò
+- nr: 83
+  type: mellem
+  spm: Vi vil gå op i tårnet.
+  svar: '**Saliremo** sulla torre.'
+  hint: salire → salirò · la torre – tårn
+- nr: 84
+  type: svaer
+  spm: Hvis du bliver sulten, laver jeg en sandwich til dig.
+  svar: Se **avrai** fame, ti **preparerò** un panino.
+  hint: avere fame – være sulten · il panino
+- nr: 85
+  type: mellem
+  spm: Vi skal krydse grænsen til Schweiz.
+  svar: '**Attraverseremo** il confine con la Svizzera.'
+  hint: il confine – grænse
+- nr: 86
+  type: let
+  spm: I morgen bliver det varmt.
+  svar: Domani **farà** caldo.
+  hint: fare caldo → farà caldo
+- nr: 87
+  type: mellem
+  spm: Jeg sender dig adressen.
+  svar: Ti **manderò** l'indirizzo.
+  hint: mandare → manderò · l'indirizzo – adresse
+- nr: 88
+  type: mellem
+  spm: Vi vil køre om natten for at undgå trafikken.
+  svar: '**Guideremo** di notte per evitare il traffico.'
+  hint: guidare → guiderò · evitare – undgå
+- nr: 89
+  type: svaer
+  spm: Han er nok på arbejde.
+  svar: '**Sarà** al lavoro.'
+  hint: 'futuro = formodning: »nok«'
+- nr: 90
+  type: svaer
+  spm: Hvor mon de er? – De er nok på stranden.
+  svar: Dove **saranno**? – **Saranno** in spiaggia.
+  hint: futuro = formodning
+- nr: 91
+  type: mellem
+  spm: Jeg vil veksle penge i banken.
+  svar: '**Cambierò** i soldi in banca.'
+  hint: cambiare → cambierò
+- nr: 92
+  type: mellem
+  spm: Vi vil bestille bord i forvejen.
+  svar: '**Prenoteremo** un tavolo in anticipo.'
+  hint: in anticipo – i forvejen
+- nr: 93
+  type: svaer
+  spm: Når du ser havet, vil du forstå hvorfor.
+  svar: Quando **vedrai** il mare, **capirai** perché.
+  hint: vedere → vedrai · capire → capirai
+- nr: 94
+  type: mellem
+  spm: De skal bygge et nyt hotel her.
+  svar: '**Costruiranno** un nuovo albergo qui.'
+  hint: costruire → costruirò
+- nr: 95
+  type: mellem
+  spm: Jeg vil give hende noget i gave.
+  svar: Le **regalerò** qualcosa.
+  hint: le – (til) hende · regalare → regalerò
+- nr: 96
+  type: svaer
+  spm: Vi vil hvile os efter frokost.
+  svar: Ci **riposeremo** dopo pranzo.
+  hint: riposarsi → ci riposeremo
+- nr: 97
+  type: mellem
+  spm: Toget bliver forsinket.
+  svar: Il treno **sarà** in ritardo.
+  hint: in ritardo – forsinket
+- nr: 98
+  type: mellem
+  spm: Jeg vil gå en tur langs floden.
+  svar: '**Farò** una passeggiata lungo il fiume.'
+  hint: il fiume – flod
+- nr: 99
+  type: svaer
+  spm: Det vil du ikke tro!
+  svar: Non ci **crederai**!
+  hint: crederci – tro på det
+- nr: 100
+  type: mellem
+  spm: Vi vil købe frugt på markedet.
+  svar: '**Compreremo** la frutta al mercato.'
+  hint: la frutta – frugt
+- nr: 101
+  type: svaer
+  spm: Hvis vi skynder os, når vi toget.
+  svar: Se ci **sbrighiamo**, **prenderemo** il treno.
+  hint: sbrigarsi – skynde sig (nutid efter se)
+- nr: 102
+  type: mellem
+  spm: Jeg vil spørge tjeneren.
+  svar: '**Chiederò** al cameriere.'
+  hint: chiedere → chiederò
+- nr: 103
+  type: mellem
+  spm: Det bliver koldt i bjergene.
+  svar: '**Farà** freddo in montagna.'
+  hint: fare freddo → farà freddo
+- nr: 104
+  type: svaer
+  spm: Vi kommer tilbage næste sommer.
+  svar: '**Torneremo** l''estate prossima.'
+  hint: tornare → torneremo
+- nr: 105
+  type: mellem
+  spm: Jeg vil smage den lokale ost.
+  svar: '**Assaggerò** il formaggio locale.'
+  hint: assaggiare → assaggerò · il formaggio – ost
+- nr: 106
+  type: mellem
+  spm: Ulla skal køre, og jeg skal sove.
+  svar: Ulla **guiderà** e io **dormirò**.
+  hint: guidare → guiderà · dormire → dormirò
+- nr: 107
+  type: svaer
+  spm: Om ti år vil vi stadig huske denne rejse.
+  svar: Tra dieci anni **ricorderemo** ancora questo viaggio.
+  hint: ricordare – huske
+- nr: 108
+  type: let
+  spm: Vi ses snart!
+  svar: Ci **vedremo** presto!
+  hint: presto – snart
