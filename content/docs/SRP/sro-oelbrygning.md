@@ -3,7 +3,7 @@ title: "SRO med ølbrygning"
 weight: 3
 ---
 
-**Niveau: Kemi B (2.w)** · **Emne: SRO i biologi og kemi · Mikroorganismer i fødevareproduktion**
+**Niveau: Kemi B 2026 2w** · **Emne: SRO i biologi og kemi · Mikroorganismer i fødevareproduktion**
 
 ## Formål
 
@@ -40,7 +40,7 @@ Til de to sidste skal I have tal. Vi får alkoholprocenten på tre forskellige m
 
 Når vi siger alkohol i hverdagen, mener vi **ethanol**, $\ce{C2H5OH}$ eller $\ce{CH3CH2OH}$. For en kemiker er alkohol en hel stofklasse: alle stoffer med en OH-gruppe på et C-atom. Læs mere på siden om [alkoholer]({{< relref "/docs/kemi/emner-b/Organisk/alkohol" >}}).
 
-Ethanol har nogle egenskaber, som vi skal bruge:
+Ethanols fysiske egenskaber: 
 
 | Egenskab | Ethanol | Vand |
 |---|---|---|
@@ -158,14 +158,16 @@ Hele vejledningen med opstilling, pyknometer og et regneeksempel står på [Alko
 4. Vej pyknometeret tomt, med demineraliseret vand og med destillat. Beregn densiteten:
 
 $$\rho(\text{destillat}) = \frac{m(\text{destillat})}{m(\text{vand})} \cdot 0{,}99820\ \tfrac{\text{g}}{\text{mL}}$$
-
 5. Slå alkoholprocenten op i tabellen nedenfor.
+
+Her er vands densitet angivet som $\rho_{vand ved 20 °C} = 0{,}99820\ \tfrac{g}{mL}$ som er aflæst i tabellen længere nede. Et pyknometers volumen er meget [præcis men ikke særlig nøjagtig](praecision-noejagtighed). Vi kan altså ikke regne med at det er præcis $5mL$, men vi ved at det er ekstremt nøjagtigt så de to volumina (vand og destillat) er meget ens. 
+
 
 ![Destillationsopstilling med rundkolbe, Liebigkøler og målekolbe i isvand](/img/alkohol/destillation.svg)
 
-#### Vi prøver først med hvidvin
+#### Tjek af metoden med en kendt hvidvin
 
-Øl skummer meget, når det koger. Derfor øver vi metoden på en **Chardonnay med 11 vol%**. Den skummer ikke, og vi kender svaret på forhånd. Ifølge tabellen skal destillatet have en densitet på ca. **0,9835 g/mL**. Så kan I se, hvor godt metoden virker, før I bruger den på øllet.
+Øl skummer meget, når det koger fordi det indeholder proteiner som kan lave en overfladespænding der danner bobler. Derfor øver vi metoden på en **Chardonnay**. Den skummer ikke, og vi kender svaret på forhånd.  Vi tester metoden!  Ifølge tabellen skal destillatet have en densitet på ca. **0,9835 g/mL**. Så kan I se, hvor godt metoden virker, før I bruger den på øllet.
 
 > På en vinflaske må alkoholprocenten afvige med op til 0,5 vol% fra det, der står på etiketten. Det skal I huske, når I sammenligner.
 
@@ -173,9 +175,9 @@ $$\rho(\text{destillat}) = \frac{m(\text{destillat})}{m(\text{vand})} \cdot 0{,}
 
 Skummet kommer især af $\ce{CO2}$ og af proteiner fra maltet. Det kan I gøre:
 
-- **Afgas grundigt.** Rør øllet på magnetomrører i 15 minutter, eller hæld det frem og tilbage mellem to bægerglas mange gange.
-- **Filtrér** øllet gennem et kaffefilter, så gæren kommer væk.
-- Fyld rundkolben **højst halvt** op. Brug en 250 mL kolbe til 100 mL øl.
+- **Afgas grundigt.** Rør øllet på magnetomrører i 15 minutter, eller hæld det frem og tilbage mellem to bægerglas mange gange. Hvis det ikke skummer mere så er der ikke særlig meget $\ce{CO2}$ i det
+- **Filtrér** øllet gennem et kaffefilter, så gæren kommer væk. Dette kan I droppe hvis jeres øl er omstukket. 
+- Fyld rundkolben **højst halvt** op. Brug en 250 mL kolbe til 100 mL øl. Eller 50mL hvis jeres øl skummer lidt. 
 - Kom **en dråbe antiskum** eller et par dråber madolie i kolben.
 - **Varm langsomt op**, især i starten. Skruer I ned, så snart skummet stiger, falder det igen.
 - Kommer der skum over i køleren, er destillatet ødelagt. Så må I starte forfra.
