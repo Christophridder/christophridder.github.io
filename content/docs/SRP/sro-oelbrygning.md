@@ -115,6 +115,24 @@ Vi går fra malt til ethanol i fire skridt:
 > - **0,70:** Ikke alt sukkeret kommer med over i urten. Noget bliver i maltet.
 > - **0,75:** Ikke alt sukkeret i urten kan gære. Ca. 25 % er dextriner. De smager næsten ikke sødt, og gæren kan ikke bruge dem. Så de skal bare ud af regningen.
 
+{{% hint warning %}}
+**"Gang bare med 0,7"**
+
+Måske har I hørt, at man bare skal gange med 0,7. De 0,7 er **udbyttet**: hvor stor en del af maltens sukker, der kommer over i urten. Bryggere bruger tallet, når de regner OG ud fra opskriften (se afsnit 2.2).
+
+Men gang ikke maltmassen med 0,7 alene. Så regner I, som om 70 % af maltet blev til sukker, der kan gære. Det er alt for meget. Med vores kæde bliver det kun ca. 42 %:
+
+$$0{,}80 \cdot 0{,}70 \cdot 0{,}75 = 0{,}42$$
+
+Vores kæde er bedre, fordi den også tager med, at malt ikke er rent sukker, og at dextrinerne ikke kan gære.
+
+**Hurtigt gæt:** Vil I bare have et groft tal, kan I bruge
+
+$$\text{vol\%} \approx (20 \text{ til } 25) \cdot \frac{m(\text{malt})}{V(\text{urt})}$$
+
+med maltet i kg og urten i L. Fx giver 1 kg malt i 5 L urt ca. 4-5 vol%. Det kan I bruge til at tjekke, om jeres resultater er realistiske.
+{{% /hint %}}
+
 **Eksempel:** 1,0 kg malt og 5,0 L urt.
 
 | Skridt | Beregning | Resultat |
@@ -157,10 +175,11 @@ Hele vejledningen med opstilling, pyknometer og et regneeksempel står på [Alko
 3. Fyld destillatet op til **100,0 mL** med demineraliseret vand. Så er alkoholprocenten i destillatet den samme som i øllet.
 4. Vej pyknometeret tomt, med demineraliseret vand og med destillat. Beregn densiteten:
 
-$$\rho(\text{destillat}) = \frac{m(\text{destillat})}{m(\text{vand})} \cdot 0{,}99820\ \tfrac{\text{g}}{\text{mL}}$$
+   $$\rho(\text{destillat}) = \frac{m(\text{destillat})}{m(\text{vand})} \cdot 0{,}99820\ \tfrac{\text{g}}{\text{mL}}$$
+
 5. Slå alkoholprocenten op i tabellen nedenfor.
 
-Her er vands densitet angivet som $\rho_{vand ved 20 °C} = 0{,}99820\ \tfrac{g}{mL}$ som er aflæst i tabellen længere nede. Et pyknometers volumen er meget [præcis men ikke særlig nøjagtig](praecision-noejagtighed). Vi kan altså ikke regne med at det er præcis $5mL$, men vi ved at det er ekstremt nøjagtigt så de to volumina (vand og destillat) er meget ens. 
+Her er vands densitet angivet som $\rho_{vand ved 20 °C} = 0{,}99820\ \tfrac{g}{mL}$ som er aflæst i tabellen længere nede. Et pyknometers volumen er meget [præcis men ikke særlig nøjagtig]({{< relref "/docs/nat/praecision-noejagtighed" >}}). Vi kan altså ikke regne med at det er præcis $5mL$, men vi ved at det er ekstremt nøjagtigt så de to volumina (vand og destillat) er meget ens. 
 
 
 ![Destillationsopstilling med rundkolbe, Liebigkøler og målekolbe i isvand](/img/alkohol/destillation.svg)
@@ -361,3 +380,4 @@ Det er altså den samme kemi, som I laver i laboratoriet. Men husk: Det er ulovl
 - [Alkoholbestemmelse]({{< relref "/docs/kemi/Metoder/alkoholbestemmelse" >}}): hele vejledningen til destillation og pyknometer
 - [Alkoholer]({{< relref "/docs/kemi/emner-b/Organisk/alkohol" >}}): ethanol og andre alkoholer
 - Ølbrygning (Biotech Academy): ligger i ressourcerummet i SRP-notesbogen
+- [Skriv din SRO]({{< relref "skriv-sro" >}}): Om SRO skrivning i naturfag kan du læse her og der er også en oversigt over hvad der skal være i en SRO.

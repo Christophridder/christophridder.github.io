@@ -1,18 +1,20 @@
 ---
-title: SRP
+title: SRP-SRO
 bookCollapseSection: true
 weight: 6
 ---
 
-# SRP – Studieretningsprojekt
+# SRP og SRO
 
-Materiale og inspiration til studieretningsprojektet (og SRO).
+Materiale og inspiration til studieretningsprojektet (SRP) og studieretningsopgaven (SRO).
 
 | Nr. | Side | Indhold |
 |---|---|---|
 | 1 | [Akademisk opgave (SRO og SRP)]({{< relref "akademisk-opgave" >}}) | Videoguide til opbygning, sidehoved/-fod, indholdsfortegnelse, kilder og anslagstælling |
 | 2 | [Idébank – fysik i kombination med andre fag]({{< relref "idebank-srp-fysik" >}}) | Temaer til SRP-emner på tværs af fag og niveauer, samt eksperimentelle muligheder på AU og AAU |
 | 3 | [SRO med ølbrygning]({{< relref "sro-oelbrygning" >}}) | SRO 2.w i biologi og kemi: alkoholindhold i jeres eget øl (gæring, destillation, OG og FG) |
+| 4 | [Skriv din SRO]({{< relref "skriv-sro" >}}) | Kort tjekliste til SRO: formkrav, overskrifter efter SOLO og film om Word |
+| 5 | [Skriv din SRP]({{< relref "skriv-srp" >}}) | Rammer, opbygning, sektionsskift, indholdsfortegnelse, kilder, figurer og tæl tegn |
 
 ---
 
