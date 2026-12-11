@@ -1,0 +1,585 @@
+# Quiz og byt – Italiensk 3: nye ord (98 kort)
+# Print: kun hint (nye ord). Web: svar med verbet i fed.
+# Print-PDF: python3 scripts/quizkort/build_pdf.py italiensk-ord
+
+titel: 'Quiz og byt – Italiensk 3: nye ord'
+maerke_filter: Dansk → italiensk
+print_kun_hint: true
+print_svar_kant: true
+print_kolonner: 2
+print_raekker: 6
+print_skrift: \huge
+print_skrift_lang: \LARGE
+print_lang_graense: 32
+print_svar_hoejde: 9
+print_hint_hoejde: 9
+print_kant_skrift: \small
+typer:
+  let:
+    label: Let
+    farve: 1E8449
+  mellem:
+    label: Mellem
+    farve: D68910
+  svaer:
+    label: Svær
+    farve: C0392B
+kort:
+- nr: 1
+  type: let
+  maerke: → italiensk
+  spm: Min bror bor på landet.
+  svar: Mio fratello **vive** in campagna.
+  hint: il fratello – bror · vivere – bo / leve · la campagna – landet
+- nr: 2
+  type: let
+  maerke: → italiensk
+  spm: Min søster er yngre end mig.
+  svar: Mia sorella **è** più giovane di me.
+  hint: la sorella – søster · giovane – ung
+- nr: 3
+  type: mellem
+  spm: '*I nonni di Ulla abitano vicino al lago.*'
+  svar: Ullas bedsteforældre bor tæt ved søen.
+  hint: i nonni – bedsteforældre · abitare – bo · il lago – sø
+- nr: 4
+  type: mellem
+  maerke: → italiensk
+  spm: Kender du min nabo?
+  svar: '**Conosci** il mio vicino di casa?'
+  hint: conoscere – kende (person) · il vicino di casa – nabo
+- nr: 5
+  type: mellem
+  maerke: → italiensk
+  spm: Vores datter er blevet gift.
+  svar: Nostra figlia si **è sposata**.
+  hint: la figlia – datter · sposarsi – blive gift (essere)
+- nr: 6
+  type: mellem
+  spm: '*Ho conosciuto sua moglie alla festa.*'
+  svar: Jeg mødte hans kone til festen.
+  hint: conoscere → conosciuto (møde første gang) · la moglie – kone
+- nr: 7
+  type: mellem
+  maerke: → italiensk
+  spm: Folk er meget venlige her.
+  svar: La gente **è** molto gentile qui.
+  hint: la gente – folk (ental!) · gentile – venlig
+- nr: 8
+  type: svaer
+  maerke: → italiensk
+  spm: Barnet ligner sin far.
+  svar: Il bambino **somiglia** a suo padre.
+  hint: somigliare a – ligne · il bambino – barn
+- nr: 9
+  type: mellem
+  spm: '*Mio cugino lavora in banca.*'
+  svar: Min fætter arbejder i en bank.
+  hint: il cugino – fætter · la cugina – kusine
+- nr: 10
+  type: mellem
+  maerke: → italiensk
+  spm: Vi inviterede vennerne til middag.
+  svar: '**Abbiamo invitato** gli amici a cena.'
+  hint: invitare – invitere · a cena – til middag
+- nr: 11
+  type: let
+  maerke: → italiensk
+  spm: I dag er jeg glad.
+  svar: Oggi **sono** contento.
+  hint: contento – glad / tilfreds
+- nr: 12
+  type: mellem
+  maerke: → italiensk
+  spm: Hun er bekymret for sin søn.
+  svar: '**È** preoccupata per suo figlio.'
+  hint: preoccupato – bekymret · il figlio – søn
+- nr: 13
+  type: mellem
+  spm: '*Perché sei arrabbiato?*'
+  svar: Hvorfor er du sur?
+  hint: arrabbiato – vred / sur
+- nr: 14
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg er bange for hunde.
+  svar: '**Ho** paura dei cani.'
+  hint: avere paura di – være bange for · il cane – hund
+- nr: 15
+  type: mellem
+  maerke: → italiensk
+  spm: Vi keder os.
+  svar: Ci **annoiamo**.
+  hint: annoiarsi – kede sig
+- nr: 16
+  type: svaer
+  spm: '*Mi manca la mia famiglia.*'
+  svar: Jeg savner min familie.
+  hint: mancare – savne (mi manca = jeg savner)
+- nr: 17
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg savner dig.
+  svar: Mi **manchi**.
+  hint: 'mancare: mi manchi – du mangler mig'
+- nr: 18
+  type: mellem
+  maerke: → italiensk
+  spm: Vi grinede så meget!
+  svar: '**Abbiamo riso** tanto!'
+  hint: ridere → riso – grine
+- nr: 19
+  type: mellem
+  spm: '*La bambina ha pianto tutta la notte.*'
+  svar: Den lille pige græd hele natten.
+  hint: piangere → pianto – græde · la notte – nat
+- nr: 20
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg håber at komme tilbage næste år.
+  svar: '**Spero** di tornare l''anno prossimo.'
+  hint: sperare di – håbe at · l'anno – år
+- nr: 21
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg stoler på dig.
+  svar: Mi **fido** di te.
+  hint: fidarsi di – stole på
+- nr: 22
+  type: svaer
+  spm: '*Si è innamorato di una ragazza di Napoli.*'
+  svar: Han har forelsket sig i en pige fra Napoli.
+  hint: innamorarsi di – forelske sig i · la ragazza – pige
+- nr: 23
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg er træt af at vente.
+  svar: '**Sono** stufo di aspettare.'
+  hint: stufo di – træt af (irriteret)
+- nr: 24
+  type: let
+  maerke: → italiensk
+  spm: Vi spiser ofte fisk.
+  svar: '**Mangiamo** spesso il pesce.'
+  hint: spesso – ofte
+- nr: 25
+  type: mellem
+  maerke: → italiensk
+  spm: Engang imellem går jeg i biografen.
+  svar: Ogni tanto **vado** al cinema.
+  hint: ogni tanto – engang imellem
+- nr: 26
+  type: mellem
+  spm: '*Non bevo mai il caffè la sera.*'
+  svar: Jeg drikker aldrig kaffe om aftenen.
+  hint: non … mai – aldrig
+- nr: 27
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg er lige kommet hjem.
+  svar: '**Sono** appena **tornato** a casa.'
+  hint: appena – lige (netop)
+- nr: 28
+  type: mellem
+  maerke: → italiensk
+  spm: Måske kommer vi i morgen.
+  svar: Forse **veniamo** domani.
+  hint: forse – måske · domani – i morgen
+- nr: 29
+  type: mellem
+  spm: '*Prima mangiamo, poi usciamo.*'
+  svar: Først spiser vi, så går vi ud.
+  hint: prima – først · poi – bagefter / så
+- nr: 30
+  type: svaer
+  maerke: → italiensk
+  spm: Om en uge tager vi på ferie.
+  svar: Tra una settimana **andiamo** in vacanza.
+  hint: la settimana – uge · la vacanza – ferie
+- nr: 31
+  type: mellem
+  maerke: → italiensk
+  spm: Sidste måned var vi på Sicilien.
+  svar: Il mese scorso **siamo stati** in Sicilia.
+  hint: il mese scorso – sidste måned
+- nr: 32
+  type: svaer
+  spm: '*Ci vediamo alla fine del mese.*'
+  svar: Vi ses i slutningen af måneden.
+  hint: la fine – slutning · il mese – måned
+- nr: 33
+  type: mellem
+  maerke: → italiensk
+  spm: Det er sent – lad os gå.
+  svar: '**È** tardi: **andiamo**.'
+  hint: tardi – sent · andiamo! – lad os gå
+- nr: 34
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg har ventet på dig i en time!
+  svar: Ti **aspetto** da un'ora!
+  hint: da + tid → nutid på italiensk
+- nr: 35
+  type: svaer
+  spm: '*Studio l''italiano da due anni.*'
+  svar: Jeg har lært italiensk i to år.
+  hint: da due anni – i to år (nutid!)
+- nr: 36
+  type: let
+  maerke: → italiensk
+  spm: Bjergene er smukke.
+  svar: Le montagne **sono** bellissime.
+  hint: la montagna – bjerg · bellissimo – meget smuk
+- nr: 37
+  type: mellem
+  maerke: → italiensk
+  spm: Vi gik en tur i skoven.
+  svar: '**Abbiamo fatto** una passeggiata nel bosco.'
+  hint: il bosco – skov
+- nr: 38
+  type: mellem
+  spm: '*Il fiume attraversa la città.*'
+  svar: Floden løber gennem byen.
+  hint: il fiume – flod · la città – by
+- nr: 39
+  type: mellem
+  maerke: → italiensk
+  spm: Himlen er blå, og der er ingen skyer.
+  svar: Il cielo **è** azzurro e non **ci sono** nuvole.
+  hint: il cielo – himmel · azzurro – lyseblå · la nuvola – sky
+- nr: 40
+  type: mellem
+  maerke: → italiensk
+  spm: I nat har det sneet.
+  svar: Stanotte **ha nevicato**.
+  hint: nevicare – sne · stanotte – i nat
+- nr: 41
+  type: svaer
+  spm: '*C''è nebbia sull''autostrada.*'
+  svar: Der er tåge på motorvejen.
+  hint: la nebbia – tåge
+- nr: 42
+  type: mellem
+  maerke: → italiensk
+  spm: Stranden er fuld af folk.
+  svar: La spiaggia **è** piena di gente.
+  hint: la spiaggia – strand · pieno di – fuld af
+- nr: 43
+  type: svaer
+  maerke: → italiensk
+  spm: Vi tog båden til øen.
+  svar: '**Abbiamo preso** la barca per l''isola.'
+  hint: la barca – båd · l'isola – ø
+- nr: 44
+  type: mellem
+  spm: '*Fa un caldo terribile oggi.*'
+  svar: Det er frygtelig varmt i dag.
+  hint: terribile – frygtelig
+- nr: 45
+  type: svaer
+  maerke: → italiensk
+  spm: Der kom et tordenvejr, og vi blev våde.
+  svar: '**È arrivato** un temporale e ci **siamo bagnati**.'
+  hint: il temporale – tordenvejr · bagnarsi – blive våd
+- nr: 46
+  type: mellem
+  maerke: → italiensk
+  spm: Solen går ned klokken otte.
+  svar: Il sole **tramonta** alle otto.
+  hint: tramontare – gå ned (sol) · il tramonto – solnedgang
+- nr: 47
+  type: let
+  maerke: → italiensk
+  spm: I dag har jeg fødselsdag.
+  svar: Oggi **è** il mio compleanno.
+  hint: il compleanno – fødselsdag
+- nr: 48
+  type: mellem
+  maerke: → italiensk
+  spm: Vi fejrede Ullas fødselsdag.
+  svar: '**Abbiamo festeggiato** il compleanno di Ulla.'
+  hint: festeggiare – fejre
+- nr: 49
+  type: mellem
+  spm: '*Gli ho regalato un libro.*'
+  svar: Jeg gav ham en bog i gave.
+  hint: regalare – give i gave · gli – (til) ham
+- nr: 50
+  type: mellem
+  maerke: → italiensk
+  spm: Hun fortalte en sjov historie.
+  svar: '**Ha raccontato** una storia divertente.'
+  hint: raccontare – fortælle · divertente – sjov
+- nr: 51
+  type: mellem
+  maerke: → italiensk
+  spm: Vi snakkede hele aftenen.
+  svar: '**Abbiamo chiacchierato** tutta la sera.'
+  hint: chiacchierare – sludre / snakke
+- nr: 52
+  type: svaer
+  spm: '*Abbiamo ballato fino a mezzanotte.*'
+  svar: Vi dansede til midnat.
+  hint: ballare – danse · la mezzanotte – midnat
+- nr: 53
+  type: mellem
+  maerke: → italiensk
+  spm: Om aftenen spiller jeg guitar.
+  svar: La sera **suono** la chitarra.
+  hint: suonare – spille (instrument)
+- nr: 54
+  type: mellem
+  spm: '*Mi piace giocare a carte.*'
+  svar: Jeg kan lide at spille kort.
+  hint: giocare a carte – spille kort (giocare ≠ suonare)
+- nr: 55
+  type: svaer
+  maerke: → italiensk
+  spm: Vi så kampen i fjernsynet.
+  svar: '**Abbiamo guardato** la partita in televisione.'
+  hint: guardare – se (på) · la partita – kamp
+- nr: 56
+  type: mellem
+  maerke: → italiensk
+  spm: Han løber hver morgen.
+  svar: '**Corre** ogni mattina.'
+  hint: correre – løbe
+- nr: 57
+  type: svaer
+  spm: '*È caduto dalla bicicletta, ma sta bene.*'
+  svar: Han faldt af cyklen, men han har det godt.
+  hint: cadere → caduto (essere) · stare bene – have det godt
+- nr: 58
+  type: mellem
+  maerke: → italiensk
+  spm: Hvor er den nærmeste bank?
+  svar: Dov'**è** la banca più vicina?
+  hint: vicino – nær · più vicina – nærmeste
+- nr: 59
+  type: mellem
+  spm: '*Il bagno è in fondo a destra.*'
+  svar: Toilettet er for enden til højre.
+  hint: il bagno – toilet / bad · in fondo – for enden
+- nr: 60
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg leder efter et billigt hotel.
+  svar: '**Cerco** un albergo economico.'
+  hint: cercare – lede efter · economico – billig
+- nr: 61
+  type: mellem
+  maerke: → italiensk
+  spm: Gaden er meget larmende om natten.
+  svar: La strada **è** molto rumorosa di notte.
+  hint: rumoroso – larmende · di notte – om natten
+- nr: 62
+  type: svaer
+  spm: '*Hanno costruito un nuovo ponte.*'
+  svar: De har bygget en ny bro.
+  hint: costruire – bygge
+- nr: 63
+  type: mellem
+  maerke: → italiensk
+  spm: Pladsen er tom om morgenen.
+  svar: La piazza **è** vuota la mattina.
+  hint: vuoto – tom
+- nr: 64
+  type: mellem
+  maerke: → italiensk
+  spm: Kirken er meget gammel.
+  svar: La chiesa **è** molto antica.
+  hint: antico – gammel (historisk) · vecchio – gammel (ting / person)
+- nr: 65
+  type: svaer
+  spm: '*Questo quartiere è cambiato molto.*'
+  svar: Dette kvarter har ændret sig meget.
+  hint: il quartiere – kvarter · cambiare (om sig selv) → essere
+- nr: 66
+  type: mellem
+  maerke: → italiensk
+  spm: Hvem har nøglen til porten?
+  svar: Chi **ha** la chiave del portone?
+  hint: il portone – port / hoveddør
+- nr: 67
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg sparer op til en ny bil.
+  svar: '**Risparmio** per una macchina nuova.'
+  hint: risparmiare – spare (op)
+- nr: 68
+  type: svaer
+  spm: '*Mi presti dieci euro?*'
+  svar: Vil du låne mig ti euro?
+  hint: prestare – låne ud
+- nr: 69
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg har allerede givet pengene tilbage.
+  svar: '**Ho** già **restituito** i soldi.'
+  hint: restituire – give tilbage
+- nr: 70
+  type: mellem
+  maerke: → italiensk
+  spm: Han tjener godt.
+  svar: '**Guadagna** bene.'
+  hint: guadagnare – tjene (penge)
+- nr: 71
+  type: mellem
+  spm: '*Mia figlia cerca lavoro.*'
+  svar: Min datter søger arbejde.
+  hint: cercare lavoro – søge arbejde
+- nr: 72
+  type: svaer
+  maerke: → italiensk
+  spm: De solgte huset sidste år.
+  svar: '**Hanno venduto** la casa l''anno scorso.'
+  hint: vendere – sælge · l'anno scorso – sidste år
+- nr: 73
+  type: mellem
+  maerke: → italiensk
+  spm: Mødet begynder klokken ni.
+  svar: La riunione **comincia** alle nove.
+  hint: la riunione – møde · cominciare – begynde
+- nr: 74
+  type: svaer
+  spm: '*Ho deciso di cambiare lavoro.*'
+  svar: Jeg har besluttet at skifte job.
+  hint: decidere → deciso · cambiare – skifte
+- nr: 75
+  type: mellem
+  maerke: → italiensk
+  spm: Kan du hjælpe mig?
+  svar: Mi **puoi** aiutare?
+  hint: aiutare – hjælpe
+- nr: 76
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg har lavet en fejl.
+  svar: '**Ho sbagliato**.'
+  hint: sbagliare – tage fejl / lave en fejl
+- nr: 77
+  type: let
+  maerke: → italiensk
+  spm: Jeg har hovedpine.
+  svar: '**Ho** mal di testa.'
+  hint: avere mal di … – have ondt i · la testa – hoved
+- nr: 78
+  type: mellem
+  maerke: → italiensk
+  spm: Mine fødder gør ondt.
+  svar: Mi **fanno** male i piedi.
+  hint: fare male – gøre ondt · il piede – fod
+- nr: 79
+  type: mellem
+  spm: '*Mi lavo le mani prima di mangiare.*'
+  svar: Jeg vasker hænder, før jeg spiser.
+  hint: la mano (le mani) – hånd · prima di – før
+- nr: 80
+  type: mellem
+  maerke: → italiensk
+  spm: Hun har blå øjne.
+  svar: '**Ha** gli occhi azzurri.'
+  hint: l'occhio (gli occhi) – øje
+- nr: 81
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg klædte mig hurtigt på.
+  svar: Mi **sono vestito** in fretta.
+  hint: vestirsi – klæde sig på · in fretta – hurtigt
+- nr: 82
+  type: svaer
+  spm: '*Mi sono svegliato con il mal di gola.*'
+  svar: Jeg vågnede med ondt i halsen.
+  hint: svegliarsi – vågne · la gola – hals
+- nr: 83
+  type: mellem
+  maerke: → italiensk
+  spm: Taskerne er for tunge.
+  svar: Le borse **sono** troppo pesanti.
+  hint: pesante – tung · leggero – let
+- nr: 84
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg sover dårligt, når det er varmt.
+  svar: '**Dormo** male quando **fa** caldo.'
+  hint: male – dårligt
+- nr: 85
+  type: let
+  maerke: → italiensk
+  spm: Det er rigtigt!
+  svar: '**È** vero!'
+  hint: vero – sand / rigtig
+- nr: 86
+  type: mellem
+  maerke: → italiensk
+  spm: Det tror jeg ikke.
+  svar: Non **credo**.
+  hint: credere – tro
+- nr: 87
+  type: mellem
+  spm: '*Mi sembra una buona idea.*'
+  svar: Det lyder som en god idé.
+  hint: sembrare – virke / synes (mi sembra)
+- nr: 88
+  type: mellem
+  maerke: → italiensk
+  spm: Det gør ikke noget.
+  svar: Non **importa**.
+  hint: importare – betyde noget
+- nr: 89
+  type: mellem
+  maerke: → italiensk
+  spm: Det er nok, tak!
+  svar: '**Basta**, grazie!'
+  hint: bastare – være nok
+- nr: 90
+  type: svaer
+  spm: '*Purtroppo non posso venire.*'
+  svar: Desværre kan jeg ikke komme.
+  hint: purtroppo – desværre
+- nr: 91
+  type: mellem
+  maerke: → italiensk
+  spm: Heldigvis fandt vi et bord.
+  svar: Per fortuna **abbiamo trovato** un tavolo.
+  hint: per fortuna – heldigvis
+- nr: 92
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg kan ikke huske hans navn.
+  svar: Non mi **ricordo** il suo nome.
+  hint: ricordarsi – huske · il nome – navn
+- nr: 93
+  type: mellem
+  spm: '*Davvero? Non ci credo!*'
+  svar: Virkelig? Det tror jeg ikke på!
+  hint: davvero – virkelig · crederci – tro på det
+- nr: 94
+  type: svaer
+  maerke: → italiensk
+  spm: Hvad tænker du på?
+  svar: A che cosa **pensi**?
+  hint: pensare a – tænke på
+- nr: 95
+  type: mellem
+  maerke: → italiensk
+  spm: Han forklarede vejen meget godt.
+  svar: '**Ha spiegato** la strada molto bene.'
+  hint: spiegare – forklare
+- nr: 96
+  type: svaer
+  spm: '*Insomma, è andata bene.*'
+  svar: Kort sagt gik det godt.
+  hint: insomma – kort sagt · andare bene – gå godt
+- nr: 97
+  type: svaer
+  maerke: → italiensk
+  spm: Selvom det regner, går vi ud.
+  svar: Anche se **piove**, **usciamo**.
+  hint: anche se – selvom
+- nr: 98
+  type: mellem
+  maerke: → italiensk
+  spm: Vi takkede værten.
+  svar: '**Abbiamo ringraziato** il padrone di casa.'
+  hint: ringraziare – takke · il padrone di casa – vært

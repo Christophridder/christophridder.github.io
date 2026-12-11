@@ -94,14 +94,6 @@ forloeb:
         lektier: "Læs afsnittene om energi, effekt og energiformer regn opgave 1-3 i noterne"
         eksp: [fysik/C-Eksp/blypose]
 
-      - dato: 2026-11-24
-        modul: 2
-        emne: "Energiformer Ekin og Epot"
-        indhold: |
-        materialer: ["energi-grundlag"]
-        lektier: "Læs øvelsesvejledningen"
-        eksp: [fysik/C-Eksp/nyttevirkning]
-
       - dato: 2026-11-30
         modul: 4
         emne: "Varmekapacitet"
@@ -110,15 +102,24 @@ forloeb:
           - Vand og sand
         materialer: ["energi-grundlag"]
         lektier: "Lav opgave 4-6"
+        eksp: [fysik/C-Eksp/nyttevirkning]
 
       - dato: 2026-12-02
         modul: 2
-        emne: "Nyttevirkning"
+        emne: "Varmekapacitet"
         indhold: |
-          Eksperiment med energimåler
+          Eksperiment med energimåler bestemmelse af c_vand
         materialer: ["nyttevirkning"]
         lektier: "Læs teorien i Nyttevirkning"
-        eksp: [fysik/C-Eksp/nyttevirkning]
+        eksp: [fysik/C-Eksp/varmekapacitet]
+
+      - dato: 2026-12-04
+        modul: 4
+        emne: "Vands opvarmingskurve"
+        indhold: |
+          Eksperiment med energimåler bestemmelse af c_vand
+        materialer: ["Energi"]
+        eksp: [smeltevarme-og-fordampningsvarme]
 
       - dato: 2026-12-11
         modul: 2
@@ -127,13 +128,13 @@ forloeb:
           - Databehandling
           - Fejlkilder
         materialer: ["nyttevirkning"]
-        lektier: "Færdiggør journal"
+        lektier: "Beregned isens smeltevarme"
 
       - dato: 2026-12-16
         modul: 1
         emne: "Flammetemperatur"
         indhold: |
-        materialer: []
+        materialer: ["Flammetemperatur"]
         lektier: ""
         eksp: [fysik/C-Eksp/flammetemperatur]
 
@@ -154,11 +155,11 @@ forloeb:
 
       - dato: 2027-02-08
         modul: 4
-        emne: "Smelte- og fordampningsvarme"
+        emne: ""
         indhold: |
         materialer: []
         lektier: ""
-        eksp: [fysik/C-Eksp/smeltevarme-og-fordampningsvarme]
+        eksp: []
 
       - dato: 2027-02-10
         modul: 2

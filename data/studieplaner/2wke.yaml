@@ -203,6 +203,24 @@ forloeb:
           Opsamling på sidste modul
         lektier: "skriv journalen færdig "
 
+  - navn: "Organisk kemi – alkoholer"
+    side: "alkohol"                  # slug til forløbets emneside (valgfri)
+    moduler:
+      - dato: 2026-12-11
+        modul:
+        emne: "Alkoholbestemmelse med pyknometer"
+        tekst: "Vi destillerede hvidvin og bestemte alkoholindholdet med pyknometer"
+        materialer: ["alkoholbestemmelse", "alkohol"]
+        indhold: |
+          - Destillation af hvidvin
+          - Densitet med pyknometer og omregning til alkoholprocent
+        eksp:
+          - side: "alkoholbestemmelse"
+            navn: "Alkoholbestemmelse med pyknometer"
+            timer: 2
+            aflevering: "J i Lectio"
+            eksamen: "ja"
+
 # Eksperimenter fra tidligere skoleår (vises i eksperimentlisten)
 tidligere:
   - aar: "1g · 2025/26"

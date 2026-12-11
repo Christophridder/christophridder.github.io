@@ -43,6 +43,11 @@ SKRIFT = data.get("print_skrift", r"\Large")            # skriftstørrelse til s
 SKRIFT_LANG = data.get("print_skrift_lang", SKRIFT)     # ... når spørgsmålet er langt
 LANG_GRAENSE = int(data.get("print_lang_graense", 10**6))  # antal tegn før SKRIFT_LANG bruges
 STRIBE = 9.0 if KUN_HINT else 16.0          # højde på feltet nederst (mm)
+SVAR_KANT = bool(data.get("print_svar_kant"))  # print: hint lidt oppe, svaret helt ude i kanten (kan dækkes med en finger)
+SK = float(data.get("print_svar_hoejde", 8.0)) if SVAR_KANT else 0.0   # højde på svar-kanten (mm)
+if SVAR_KANT:
+    STRIBE = float(data.get("print_hint_hoejde", 8.0))
+KANT_SKRIFT = data.get("print_kant_skrift", r"\small")   # skrift i hint og svar (svar-kant-layout)
 pages = []
 kort = sorted(data["kort"], key=lambda k: k["nr"])
 for i in range(0, len(kort), PR_SIDE):
@@ -63,7 +68,7 @@ def card(k, col, row):
     if har_bill:
         bh = 52 if uden_svar else 37
         bill = rf"\par\vspace{{1mm}}\centering\includegraphics[height={bh}mm,width=90mm,keepaspectratio]{{{os.path.join(IMG, k['billede'])}.pdf}}"
-    body = (rf"\begin{{minipage}}[t][{H-(10 if uden_svar else STRIBE+8):.1f}mm][t]{{{W-10:.1f}mm}}{badge}\par\vspace{{{1.5 if har_bill else (2 if KUN_HINT else 4)}mm}}"
+    body = (rf"\begin{{minipage}}[t][{H-(10 if uden_svar else STRIBE+SK+8):.1f}mm][t]{{{W-10:.1f}mm}}{badge}\par\vspace{{{1.5 if har_bill else (0.8 if SVAR_KANT else (2 if KUN_HINT else 4))}mm}}"
             rf"{{{spm_str}\raggedright {tex(k['spm'])}\par}}{bill}\end{{minipage}}")
     if uden_svar:
         return rf"""
@@ -76,6 +81,20 @@ def card(k, col, row):
                    + (rf"\par\vspace{{0.6mm}}{{\scriptsize\color{{black!65}}\textbf{{Hint:}} {tex(k['hint'])}}}" if k.get('hint') else ""))
     else:  # kun hint (fx flashcards uden svar)
         indhold = rf"\textbf{{Hint:}} {tex(k.get('hint', ''))}"
+    if SVAR_KANT:
+        rå = re.sub(r"<[^>]+>", "", str(k.get("svar", "")).split("<br>")[0]).strip()
+        hint_box = (rf"\rotatebox{{180}}{{\begin{{minipage}}[c][{STRIBE-2:.0f}mm][c]{{{W-14:.1f}mm}}" + KANT_SKRIFT + r"\raggedright "
+                    + tex(k.get("hint", "")) + r"\end{minipage}}")
+        svar_box = (rf"\rotatebox{{180}}{{\begin{{minipage}}[c][{SK-1:.0f}mm][c]{{{W-14:.1f}mm}}" + KANT_SKRIFT + r"\raggedright\color{black!80} "
+                    + tex(rå) + r"\end{minipage}}")
+        top = y0 + H - 2 - SK          # overkant af svar-kanten
+        return rf"""
+\node[anchor=north west,inner sep=0] at ([xshift={x0+5}mm,yshift=-{y0+3}mm]current page.north west) {{{body}}};
+\fill[svarbg] ([xshift={x0+3}mm,yshift=-{top-1}mm]current page.north west) rectangle ([xshift={x0+W-3}mm,yshift=-{top-1-STRIBE}mm]current page.north west);
+\node[anchor=center,inner sep=0] at ([xshift={x0+W/2}mm,yshift=-{top-1-STRIBE/2}mm]current page.north west) {{{hint_box}}};
+\draw[black!25,line width=0.3pt] ([xshift={x0+3}mm,yshift=-{top}mm]current page.north west) -- ([xshift={x0+W-3}mm,yshift=-{top}mm]current page.north west);
+\node[anchor=center,inner sep=0] at ([xshift={x0+W/2}mm,yshift=-{top+SK/2}mm]current page.north west) {{{svar_box}}};
+"""
     svar = (rf"\rotatebox{{180}}{{\begin{{minipage}}[c][{STRIBE-2:.0f}mm][c]{{{W-14:.1f}mm}}\footnotesize\raggedright"
             + indhold + r"\end{minipage}}")
     return rf"""

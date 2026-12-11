@@ -1,0 +1,588 @@
+# Quiz og byt – Italiensk 2: passato prossimo (98 kort)
+# Print: kun hint (nye ord). Web: svar med verbet i fed.
+# Print-PDF: python3 scripts/quizkort/build_pdf.py italiensk-passato
+
+titel: 'Quiz og byt – Italiensk 2: passato prossimo'
+maerke_filter: Dansk → italiensk
+print_kun_hint: true
+print_svar_kant: true
+print_kolonner: 2
+print_raekker: 6
+print_skrift: \huge
+print_skrift_lang: \LARGE
+print_lang_graense: 32
+print_svar_hoejde: 9
+print_hint_hoejde: 9
+print_kant_skrift: \small
+typer:
+  let:
+    label: Let
+    farve: 1E8449
+  mellem:
+    label: Mellem
+    farve: D68910
+  svaer:
+    label: Svær
+    farve: C0392B
+kort:
+- nr: 1
+  type: let
+  maerke: → italiensk
+  spm: I går spiste vi på en trattoria.
+  svar: Ieri **abbiamo mangiato** in una trattoria.
+  hint: mangiare → avere + mangiato
+- nr: 2
+  type: let
+  maerke: → italiensk
+  spm: Jeg købte to billetter.
+  svar: '**Ho comprato** due biglietti.'
+  hint: comprare → ho comprato
+- nr: 3
+  type: let
+  spm: '*Abbiamo aspettato il treno per venti minuti.*'
+  svar: Vi ventede på toget i tyve minutter.
+  hint: aspettare – vente
+- nr: 4
+  type: let
+  maerke: → italiensk
+  spm: Hvad købte du?
+  svar: Che cosa **hai comprato**?
+  hint: tu → hai
+- nr: 5
+  type: let
+  maerke: → italiensk
+  spm: I aftes lavede Ulla mad.
+  svar: Ieri sera Ulla **ha cucinato**.
+  hint: cucinare – lave mad · ieri sera – i aftes
+- nr: 6
+  type: let
+  spm: '*Hai dormito bene?*'
+  svar: Har du sovet godt?
+  hint: dormire – sove
+- nr: 7
+  type: let
+  maerke: → italiensk
+  spm: Vi betalte med kort.
+  svar: '**Abbiamo pagato** con la carta.'
+  hint: pagare → pagato
+- nr: 8
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg tog toget til Bologna.
+  svar: '**Ho preso** il treno per Bologna.'
+  hint: prendere → preso
+- nr: 9
+  type: mellem
+  maerke: → italiensk
+  spm: Hvad lavede I i går?
+  svar: Che cosa **avete fatto** ieri?
+  hint: fare → fatto · voi → avete
+- nr: 10
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg har ikke set filmen.
+  svar: Non **ho visto** il film.
+  hint: vedere → visto
+- nr: 11
+  type: mellem
+  spm: '*Ha detto che arriva tardi.*'
+  svar: Hun sagde, at hun kommer sent.
+  hint: dire → detto
+- nr: 12
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg har læst bogen to gange.
+  svar: '**Ho letto** il libro due volte.'
+  hint: leggere → letto · la volta – gang
+- nr: 13
+  type: mellem
+  maerke: → italiensk
+  spm: Vi drak en kaffe ved disken.
+  svar: '**Abbiamo bevuto** un caffè al banco.'
+  hint: bere → bevuto
+- nr: 14
+  type: mellem
+  maerke: → italiensk
+  spm: Hvem åbnede vinduet?
+  svar: Chi **ha aperto** la finestra?
+  hint: aprire → aperto
+- nr: 15
+  type: mellem
+  maerke: → italiensk
+  spm: Butikken lukkede klokken syv.
+  svar: Il negozio **ha chiuso** alle sette.
+  hint: chiudere → chiuso · il negozio – butik
+- nr: 16
+  type: mellem
+  spm: '*Ho messo le chiavi nella borsa.*'
+  svar: Jeg lagde nøglerne i tasken.
+  hint: mettere → messo · la borsa – taske
+- nr: 17
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg skrev en besked til Ulla.
+  svar: '**Ho scritto** un messaggio a Ulla.'
+  hint: scrivere → scritto
+- nr: 18
+  type: mellem
+  maerke: → italiensk
+  spm: Vi gik på markedet.
+  svar: '**Siamo andati** al mercato.'
+  hint: andare → essere! · vi → andati
+- nr: 19
+  type: mellem
+  maerke: → italiensk
+  spm: Toget kørte klokken otte.
+  svar: Il treno **è partito** alle otto.
+  hint: partire → essere
+- nr: 20
+  type: mellem
+  maerke: → italiensk
+  spm: Ulla kom sent hjem.
+  svar: Ulla **è tornata** a casa tardi.
+  hint: tornare → essere · Ulla → tornata
+- nr: 21
+  type: mellem
+  spm: '*Siamo arrivati a Bologna alle dieci.*'
+  svar: Vi ankom til Bologna klokken ti.
+  hint: arrivare → essere
+- nr: 22
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg gik ud for at handle.
+  svar: '**Sono uscito** a fare la spesa.'
+  hint: 'uscire → essere · (Ulla: uscita)'
+- nr: 23
+  type: mellem
+  maerke: → italiensk
+  spm: Vi blev hjemme hele dagen.
+  svar: '**Siamo rimasti** a casa tutto il giorno.'
+  hint: rimanere → rimasto (essere)
+- nr: 24
+  type: mellem
+  spm: '*Sei stato in Italia?*'
+  svar: Har du været i Italien?
+  hint: essere → stato (med essere)
+- nr: 25
+  type: mellem
+  maerke: → italiensk
+  spm: Vi stod af ved det næste stoppested.
+  svar: '**Siamo scesi** alla fermata successiva.'
+  hint: scendere → sceso (essere)
+- nr: 26
+  type: mellem
+  maerke: → italiensk
+  spm: Hun steg på bussen.
+  svar: '**È salita** sull''autobus.'
+  hint: salire → essere · hun → salita
+- nr: 27
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg stod op klokken syv.
+  svar: Mi **sono alzato** alle sette.
+  hint: 'alzarsi → essere · (Ulla: alzata)'
+- nr: 28
+  type: svaer
+  maerke: → italiensk
+  spm: Ulla faldt i søvn med det samme.
+  svar: Ulla si **è addormentata** subito.
+  hint: addormentarsi → essere · Ulla → -a
+- nr: 29
+  type: svaer
+  spm: '*Ci siamo divertiti molto.*'
+  svar: Vi morede os meget.
+  hint: divertirsi – more sig
+- nr: 30
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg glemte paraplyen.
+  svar: '**Ho dimenticato** l''ombrello.'
+  hint: 'dimenticare → avere (men: mi sono dimenticato di …)'
+- nr: 31
+  type: mellem
+  maerke: → italiensk
+  spm: Vi bestilte et bord til to.
+  svar: '**Abbiamo prenotato** un tavolo per due.'
+  hint: prenotare – bestille
+- nr: 32
+  type: mellem
+  maerke: → italiensk
+  spm: Tjeneren anbefalede fisken.
+  svar: Il cameriere **ha consigliato** il pesce.
+  hint: consigliare – anbefale · il pesce – fisk
+- nr: 33
+  type: mellem
+  spm: '*Ho preso il piatto del giorno.*'
+  svar: Jeg tog dagens ret.
+  hint: prendere → preso
+- nr: 34
+  type: mellem
+  maerke: → italiensk
+  spm: Vi delte en flaske rødvin.
+  svar: '**Abbiamo diviso** una bottiglia di rosso.'
+  hint: dividere → diviso
+- nr: 35
+  type: svaer
+  maerke: → italiensk
+  spm: Hvor meget kostede middagen?
+  svar: Quanto **è costata** la cena?
+  hint: costare → essere! · la cena → costata
+- nr: 36
+  type: svaer
+  spm: '*Il conto è stato più caro del previsto.*'
+  svar: Regningen var dyrere end ventet.
+  hint: del previsto – end ventet
+- nr: 37
+  type: svaer
+  maerke: → italiensk
+  spm: Vi brugte for mange penge.
+  svar: '**Abbiamo speso** troppi soldi.'
+  hint: spendere → speso · i soldi – penge
+- nr: 38
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg kunne godt lide maden.
+  svar: Il cibo mi **è piaciuto**.
+  hint: piacere → essere · il cibo → piaciuto
+- nr: 39
+  type: svaer
+  maerke: → italiensk
+  spm: Vi kunne godt lide de små restauranter.
+  svar: Ci **sono piaciuti** i piccoli ristoranti.
+  hint: piacere → essere · flertal → piaciuti
+- nr: 40
+  type: mellem
+  maerke: → italiensk
+  spm: Vi ankom til hotellet om aftenen.
+  svar: '**Siamo arrivati** in albergo la sera.'
+  hint: arrivare → essere · l'albergo – hotel
+- nr: 41
+  type: mellem
+  spm: '*Hanno perso la nostra prenotazione.*'
+  svar: De har mistet vores reservation.
+  hint: perdere → perso
+- nr: 42
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg bad om et andet værelse.
+  svar: '**Ho chiesto** un''altra camera.'
+  hint: chiedere → chiesto
+- nr: 43
+  type: mellem
+  maerke: → italiensk
+  spm: Receptionisten svarede ikke.
+  svar: Il receptionist non **ha risposto**.
+  hint: rispondere → risposto
+- nr: 44
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg tændte lyset og slukkede fjernsynet.
+  svar: '**Ho acceso** la luce e **ho spento** la televisione.'
+  hint: accendere → acceso · spegnere → spento
+- nr: 45
+  type: mellem
+  spm: '*Abbiamo lasciato le valigie alla reception.*'
+  svar: Vi lod kufferterne stå i receptionen.
+  hint: lasciare – lade stå
+- nr: 46
+  type: svaer
+  maerke: → italiensk
+  spm: Hvornår tog I af sted?
+  svar: Quando **siete partiti**?
+  hint: partire → essere · voi → partiti
+- nr: 47
+  type: svaer
+  spm: '*Ci è voluta un''ora per arrivare.*'
+  svar: Det tog en time at komme frem.
+  hint: volerci → essere · un'ora → voluta
+- nr: 48
+  type: svaer
+  maerke: → italiensk
+  spm: Hvad skete der?
+  svar: Che cosa **è successo**?
+  hint: succedere → successo (essere)
+- nr: 49
+  type: mellem
+  maerke: → italiensk
+  spm: Vi så Colosseum.
+  svar: '**Abbiamo visto** il Colosseo.'
+  hint: vedere → visto
+- nr: 50
+  type: svaer
+  maerke: → italiensk
+  spm: Vi gik ind i kirken.
+  svar: '**Siamo entrati** in chiesa.'
+  hint: entrare → essere
+- nr: 51
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg prøvede en jakke.
+  svar: '**Ho provato** una giacca.'
+  hint: provare – prøve · la giacca – jakke
+- nr: 52
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg købte den (jakken).
+  svar: L'**ho comprata**.
+  hint: la giacca → l'ho comprata (-a!)
+- nr: 53
+  type: svaer
+  maerke: → italiensk
+  spm: Hvor er mine nøgler? – Jeg har lagt dem på bordet.
+  svar: Dove sono le mie chiavi? – Le **ho messe** sul tavolo.
+  hint: le chiavi → le ho messe (-e!)
+- nr: 54
+  type: svaer
+  spm: '*Le mele? Ne ho comprate tre.*'
+  svar: Æblerne? Jeg købte tre.
+  hint: ne + tre mele → comprate
+- nr: 55
+  type: mellem
+  maerke: → italiensk
+  spm: Vi lejede en bil i Bologna.
+  svar: '**Abbiamo noleggiato** una macchina a Bologna.'
+  hint: noleggiare – leje
+- nr: 56
+  type: mellem
+  maerke: → italiensk
+  spm: Ulla kørte hele dagen.
+  svar: Ulla **ha guidato** tutto il giorno.
+  hint: guidare – køre (bil)
+- nr: 57
+  type: svaer
+  spm: '*Abbiamo perso la strada due volte.*'
+  svar: Vi kørte forkert to gange.
+  hint: perdere la strada – fare vild
+- nr: 58
+  type: mellem
+  maerke: → italiensk
+  spm: Ved lyskrydset drejede vi til højre.
+  svar: Al semaforo **abbiamo girato** a destra.
+  hint: girare – dreje
+- nr: 59
+  type: svaer
+  maerke: → italiensk
+  spm: Vi gik over broen.
+  svar: '**Abbiamo attraversato** il ponte.'
+  hint: attraversare → avere · il ponte – bro
+- nr: 60
+  type: mellem
+  maerke: → italiensk
+  spm: Vi ladede bilen ved en ladestander.
+  svar: '**Abbiamo ricaricato** la macchina a una colonnina.'
+  hint: ricaricare – lade op · la colonnina
+- nr: 61
+  type: svaer
+  spm: '*Ulla ha preso una multa per eccesso di velocità.*'
+  svar: Ulla fik en fartbøde.
+  hint: la multa – bøde · l'eccesso di velocità – for høj fart
+- nr: 62
+  type: svaer
+  maerke: → italiensk
+  spm: Hvor parkerede du bilen?
+  svar: Dove **hai parcheggiato** la macchina?
+  hint: parcheggiare – parkere
+- nr: 63
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg betalte for parkeringen.
+  svar: '**Ho pagato** il parcheggio.'
+  hint: il parcheggio – parkering
+- nr: 64
+  type: mellem
+  spm: '*Siamo partiti presto per evitare il traffico.*'
+  svar: Vi tog tidligt af sted for at undgå trafikken.
+  hint: evitare – undgå
+- nr: 65
+  type: let
+  maerke: → italiensk
+  spm: Jeg vaskede op.
+  svar: '**Ho lavato** i piatti.'
+  hint: lavare i piatti – vaske op
+- nr: 66
+  type: mellem
+  maerke: → italiensk
+  spm: Hvem tog skraldet ud?
+  svar: Chi **ha portato** fuori la spazzatura?
+  hint: portare fuori – tage ud
+- nr: 67
+  type: mellem
+  spm: '*Ho steso i panni sul balcone.*'
+  svar: Jeg hængte tøjet til tørre på altanen.
+  hint: stendere → steso
+- nr: 68
+  type: svaer
+  maerke: → italiensk
+  spm: Ulla vandede blomsterne, og jeg støvsugede.
+  svar: Ulla **ha annaffiato** i fiori e io **ho passato** l'aspirapolvere.
+  hint: annaffiare – vande · passare l'aspirapolvere
+- nr: 69
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg kom pastaen i for sent.
+  svar: '**Ho buttato** la pasta troppo tardi.'
+  hint: buttare la pasta – komme pastaen i
+- nr: 70
+  type: svaer
+  spm: '*Si è rotta la lavatrice.*'
+  svar: Vaskemaskinen er gået i stykker.
+  hint: rompersi → rotto (essere) · → rotta
+- nr: 71
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg åbnede en flaske vin.
+  svar: '**Ho aperto** una bottiglia di vino.'
+  hint: aprire → aperto
+- nr: 72
+  type: svaer
+  maerke: → italiensk
+  spm: Der er ikke mere mælk – jeg har drukket det hele.
+  svar: 'Non c''è più latte: l''**ho bevuto** tutto.'
+  hint: bere → bevuto · lo → l'
+- nr: 73
+  type: mellem
+  maerke: → italiensk
+  spm: I går ringede jeg til min mor.
+  svar: Ieri **ho chiamato** mia madre.
+  hint: chiamare – ringe til
+- nr: 74
+  type: mellem
+  spm: '*Mi hai mandato il messaggio?*'
+  svar: Sendte du mig beskeden?
+  hint: mandare – sende
+- nr: 75
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg har ikke hørt noget.
+  svar: Non **ho sentito** niente.
+  hint: sentire → sentito (avere)
+- nr: 76
+  type: mellem
+  maerke: → italiensk
+  spm: Hvad sagde du?
+  svar: Che cosa **hai detto**?
+  hint: dire → detto
+- nr: 77
+  type: svaer
+  spm: '*Non ho capito niente!*'
+  svar: Jeg forstod ingenting!
+  hint: capire → capito
+- nr: 78
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg mødte Marco på torvet.
+  svar: '**Ho incontrato** Marco in piazza.'
+  hint: incontrare – møde · la piazza – torv
+- nr: 79
+  type: svaer
+  maerke: → italiensk
+  spm: Vi så hinanden i går.
+  svar: Ci **siamo visti** ieri.
+  hint: vedersi → essere · → visti
+- nr: 80
+  type: svaer
+  spm: '*Ulla si è dimenticata di chiamarmi.*'
+  svar: Ulla glemte at ringe til mig.
+  hint: dimenticarsi di → essere · Ulla → -a
+- nr: 81
+  type: svaer
+  maerke: → italiensk
+  spm: Undskyld, jeg kom for sent.
+  svar: Scusa, **sono arrivato** in ritardo.
+  hint: arrivare → essere · in ritardo – for sent
+- nr: 82
+  type: svaer
+  maerke: → italiensk
+  spm: Hvorfor kom I ikke?
+  svar: Perché non **siete venuti**?
+  hint: venire → venuto (essere)
+- nr: 83
+  type: mellem
+  spm: '*Hai già mangiato?*'
+  svar: Har du allerede spist?
+  hint: già – allerede (står i midten)
+- nr: 84
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg har aldrig været i Napoli.
+  svar: Non **sono** mai **stato** a Napoli.
+  hint: essere → stato · non … mai – aldrig
+- nr: 85
+  type: svaer
+  maerke: → italiensk
+  spm: Hvor længe blev I i Rom?
+  svar: Quanto tempo **siete rimasti** a Roma?
+  hint: rimanere → rimasto (essere)
+- nr: 86
+  type: mellem
+  maerke: → italiensk
+  spm: I går arbejdede jeg hjemmefra.
+  svar: Ieri **ho lavorato** da casa.
+  hint: lavorare da casa – arbejde hjemmefra
+- nr: 87
+  type: mellem
+  spm: '*Ulla ha finito di lavorare alle quattro.*'
+  svar: Ulla fik fri klokken fire.
+  hint: finire → finito
+- nr: 88
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg underviste i fysik hele formiddagen.
+  svar: '**Ho insegnato** fisica tutta la mattina.'
+  hint: insegnare – undervise · la mattina – formiddag
+- nr: 89
+  type: mellem
+  maerke: → italiensk
+  spm: Vi cyklede langs havet.
+  svar: '**Siamo andati** in bici lungo il mare.'
+  hint: andare → essere · in bici – på cykel
+- nr: 90
+  type: mellem
+  spm: '*Abbiamo fatto una passeggiata dopo cena.*'
+  svar: Vi gik en tur efter aftensmaden.
+  hint: fare → fatto
+- nr: 91
+  type: svaer
+  maerke: → italiensk
+  spm: Museet lukkede tidligt, så vi gik på café.
+  svar: Il museo **ha chiuso** presto, quindi **siamo andati** al bar.
+  hint: chiudere → chiuso · il bar – café
+- nr: 92
+  type: svaer
+  spm: '*Ci siamo seduti all''ombra e ci siamo riposati.*'
+  svar: Vi satte os i skyggen og hvilede os.
+  hint: sedersi → seduto · riposarsi
+- nr: 93
+  type: mellem
+  maerke: → italiensk
+  spm: Hvad viste de i biografen?
+  svar: Che cosa **hanno dato** al cinema?
+  hint: dare → dato
+- nr: 94
+  type: svaer
+  maerke: → italiensk
+  spm: Vi vandt en flaske vin i lotteriet.
+  svar: '**Abbiamo vinto** una bottiglia di vino alla lotteria.'
+  hint: vincere → vinto
+- nr: 95
+  type: mellem
+  spm: '*Ho fatto molte foto.*'
+  svar: Jeg tog mange billeder.
+  hint: fare una foto – tage et billede
+- nr: 96
+  type: svaer
+  maerke: → italiensk
+  spm: Hun bød os på en kaffe.
+  svar: Ci **ha offerto** un caffè.
+  hint: offrire → offerto
+- nr: 97
+  type: svaer
+  maerke: → italiensk
+  spm: Vi sov til klokken ni.
+  svar: '**Abbiamo dormito** fino alle nove.'
+  hint: dormire → avere · fino a – til
+- nr: 98
+  type: svaer
+  spm: '*È stata una bella giornata!*'
+  svar: Det var en dejlig dag!
+  hint: essere → stata (la giornata)

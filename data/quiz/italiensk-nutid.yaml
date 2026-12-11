@@ -1,0 +1,583 @@
+# Quiz og byt – Italiensk 1: hverdag i nutid (98 kort)
+# Print: kun hint (nye ord). Web: svar med verbet i fed.
+# Print-PDF: python3 scripts/quizkort/build_pdf.py italiensk-nutid
+
+titel: 'Quiz og byt – Italiensk 1: hverdag i nutid'
+maerke_filter: Dansk → italiensk
+print_kun_hint: true
+print_svar_kant: true
+print_kolonner: 2
+print_raekker: 6
+print_skrift: \huge
+print_skrift_lang: \LARGE
+print_lang_graense: 32
+print_svar_hoejde: 9
+print_hint_hoejde: 9
+print_kant_skrift: \small
+typer:
+  let:
+    label: Let
+    farve: 1E8449
+  mellem:
+    label: Mellem
+    farve: D68910
+  svaer:
+    label: Svær
+    farve: C0392B
+kort:
+- nr: 1
+  type: let
+  maerke: → italiensk
+  spm: Jeg står op klokken syv.
+  svar: Mi **alzo** alle sette.
+  hint: alzarsi – stå op
+- nr: 2
+  type: mellem
+  maerke: → italiensk
+  spm: Vækkeuret ringer, men jeg slukker det.
+  svar: La sveglia **suona**, ma la **spengo**.
+  hint: la sveglia – vækkeuret · spegnere – slukke (io spengo)
+- nr: 3
+  type: let
+  spm: '*Ci laviamo i denti dopo colazione.*'
+  svar: Vi børster tænder efter morgenmaden.
+  hint: lavarsi i denti – børste tænder
+- nr: 4
+  type: mellem
+  maerke: → italiensk
+  spm: Ulla laver kaffe, og jeg dækker bord.
+  svar: Ulla **fa** il caffè e io **apparecchio** la tavola.
+  hint: apparecchiare la tavola – dække bord
+- nr: 5
+  type: mellem
+  maerke: → italiensk
+  spm: Vi har travlt – toget kører om ti minutter.
+  svar: '**Abbiamo** fretta: il treno **parte** tra dieci minuti.'
+  hint: avere fretta – have travlt · partire – køre (afgå) · tra – om (tid)
+- nr: 6
+  type: let
+  spm: '*Ti va un caffè?*'
+  svar: Har du lyst til en kaffe?
+  hint: ti va? – har du lyst?
+- nr: 7
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg tager en cappuccino og en croissant ved disken.
+  svar: '**Prendo** un cappuccino e un cornetto al banco.'
+  hint: il banco – disken · il cornetto – croissant
+- nr: 8
+  type: mellem
+  spm: '*Mi fa lo scontrino, per favore?*'
+  svar: Kan jeg få en bon, tak?
+  hint: lo scontrino – kassebon
+- nr: 9
+  type: svaer
+  maerke: → italiensk
+  spm: Tjeneren giver mig byttepengene og smiler.
+  svar: Il cameriere mi **dà** il resto e **sorride**.
+  hint: il resto – byttepenge · dare – give (dà) · sorridere – smile
+- nr: 10
+  type: mellem
+  maerke: → italiensk
+  spm: Hvor står man i kø til billetterne?
+  svar: Dove si **fa** la coda per i biglietti?
+  hint: fare la coda – stå i kø · si = man
+- nr: 11
+  type: svaer
+  maerke: → italiensk
+  spm: Toget er forsinket, så vi venter på perronen.
+  svar: Il treno **è** in ritardo, quindi **aspettiamo** sul binario.
+  hint: in ritardo – forsinket · il binario – perron / spor
+- nr: 12
+  type: mellem
+  spm: '*Scendiamo alla prossima fermata.*'
+  svar: Vi står af ved næste stoppested.
+  hint: scendere – stå af · la fermata – stoppested
+- nr: 13
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg kan ikke finde nøglerne – ved du, hvor de er?
+  svar: 'Non **trovo** le chiavi: **sai** dove **sono**?'
+  hint: la chiave – nøgle · sapere – vide (tu sai)
+- nr: 14
+  type: mellem
+  maerke: → italiensk
+  spm: Det regner – tager du en paraply med?
+  svar: '**Piove**: **porti** un ombrello?'
+  hint: piovere – regne · portare – tage med · l'ombrello – paraply
+- nr: 15
+  type: mellem
+  spm: '*Esco a fare la spesa, ti serve qualcosa?*'
+  svar: Jeg går ud og handler – har du brug for noget?
+  hint: uscire – gå ud (esco) · fare la spesa – handle · servire – behøves
+- nr: 16
+  type: svaer
+  maerke: → italiensk
+  spm: På markedet vælger Ulla de modneste tomater.
+  svar: Al mercato Ulla **sceglie** i pomodori più maturi.
+  hint: scegliere – vælge (sceglie) · maturo – moden
+- nr: 17
+  type: mellem
+  maerke: → italiensk
+  spm: Hvor meget koster et kilo appelsiner?
+  svar: Quanto **costa** un chilo di arance?
+  hint: costare – koste · l'arancia – appelsin
+- nr: 18
+  type: svaer
+  spm: '*Me ne dà mezzo chilo, per favore.*'
+  svar: Kan jeg få et halvt kilo (af dem), tak?
+  hint: ne – af det / af dem · mezzo – halv
+- nr: 19
+  type: mellem
+  maerke: → italiensk
+  spm: Vi spiser frokost sammen i dag.
+  svar: Oggi **pranziamo** insieme.
+  hint: pranzare – spise frokost · insieme – sammen
+- nr: 20
+  type: svaer
+  maerke: → italiensk
+  spm: I aften skal jeg ringe til min mor i Tyskland.
+  svar: Stasera **devo** chiamare mia madre in Germania.
+  hint: dovere – skulle (devo) · mia madre – uden artikel
+- nr: 21
+  type: mellem
+  spm: '*Non riesco ad aprire questa bottiglia.*'
+  svar: Jeg kan ikke få den her flaske op.
+  hint: riuscire a – formå at (riesco) · aprire – åbne
+- nr: 22
+  type: svaer
+  maerke: → italiensk
+  spm: Hun glemmer altid at slukke lyset.
+  svar: Si **dimentica** sempre di spegnere la luce.
+  hint: dimenticarsi di – glemme at · spegnere – slukke
+- nr: 23
+  type: mellem
+  maerke: → italiensk
+  spm: Hvad laver I i weekenden?
+  svar: Che cosa **fate** nel fine settimana?
+  hint: fare – gøre / lave (voi fate) · il fine settimana – weekend
+- nr: 24
+  type: svaer
+  spm: '*Ci vuole mezz''ora a piedi.*'
+  svar: Det tager en halv time til fods.
+  hint: volerci – tage (om tid) · a piedi – til fods
+- nr: 25
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg plejer at gå en tur efter aftensmaden.
+  svar: Di solito **faccio** una passeggiata dopo cena.
+  hint: di solito – plejer · fare una passeggiata – gå en tur · la cena
+- nr: 26
+  type: mellem
+  maerke: → italiensk
+  spm: Vi bliver hjemme, fordi det er for koldt.
+  svar: '**Rimaniamo** a casa perché **fa** troppo freddo.'
+  hint: rimanere – blive (rimaniamo) · fa freddo – det er koldt
+- nr: 27
+  type: svaer
+  spm: '*Mi accorgo che non ho il portafoglio.*'
+  svar: Jeg opdager, at jeg ikke har min pung.
+  hint: accorgersi – opdage · il portafoglio – pung
+- nr: 28
+  type: mellem
+  maerke: → italiensk
+  spm: Hvornår lukker apoteket?
+  svar: A che ora **chiude** la farmacia?
+  hint: chiudere – lukke · la farmacia – apotek
+- nr: 29
+  type: mellem
+  maerke: → italiensk
+  spm: Vi går tidligt i seng – vi er trætte.
+  svar: '**Andiamo** a letto presto: **siamo** stanchi.'
+  hint: andare a letto – gå i seng · stanco – træt
+- nr: 30
+  type: svaer
+  spm: '*Ulla si addormenta subito, io invece leggo ancora un po''.*'
+  svar: Ulla falder i søvn med det samme – jeg læser derimod lidt endnu.
+  hint: addormentarsi – falde i søvn · invece – derimod
+- nr: 31
+  type: mellem
+  maerke: → italiensk
+  spm: Kan vi bestille et bord til to i aften?
+  svar: '**Possiamo** prenotare un tavolo per due per stasera?'
+  hint: prenotare – bestille / reservere · il tavolo – bord
+- nr: 32
+  type: let
+  spm: '*Che cosa ci consiglia?*'
+  svar: Hvad kan De anbefale os?
+  hint: consigliare – anbefale
+- nr: 33
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg tager dagens ret.
+  svar: '**Prendo** il piatto del giorno.'
+  hint: il piatto del giorno – dagens ret
+- nr: 34
+  type: mellem
+  maerke: → italiensk
+  spm: Kan vi få regningen, tak?
+  svar: Ci **porta** il conto, per favore?
+  hint: il conto – regningen · portare – bringe
+- nr: 35
+  type: svaer
+  maerke: → italiensk
+  spm: Vi deler en flaske af husets rødvin.
+  svar: '**Dividiamo** una bottiglia di rosso della casa.'
+  hint: dividere – dele · della casa – husets
+- nr: 36
+  type: svaer
+  spm: '*Il servizio è compreso nel prezzo?*'
+  svar: Er betjeningen inkluderet i prisen?
+  hint: il servizio – betjening · compreso – inkluderet
+- nr: 37
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg er allergisk over for nødder.
+  svar: '**Sono** allergico alla frutta secca.'
+  hint: la frutta secca – nødder
+- nr: 38
+  type: svaer
+  maerke: → italiensk
+  spm: Maden er kold – kan De varme den op?
+  svar: 'Il cibo **è** freddo: me lo **riscalda**?'
+  hint: riscaldare – varme op · me lo – den (til mig)
+- nr: 39
+  type: mellem
+  maerke: → italiensk
+  spm: Vi har en reservation i navnet Rossi.
+  svar: '**Abbiamo** una prenotazione a nome Rossi.'
+  hint: la prenotazione – reservation · a nome – i navnet
+- nr: 40
+  type: mellem
+  spm: '*A che ora è la colazione?*'
+  svar: Hvornår er der morgenmad?
+  hint: la colazione – morgenmad
+- nr: 41
+  type: svaer
+  maerke: → italiensk
+  spm: Bruseren virker ikke, og der er intet varmt vand.
+  svar: La doccia non **funziona** e non **c'è** acqua calda.
+  hint: la doccia – bruser · funzionare – virke · c'è – der er
+- nr: 42
+  type: mellem
+  maerke: → italiensk
+  spm: Kan vi lade kufferterne stå her til i eftermiddag?
+  svar: '**Possiamo** lasciare le valigie qui fino al pomeriggio?'
+  hint: lasciare – lade stå · la valigia – kuffert · il pomeriggio
+- nr: 43
+  type: svaer
+  spm: '*La camera dà sul cortile, non sulla strada.*'
+  svar: Værelset vender ud mod gården, ikke mod gaden.
+  hint: dare su – vende ud mod · il cortile – gård
+- nr: 44
+  type: mellem
+  maerke: → italiensk
+  spm: Hvad er koden til wifi'en?
+  svar: Qual **è** la password del wifi?
+  hint: la password – kode (det engelske ord)
+- nr: 45
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg kigger bare, tak.
+  svar: '**Do** solo un''occhiata, grazie.'
+  hint: dare un'occhiata – kigge (io do)
+- nr: 46
+  type: mellem
+  spm: '*Posso provarlo?*'
+  svar: Må jeg prøve den?
+  hint: provare – prøve (tøj) · -lo – den / det
+- nr: 47
+  type: svaer
+  maerke: → italiensk
+  spm: Den er for stor – har I den en størrelse mindre?
+  svar: '**È** troppo grande: **avete** una taglia più piccola?'
+  hint: la taglia – størrelse
+- nr: 48
+  type: mellem
+  maerke: → italiensk
+  spm: Kan jeg betale med kort?
+  svar: '**Posso** pagare con la carta?'
+  hint: pagare – betale · la carta – kort
+- nr: 49
+  type: svaer
+  spm: '*Me lo incarta, per favore? È un regalo.*'
+  svar: Vil De pakke den ind? Det er en gave.
+  hint: incartare – pakke ind · il regalo – gave
+- nr: 50
+  type: svaer
+  maerke: → italiensk
+  spm: Det er for dyrt – jeg tænker over det.
+  svar: '**Costa** troppo, ci **penso**.'
+  hint: pensarci – tænke over det (ci penso)
+- nr: 51
+  type: mellem
+  maerke: → italiensk
+  spm: Undskyld, hvordan kommer jeg til stationen?
+  svar: Scusi, come **arrivo** alla stazione?
+  hint: arrivare – nå frem · la stazione – station
+- nr: 52
+  type: mellem
+  spm: '*Al semaforo si gira a destra.*'
+  svar: Ved lyskrydset drejer man til højre.
+  hint: girare – dreje · il semaforo – lyskryds · a destra – til højre
+- nr: 53
+  type: svaer
+  maerke: → italiensk
+  spm: Man går lige ud og krydser så broen.
+  svar: Si **va** dritto e poi si **attraversa** il ponte.
+  hint: dritto – lige ud · attraversare – krydse · il ponte – bro
+- nr: 54
+  type: mellem
+  maerke: → italiensk
+  spm: Er det langt herfra?
+  svar: '**È** lontano da qui?'
+  hint: lontano – langt væk
+- nr: 55
+  type: svaer
+  spm: '*Non capisco la cartina: dove siamo?*'
+  svar: Jeg forstår ikke kortet – hvor er vi?
+  hint: capire – forstå (capisco) · la cartina – (lands)kort
+- nr: 56
+  type: svaer
+  maerke: → italiensk
+  spm: Vi tager bussen, fordi det er for langt at gå.
+  svar: '**Prendiamo** l''autobus perché **è** troppo lontano a piedi.'
+  hint: a piedi – til fods
+- nr: 57
+  type: mellem
+  maerke: → italiensk
+  spm: Vi lejer en bil i Bologna.
+  svar: '**Noleggiamo** una macchina a Bologna.'
+  hint: noleggiare – leje · la macchina – bil
+- nr: 58
+  type: svaer
+  spm: '*Dove si paga il parcheggio?*'
+  svar: Hvor betaler man for parkeringen?
+  hint: il parcheggio – parkering
+- nr: 59
+  type: svaer
+  maerke: → italiensk
+  spm: Vi skal lade bilen – hvor er der en ladestander?
+  svar: '**Dobbiamo** ricaricare la macchina: dove **c''è** una colonnina?'
+  hint: ricaricare – lade op · la colonnina – ladestander
+- nr: 60
+  type: mellem
+  maerke: → italiensk
+  spm: Der er meget trafik på motorvejen.
+  svar: '**C''è** molto traffico in autostrada.'
+  hint: l'autostrada – motorvej
+- nr: 61
+  type: svaer
+  spm: '*Ulla rallenta perché c''è un autovelox.*'
+  svar: Ulla sætter farten ned, fordi der er en fotovogn.
+  hint: rallentare – sætte farten ned · l'autovelox – fotovogn
+- nr: 62
+  type: let
+  maerke: → italiensk
+  spm: Jeg laver mad, og du vasker op.
+  svar: Io **cucino** e tu **lavi** i piatti.
+  hint: cucinare – lave mad · lavare i piatti – vaske op
+- nr: 63
+  type: mellem
+  maerke: → italiensk
+  spm: Vandet koger – kommer du pastaen i?
+  svar: 'L''acqua **bolle**: **butti** la pasta?'
+  hint: bollire – koge · buttare la pasta – komme pastaen i
+- nr: 64
+  type: mellem
+  spm: '*Apro la finestra, fa caldo.*'
+  svar: Jeg åbner vinduet, det er varmt.
+  hint: aprire – åbne · la finestra – vindue
+- nr: 65
+  type: svaer
+  maerke: → italiensk
+  spm: Vi har ikke mere mælk – jeg køber noget.
+  svar: 'Non **abbiamo** più latte: ne **compro** un po''.'
+  hint: non … più – ikke mere · ne – noget af det · comprare – købe
+- nr: 66
+  type: mellem
+  maerke: → italiensk
+  spm: Hvem tager skraldet ud?
+  svar: Chi **porta** fuori la spazzatura?
+  hint: portare fuori – tage ud · la spazzatura – skrald
+- nr: 67
+  type: svaer
+  spm: '*La lavatrice fa un rumore strano.*'
+  svar: Vaskemaskinen laver en mærkelig lyd.
+  hint: la lavatrice – vaskemaskine · il rumore – lyd / støj
+- nr: 68
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg hænger tøjet til tørre på altanen.
+  svar: '**Stendo** i panni sul balcone.'
+  hint: stendere i panni – hænge tøj til tørre · il balcone – altan
+- nr: 69
+  type: svaer
+  maerke: → italiensk
+  spm: Ulla vander blomsterne, mens jeg støvsuger.
+  svar: Ulla **annaffia** i fiori mentre io **passo** l'aspirapolvere.
+  hint: annaffiare – vande · passare l'aspirapolvere – støvsuge
+- nr: 70
+  type: let
+  spm: '*Ti chiamo più tardi.*'
+  svar: Jeg ringer til dig senere.
+  hint: chiamare – ringe til · più tardi – senere
+- nr: 71
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg sender dig en besked, når jeg ankommer.
+  svar: Ti **mando** un messaggio quando **arrivo**.
+  hint: mandare – sende · il messaggio – besked
+- nr: 72
+  type: mellem
+  maerke: → italiensk
+  spm: Batteriet er næsten fladt.
+  svar: La batteria **è** quasi scarica.
+  hint: scarico – fladt / afladet
+- nr: 73
+  type: svaer
+  spm: '*Non sento niente, c''è troppo rumore.*'
+  svar: Jeg kan ikke høre noget, der er for meget larm.
+  hint: sentire – høre · il rumore – larm
+- nr: 74
+  type: mellem
+  maerke: → italiensk
+  spm: Hvornår mødes vi?
+  svar: A che ora ci **vediamo**?
+  hint: vedersi – ses / mødes
+- nr: 75
+  type: svaer
+  maerke: → italiensk
+  spm: Vi venter på jer foran kirken.
+  svar: Vi **aspettiamo** davanti alla chiesa.
+  hint: vi – jer (objekt) · davanti a – foran · la chiesa – kirke
+- nr: 76
+  type: let
+  maerke: → italiensk
+  spm: Det er godt vejr i dag.
+  svar: Oggi **fa** bel tempo.
+  hint: fa bel tempo – det er godt vejr
+- nr: 77
+  type: mellem
+  spm: '*Tira vento e fa freddo.*'
+  svar: Det blæser, og det er koldt.
+  hint: tira vento – det blæser
+- nr: 78
+  type: svaer
+  maerke: → italiensk
+  spm: Hvis det regner, bliver vi indenfor.
+  svar: Se **piove**, **restiamo** dentro.
+  hint: restare – blive · dentro – indenfor
+- nr: 79
+  type: mellem
+  maerke: → italiensk
+  spm: Solen skinner, men det er stadig koldt.
+  svar: C'**è** il sole, ma **fa** ancora freddo.
+  hint: c'è il sole – solen skinner · ancora – stadig
+- nr: 80
+  type: mellem
+  maerke: → italiensk
+  spm: Jeg forstår ikke – kan du gentage det?
+  svar: 'Non **capisco**: **puoi** ripetere?'
+  hint: capire – forstå (capisco) · ripetere – gentage
+- nr: 81
+  type: svaer
+  spm: '*Parli troppo veloce per me.*'
+  svar: Du taler for hurtigt for mig.
+  hint: veloce – hurtig(t)
+- nr: 82
+  type: mellem
+  maerke: → italiensk
+  spm: Hvad betyder det ord?
+  svar: Che cosa **vuol** dire questa parola?
+  hint: voler dire – betyde · la parola – ord
+- nr: 83
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg glæder mig til at se dig.
+  svar: Non **vedo** l'ora di vederti.
+  hint: non vedo l'ora di – jeg glæder mig til
+- nr: 84
+  type: mellem
+  spm: '*Mi dispiace, sono in ritardo.*'
+  svar: Undskyld, jeg er forsinket.
+  hint: mi dispiace – jeg er ked af det / undskyld
+- nr: 85
+  type: svaer
+  maerke: → italiensk
+  spm: Det gør ikke noget – det sker.
+  svar: Non **fa** niente, **capita**.
+  hint: capitare – ske
+- nr: 86
+  type: svaer
+  spm: '*Mi piacciono i film italiani, ma non li capisco sempre.*'
+  svar: Jeg kan lide italienske film, men jeg forstår dem ikke altid.
+  hint: 'piacere – kunne lide (flertal: piacciono) · li – dem'
+- nr: 87
+  type: mellem
+  maerke: → italiensk
+  spm: Vi har lyst til en is.
+  svar: '**Abbiamo** voglia di un gelato.'
+  hint: avere voglia di – have lyst til
+- nr: 88
+  type: mellem
+  maerke: → italiensk
+  spm: I dag arbejder jeg hjemmefra.
+  svar: Oggi **lavoro** da casa.
+  hint: lavorare da casa – arbejde hjemmefra
+- nr: 89
+  type: svaer
+  maerke: → italiensk
+  spm: Jeg underviser i fysik og kemi.
+  svar: '**Insegno** fisica e chimica.'
+  hint: insegnare – undervise (i)
+- nr: 90
+  type: mellem
+  spm: '*Ulla finisce di lavorare alle quattro.*'
+  svar: Ulla får fri klokken fire.
+  hint: finire di – blive færdig med (finisce)
+- nr: 91
+  type: svaer
+  maerke: → italiensk
+  spm: Om lørdagen tager vi i supermarkedet.
+  svar: Il sabato **andiamo** al supermercato.
+  hint: il sabato – om lørdagen
+- nr: 92
+  type: svaer
+  spm: '*Ho bisogno di riposarmi un po''.*'
+  svar: Jeg har brug for at hvile mig lidt.
+  hint: avere bisogno di – have brug for · riposarsi – hvile sig
+- nr: 93
+  type: mellem
+  maerke: → italiensk
+  spm: Bussen kommer hver halve time.
+  svar: L'autobus **passa** ogni mezz'ora.
+  hint: passare – komme forbi · ogni – hver
+- nr: 94
+  type: mellem
+  maerke: → italiensk
+  spm: Vi cykler langs havet.
+  svar: '**Andiamo** in bici lungo il mare.'
+  hint: andare in bici – cykle · lungo – langs
+- nr: 95
+  type: svaer
+  spm: '*Il museo è chiuso il lunedì.*'
+  svar: Museet har lukket om mandagen.
+  hint: chiuso – lukket · il lunedì – om mandagen
+- nr: 96
+  type: mellem
+  maerke: → italiensk
+  spm: Er der guidede ture på engelsk?
+  svar: Ci **sono** visite guidate in inglese?
+  hint: la visita guidata – guidet tur · ci sono – der er
+- nr: 97
+  type: svaer
+  maerke: → italiensk
+  spm: Vi sætter os i skyggen og hviler os.
+  svar: Ci **sediamo** all'ombra e ci **riposiamo**.
+  hint: sedersi – sætte sig · l'ombra – skygge · riposarsi – hvile sig
+- nr: 98
+  type: svaer
+  spm: '*Che cosa danno stasera al cinema?*'
+  svar: Hvad viser de i biografen i aften?
+  hint: 'dare – vise (om film): danno · il cinema – biograf'

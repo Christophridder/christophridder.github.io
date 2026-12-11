@@ -372,6 +372,12 @@ forloeb:
     moduler:
       - dato: 2026-11-25
         modul: 4
+        emne: "Opgaveregning"
+        indhold: |
+          - Løbebåndopgaven med mp4 fil videoanalyse
+          - Satelliten Aeolus
+          - Opgaverne afleveres i lectio
+         
       - dato: 2026-11-27
         modul: 3
         tekst: "Naturvidenskabelig SRP-dag på SDU – ingen fysikundervisning"
@@ -379,42 +385,78 @@ forloeb:
 
       - dato: 2026-11-30
         modul: 2
-
-      - dato: 2026-12-01
-        modul: 4
+        emne: "Fremlægelser"
+        indhold: |
+          - Muon opgaven 
+          - Løbebåndopgaven
+          - Aeolus Satelliten 
 
       - dato: 2026-12-03
         modul: 3
+        emne: " Start på Coulombs lov"
+        indhold: |
+          - fysikABbogen side 608
+          - Fotonens energi og bevægelsesmængde
+        materialer: [kvantefysik-foton-impuls-dualitet]
 
       - dato: 2026-12-03
         modul: 4
+        emne: "Eksperiment: spektrallinjer"
+        materialer: ["spektrallinjer"]
+        indhold: |
+          - Eksperiment med goniometeret: hydrogens spektrallinjer
+        eksp:
+          - side: "spektrallinjer"
+            timer: 3
+            aflevering: "J i timen"
+            kommentar: "Afleveret i lectio skal ikke rettes"
+            eksamen: "ja"
 
       - dato: 2026-12-04
         modul: 2
+        emne: "Eksperiment: spektrallinjer (fortsat)"
         tekst: "M.I.S. Egaa Læser: 45 min læsning, resten af modulet til fysik"
+        materialer: ["spektrallinjer"]
+        indhold: |
+          - Vi færdiggjorde eksperimentet med spektrallinjer
         halv: true
 
       - dato: 2026-12-08
         modul: 3
+        emne: "SRP emner"
+        materialer: [idebank-srp-fysik]
+      
+
 
       - dato: 2026-12-09
         modul: 3
+        emne: "energiforhold elektrsk felt"
+        materialer: [elektriske-felter]
 
-  - navn: "Kvantefysik – foton og dualitet"
-    side: "kvantefysik"
+  - navn: "E og B feltter"
+    side: "elektriske-felter"
     blok: "8"
     planlagt: 3
     moduler:
       - dato: 2026-12-11
         modul: 3
+        indhold: |
+          - Fremlæggelser omkring elektrisk felt
+          - fremlæggelse opgaver fra fysikABbogen
+          - fremlæggelse om den nye Hubble
+          - ComaB opgaven 
 
       - dato: 2026-12-15
         modul: 4
+        indhold: |
+          - B-felter forberedelse til opgaver
 
       - dato: 2026-12-17
         modul: 3
+        indhold: |
+          - Egaa Læser sidste modul inden jul
 
-  - navn: "Buffer / opsamling før jul"
+  - navn: "Opsamling før jul"
     side: ""
     moduler:
       - dato: 2026-12-18

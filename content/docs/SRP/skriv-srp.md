@@ -42,12 +42,12 @@ Undgå overskrifter som *Teori*, *Analyse* og *Vurdering*. Dine overskrifter ska
 
 Vi bruger SOLO-taksonomien. Opgaven bevæger sig op ad trappen: først beskriver du, så forklarer du sammenhænge, og til sidst diskuterer du.
 
-| SOLO-niveau | Det gør du | Eksempel på overskrift |
-|---|---|---|
-| **Ét aspekt** | Nævner og beskriver én ting | *Hvad er en solcelle?* |
-| **Flere aspekter** | Beskriver flere ting, forklarer begreber, regner | *Fotoelektrisk effekt og båndgab* |
-| **Sammenhænge** | Forbinder teori og data, sammenligner, bruger flere fag sammen | *Hvorfor falder effekten, når solcellen bliver varm?* |
-| **Udvidet abstrakt** | Diskuterer, perspektiverer, overfører til nye situationer | *Kan solceller på taget betale sig i Danmark?* |
+| SOLO-niveau | Karakter| Det gør du | Eksempel på overskrift |
+|---|--|---|---|
+| **Ét aspekt** |-3 - 2| Nævner og beskriver én ting | *Hvad er en solcelle?* |
+| **Flere aspekter** |4-7| Beskriver flere ting, forklarer begreber, regner | *Fotoelektrisk effekt og båndgab* |
+| **Sammenhænge** |7-10| Forbinder teori og data, sammenligner, bruger flere fag sammen | *Hvorfor falder effekten, når solcellen bliver varm?* |
+| **Udvidet abstrakt** |10-12| Diskuterer, perspektiverer, overfører til nye situationer | *Kan solceller på taget betale sig i Danmark?* |
 
 Brug gerne spørgsmål som overskrifter, når hvert afsnit svarer på et af dine underspørgsmål. Og husk at fagene skal mødes undervejs. To halve opgaver ved siden af hinanden er ikke en SRP.
 
