@@ -19,8 +19,13 @@ ERSTAT = {"·": r"$\cdot$", "→": r"$\rightarrow$", "✓": r"$\checkmark$", "²
           "½": r"$\tfrac{1}{2}$", "–": "--", "…": r"\dots{}", "%": r"\%", "&": r"\&", "#": r"\#"}
 
 def tex(s):
-    """Tekst -> LaTeX. Matematik mellem $...$ bevares; resten får specialtegn erstattet."""
+    """Tekst -> LaTeX. Matematik mellem $...$ bevares; resten får specialtegn erstattet.
+    <span style="color:#RRGGBB">…</span> og <b>…</b> bliver til farvet/fed tekst."""
     s = str(s)
+    s = re.sub(r'<span style="color:#([0-9a-fA-F]{6})[^"]*">(.*?)</span>', r"\\textcolor[HTML]{\1}{\\textbf{\2}}", s)
+    s = re.sub(r"<b>(.*?)</b>", r"\\textbf{\1}", s)
+    s = re.sub(r"<br\s*/?>", " ", s)
+    s = re.sub(r"<[^>]+>", "", s)
     dele = re.split(r"(\$[^$]+\$)", s)
     ud = []
     for d in dele:
@@ -48,6 +53,8 @@ SK = float(data.get("print_svar_hoejde", 8.0)) if SVAR_KANT else 0.0   # højde 
 if SVAR_KANT:
     STRIBE = float(data.get("print_hint_hoejde", 8.0))
 KANT_SKRIFT = data.get("print_kant_skrift", r"\small")   # skrift i hint og svar (svar-kant-layout)
+CENTRER = bool(data.get("print_centreret"))   # print: spørgsmålet midt på kortet uden bjælke
+TRIN = [tuple(x) for x in data.get("print_skrift_trin", [[999, r"\LARGE"]])]  # [maks antal tegn, skrift]
 pages = []
 kort = sorted(data["kort"], key=lambda k: k["nr"])
 for i in range(0, len(kort), PR_SIDE):
@@ -63,7 +70,7 @@ def card(k, col, row):
         badge += rf"\ \colorbox{{enhed}}{{\sffamily\bfseries\footnotesize\,{tex(maerke)}\,}}"
     har_bill = bool(k.get("billede"))
     uden_svar = bool(data.get("print_uden_svar"))  # kun spørgsmål på printet – svar/hint står på hjemmesiden
-    spm_str = r"\small" if har_bill else (SKRIFT_LANG if len(str(k["spm"])) > LANG_GRAENSE else SKRIFT)
+    spm_str = r"\small" if har_bill else (SKRIFT_LANG if len(re.sub(r"<[^>]+>", "", str(k["spm"]))) > LANG_GRAENSE else SKRIFT)
     bill = ""
     if har_bill:
         bh = float(data.get("print_billede_hoejde", 52 if uden_svar else 37))
@@ -75,6 +82,13 @@ def card(k, col, row):
         venstre = rf"\begin{{minipage}}[t]{{{W-10-bh-4:.1f}mm}}{badge}\par\vspace{{2mm}}{{{SKRIFT}\raggedright {tex(k['spm'])}\par}}\end{{minipage}}"
         hoejre = rf"\begin{{minipage}}[t]{{{bh+2:.1f}mm}}\vspace{{0pt}}\includegraphics[height={bh}mm]{{{os.path.join(IMG, k['billede'])}.pdf}}\end{{minipage}}"
         body = rf"\begin{{minipage}}[t]{{{W-10:.1f}mm}}{venstre}\hfill{hoejre}\end{{minipage}}"
+    if uden_svar and CENTRER:   # kun spørgsmål, midt på kortet, størst mulige skrift
+        rent = re.sub(r"<[^>]+>", "", str(k["spm"]))
+        str_ = next((st for graense, st in TRIN if len(rent) <= graense), TRIN[-1][1])
+        indhold = rf"\begin{{minipage}}{{{W-8:.1f}mm}}\centering{{{str_} {tex(k['spm'])}\par}}\end{{minipage}}"
+        return rf"""
+\node[anchor=center,inner sep=0] at ([xshift={x0+W/2}mm,yshift=-{y0+H/2}mm]current page.north west) {{{indhold}}};
+"""
     if uden_svar:
         return rf"""
 \node[anchor=north west,inner sep=0] at ([xshift={x0+5}mm,yshift=-{y0+4}mm]current page.north west) {{{body}}};

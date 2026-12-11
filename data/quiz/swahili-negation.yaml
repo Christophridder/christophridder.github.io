@@ -1,0 +1,909 @@
+# Quiz og byt – Swahili: nægtelser. Print: kun spørgsmålet (farvet). Web: begge modelsvar.
+# Print-PDF: python3 scripts/quizkort/build_pdf.py swahili-negation
+
+titel: 'Quiz og byt – Swahili: nægtelser (ndiyo / hapana)'
+print_uden_svar: true
+print_centreret: true
+print_kolonner: 3
+print_raekker: 9
+print_skrift_trin:
+- - 18
+  - \Huge
+- - 44
+  - \huge
+- - 99
+  - \LARGE
+kun_hint: false
+typer:
+  ta:
+    label: Fremtid -ta-
+    farve: C0392B
+    baggrund: FBE3D6
+  li:
+    label: Fortid -li-
+    farve: 2471A3
+    baggrund: DCEBF7
+  na:
+    label: Nutid -na-
+    farve: 1E8449
+    baggrund: E2F0DC
+kort:
+- nr: 1
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la wali?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la wali. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la wali.
+- nr: 2
+  type: ta
+  spm: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda kesho?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda kesho. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda kesho.
+- nr: 3
+  type: ta
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni.
+- nr: 4
+  type: ta
+  spm: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>imba kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>imba kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>imba kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jioni.
+- nr: 5
+  type: ta
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi.
+- nr: 6
+  type: ta
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye.
+- nr: 7
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi mchana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi mchana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi mchana.
+- nr: 8
+  type: ta
+  spm: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>toka kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>toka kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>toka kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni.
+- nr: 9
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 10
+  type: ta
+  spm: Kaka <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>penda pipi kesho?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>penda pipi kesho. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>penda pipi kesho.
+- nr: 11
+  type: ta
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>taka maji leo jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>taka maji leo jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>taka maji leo jioni.
+- nr: 12
+  type: ta
+  spm: Ole <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>omba maji jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>omba maji jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>omba maji jioni.
+- nr: 13
+  type: ta
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">ta</span>enda soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>enda soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>enda soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi.
+- nr: 14
+  type: ta
+  spm: Kaka na dada <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chapati nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chapati nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la
+    chapati nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye.
+- nr: 15
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa bia mchana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa bia mchana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa bia mchana.
+- nr: 16
+  type: ta
+  spm: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni.
+- nr: 17
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>imba soko<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>imba soko<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>imba soko<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 18
+  type: ta
+  spm: Mtoto <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza ngoma kesho?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza ngoma kesho. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza ngoma kesho.
+- nr: 19
+  type: ta
+  spm: Vijana <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi Denimarka leo jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi Denimarka leo jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi Denimarka leo jioni.
+- nr: 20
+  type: ta
+  spm: Mwalimu <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> jioni.
+- nr: 21
+  type: ta
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">ta</span>toka soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>toka soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>toka soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi.
+- nr: 22
+  type: ta
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa Zanzibar baadaye?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa Zanzibar baadaye. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa Zanzibar baadaye.
+- nr: 23
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>penda soda mchana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>penda soda mchana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>penda soda mchana.
+- nr: 24
+  type: ta
+  spm: Bibi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>taka chai kesho jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>taka chai kesho jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>taka chai kesho jioni.
+- nr: 25
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>omba soda?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>omba soda. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>omba soda.
+- nr: 26
+  type: ta
+  spm: Marcus <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>enda kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> kesho?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>enda kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> kesho. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>enda kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> kesho.
+- nr: 27
+  type: ta
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la kuku leo jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la kuku leo jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la kuku leo jioni.
+- nr: 28
+  type: ta
+  spm: Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maji baridi jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maji baridi jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maji baridi jioni.
+- nr: 29
+  type: ta
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa shule<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa shule<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    shule<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi.
+- nr: 30
+  type: ta
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>imba shule<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>imba shule<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>imba shule<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye.
+- nr: 31
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza mpira mchana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza mpira mchana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza mpira mchana.
+- nr: 32
+  type: ta
+  spm: Mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi Bukoba kesho jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi Bukoba kesho jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi Bukoba kesho jioni.
+- nr: 33
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 34
+  type: ta
+  spm: Yeye <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>toka Bagamoyo kesho?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>toka Bagamoyo kesho. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>toka Bagamoyo kesho.
+- nr: 35
+  type: ta
+  spm: Kaka na dada <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa Bukoba leo jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa Bukoba leo jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa Bukoba leo jioni.
+- nr: 36
+  type: ta
+  spm: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>penda kuku jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>penda kuku jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>penda kuku jioni.
+- nr: 37
+  type: ta
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">ta</span>taka soda baridi kesho asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>taka soda baridi kesho asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>taka soda baridi kesho asubuhi.
+- nr: 38
+  type: ta
+  spm: Vijana <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>omba chai baadaye?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>omba chai baadaye. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>omba chai baadaye.
+- nr: 39
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>enda mji<span style="color:#9b2fd6;font-weight:600">ni</span> mchana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>enda mji<span style="color:#9b2fd6;font-weight:600">ni</span> mchana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>enda mji<span style="color:#9b2fd6;font-weight:600">ni</span> mchana.
+- nr: 40
+  type: ta
+  spm: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la samaki soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la samaki soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la
+    samaki soko<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni.
+- nr: 41
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa chai?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa chai. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa chai.
+- nr: 42
+  type: ta
+  spm: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa mji<span style="color:#9b2fd6;font-weight:600">ni</span> kesho?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa mji<span style="color:#9b2fd6;font-weight:600">ni</span> kesho. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    mji<span style="color:#9b2fd6;font-weight:600">ni</span> kesho.
+- nr: 43
+  type: ta
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>imba nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>imba nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>imba nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni.
+- nr: 44
+  type: ta
+  spm: Kaka <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza shule<span style="color:#9b2fd6;font-weight:600">ni</span> jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza shule<span style="color:#9b2fd6;font-weight:600">ni</span> jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza shule<span style="color:#9b2fd6;font-weight:600">ni</span> jioni.
+- nr: 45
+  type: ta
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi.
+- nr: 46
+  type: ta
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi baadaye?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi baadaye. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi baadaye.
+- nr: 47
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>toka Denimarka mchana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>toka Denimarka mchana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>toka Denimarka mchana.
+- nr: 48
+  type: ta
+  spm: Ole <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa mji<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa mji<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa mji<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni.
+- nr: 49
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>la wali?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>la wali. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>la wali.
+- nr: 50
+  type: ta
+  spm: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>taka <span style="color:#2f8a2f;font-weight:600">ku</span>la kesho?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>taka <span style="color:#2f8a2f;font-weight:600">ku</span>la kesho. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>taka <span style="color:#2f8a2f;font-weight:600">ku</span>la kesho.
+- nr: 51
+  type: ta
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>omba lifti leo jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>omba lifti leo jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>omba lifti leo jioni.
+- nr: 52
+  type: ta
+  spm: Mtoto <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>enda Moshi jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>enda Moshi jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>enda Moshi jioni.
+- nr: 53
+  type: ta
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chipsi kesho asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chipsi kesho asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chipsi kesho asubuhi.
+- nr: 54
+  type: ta
+  spm: Kaka na dada <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maziwa shule<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maziwa shule<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa
+    maziwa shule<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye.
+- nr: 55
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> mchana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> mchana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa
+    kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> mchana.
+- nr: 56
+  type: ta
+  spm: Mwalimu <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>imba mji<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>imba mji<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>imba mji<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni.
+- nr: 57
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza ngoma kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza ngoma kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza ngoma kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 58
+  type: ta
+  spm: Bibi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> kesho?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> kesho. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> kesho.
+- nr: 59
+  type: ta
+  spm: Vijana <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni.
+- nr: 60
+  type: ta
+  spm: Marcus <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>toka shule<span style="color:#9b2fd6;font-weight:600">ni</span> jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>toka shule<span style="color:#9b2fd6;font-weight:600">ni</span> jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>toka shule<span style="color:#9b2fd6;font-weight:600">ni</span> jioni.
+- nr: 61
+  type: ta
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>kaa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> kesho asubuhi.
+- nr: 62
+  type: ta
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda baadaye?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda baadaye. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda baadaye.
+- nr: 63
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>taka chakula mchana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>taka chakula mchana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>taka chakula mchana.
+- nr: 64
+  type: ta
+  spm: Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>omba maji baridi kesho jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>omba maji baridi kesho jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>omba maji baridi kesho jioni.
+- nr: 65
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>enda nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>enda nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>enda nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 66
+  type: ta
+  spm: Mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la ugali na nyama kesho?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la ugali na nyama kesho. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la ugali na nyama kesho.
+- nr: 67
+  type: ta
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa juici soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa juici soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa
+    juici soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo jioni.
+- nr: 68
+  type: ta
+  spm: Yeye <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa Bukoba jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa Bukoba jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa Bukoba jioni.
+- nr: 69
+  type: ta
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">ta</span>imba wimbo kesho asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>imba wimbo kesho asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>imba wimbo kesho asubuhi.
+- nr: 70
+  type: ta
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza soko<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza soko<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ta</span>cheza soko<span style="color:#9b2fd6;font-weight:600">ni</span> baadaye.
+- nr: 71
+  type: ta
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi Denimarka mchana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi Denimarka mchana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi Denimarka mchana.
+- nr: 72
+  type: ta
+  spm: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> kesho jioni.
+- nr: 73
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la samaki soko<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la samaki soko<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>la samaki soko<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 74
+  type: li
+  spm: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa chai jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa chai jana. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>nywa chai jana.
+- nr: 75
+  type: li
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa mji<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa mji<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>wa mji<span style="color:#9b2fd6;font-weight:600">ni</span>
+    jana jioni.
+- nr: 76
+  type: li
+  spm: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>imba nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>imba nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> juzi. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>imba nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> juzi.
+- nr: 77
+  type: li
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span>cheza shule<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>cheza shule<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>cheza shule<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi.
+- nr: 78
+  type: li
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 79
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi jana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>fanya kazi jana.
+- nr: 80
+  type: li
+  spm: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>toka Denimarka jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>toka Denimarka jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>toka Denimarka jana jioni.
+- nr: 81
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>kaa mji<span style="color:#9b2fd6;font-weight:600">ni</span> juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>kaa mji<span style="color:#9b2fd6;font-weight:600">ni</span> juzi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>kaa mji<span style="color:#9b2fd6;font-weight:600">ni</span> juzi.
+- nr: 82
+  type: li
+  spm: Kaka <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>la wali asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>la wali asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>la wali asubuhi.
+- nr: 83
+  type: li
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>taka <span style="color:#2f8a2f;font-weight:600">ku</span>la?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>taka <span style="color:#2f8a2f;font-weight:600">ku</span>la. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>taka <span style="color:#2f8a2f;font-weight:600">ku</span>la.
+- nr: 84
+  type: li
+  spm: Ole <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>omba lifti jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>omba lifti jana. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>omba lifti jana.
+- nr: 85
+  type: li
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span>enda Moshi jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>enda Moshi jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>enda Moshi jana jioni.
+- nr: 86
+  type: li
+  spm: Kaka na dada <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chipsi juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chipsi juzi. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>la chipsi juzi.
+- nr: 87
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maziwa shule<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maziwa shule<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>nywa maziwa shule<span style="color:#9b2fd6;font-weight:600">ni</span>
+    asubuhi.
+- nr: 88
+  type: li
+  spm: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>wa kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 89
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>imba mji<span style="color:#9b2fd6;font-weight:600">ni</span> jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>imba mji<span style="color:#9b2fd6;font-weight:600">ni</span> jana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>imba mji<span style="color:#9b2fd6;font-weight:600">ni</span> jana.
+- nr: 90
+  type: li
+  spm: Mtoto <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>cheza ngoma kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>cheza ngoma kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>cheza ngoma kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni.
+- nr: 91
+  type: li
+  spm: Vijana <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> juzi. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> juzi.
+- nr: 92
+  type: li
+  spm: Mwalimu <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi.
+- nr: 93
+  type: li
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span>toka shule<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>toka shule<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>toka shule<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 94
+  type: li
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>kaa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>kaa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> jana. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>kaa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> jana.
+- nr: 95
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda jana jioni.
+- nr: 96
+  type: li
+  spm: Bibi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>taka chakula juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>taka chakula juzi. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>taka chakula juzi.
+- nr: 97
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>omba maji baridi asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>omba maji baridi asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>omba maji baridi asubuhi.
+- nr: 98
+  type: li
+  spm: Marcus <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>enda nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>enda nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>enda nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 99
+  type: li
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la ugali na nyama jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la ugali na nyama jana. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>la ugali na nyama jana.
+- nr: 100
+  type: li
+  spm: Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa juici soko<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa juici soko<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>nywa juici soko<span style="color:#9b2fd6;font-weight:600">ni</span>
+    jana jioni.
+- nr: 101
+  type: li
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa Bukoba juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa Bukoba juzi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>wa Bukoba juzi.
+- nr: 102
+  type: li
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>imba wimbo asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>imba wimbo asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>imba wimbo asubuhi.
+- nr: 103
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>cheza soko<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>cheza soko<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>cheza soko<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 104
+  type: li
+  spm: Mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>rudi Denimarka jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>rudi Denimarka jana. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>rudi Denimarka jana.
+- nr: 105
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni.
+- nr: 106
+  type: li
+  spm: Yeye <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>toka kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>toka kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> juzi. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>toka kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> juzi.
+- nr: 107
+  type: li
+  spm: Kaka na dada <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>kaa Zanzibar asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>kaa Zanzibar asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>kaa Zanzibar asubuhi.
+- nr: 108
+  type: li
+  spm: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>cheza ngoma?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>cheza ngoma. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>cheza ngoma.
+- nr: 109
+  type: li
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span>taka pikipiki mpya jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>taka pikipiki mpya jana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>taka pikipiki mpya jana.
+- nr: 110
+  type: li
+  spm: Vijana <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>omba soda mbili jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>omba soda mbili jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>omba soda mbili jana jioni.
+- nr: 111
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>enda soko<span style="color:#9b2fd6;font-weight:600">ni</span> juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>enda soko<span style="color:#9b2fd6;font-weight:600">ni</span> juzi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>enda soko<span style="color:#9b2fd6;font-weight:600">ni</span> juzi.
+- nr: 112
+  type: li
+  spm: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la matunda asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la matunda asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>la matunda asubuhi.
+- nr: 113
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda baridi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda baridi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>nywa soda baridi.
+- nr: 114
+  type: li
+  spm: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> jana. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>wa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>
+    jana.
+- nr: 115
+  type: li
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>imba kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>imba kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>imba kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni.
+- nr: 116
+  type: li
+  spm: Kaka <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>cheza ngoma juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>cheza ngoma juzi. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>cheza ngoma juzi.
+- nr: 117
+  type: li
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span>rudi Bukoba asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>rudi Bukoba asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>rudi Bukoba asubuhi.
+- nr: 118
+  type: li
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>fanya kazi.
+- nr: 119
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>toka soko<span style="color:#9b2fd6;font-weight:600">ni</span> jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>toka soko<span style="color:#9b2fd6;font-weight:600">ni</span> jana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>toka soko<span style="color:#9b2fd6;font-weight:600">ni</span> jana.
+- nr: 120
+  type: li
+  spm: Ole <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>kaa Bukoba jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>kaa Bukoba jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>kaa Bukoba jana jioni.
+- nr: 121
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>imba juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>imba juzi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>imba juzi.
+- nr: 122
+  type: li
+  spm: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>taka chumba safi asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>taka chumba safi asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>taka chumba safi asubuhi.
+- nr: 123
+  type: li
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>omba chai nzuri?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>omba chai nzuri. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>omba chai nzuri.
+- nr: 124
+  type: li
+  spm: Mtoto <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>enda kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>enda kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jana. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>enda kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> jana.
+- nr: 125
+  type: li
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la maandazi jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la maandazi jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>la maandazi jana jioni.
+- nr: 126
+  type: li
+  spm: Kaka na dada <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa bia mbili juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa bia mbili juzi. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>nywa bia mbili juzi.
+- nr: 127
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa soko<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa soko<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>wa soko<span style="color:#9b2fd6;font-weight:600">ni</span>
+    asubuhi.
+- nr: 128
+  type: li
+  spm: Mwalimu <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>imba soko<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>imba soko<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>imba soko<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 129
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>cheza mpira jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>cheza mpira jana. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>cheza mpira jana.
+- nr: 130
+  type: li
+  spm: Bibi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni.
+- nr: 131
+  type: li
+  spm: Vijana <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> juzi. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> juzi.
+- nr: 132
+  type: li
+  spm: Marcus <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>toka Bagamoyo asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>toka Bagamoyo asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>toka Bagamoyo asubuhi.
+- nr: 133
+  type: li
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span>kaa mji<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>kaa mji<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>kaa mji<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 134
+  type: li
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>penda pikipiki mpya jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>penda pikipiki mpya jana. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>penda pikipiki mpya jana.
+- nr: 135
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>taka soda nne jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>taka soda nne jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>taka soda nne jana jioni.
+- nr: 136
+  type: li
+  spm: Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>omba maji juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>omba maji juzi. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>omba maji juzi.
+- nr: 137
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>enda mji<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>enda mji<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>enda mji<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi.
+- nr: 138
+  type: li
+  spm: Mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>la nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>la nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 139
+  type: li
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda tatu jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda tatu jana. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>nywa soda tatu jana.
+- nr: 140
+  type: li
+  spm: Yeye <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa shule<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa shule<span style="color:#9b2fd6;font-weight:600">ni</span> jana jioni. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>wa shule<span style="color:#9b2fd6;font-weight:600">ni</span>
+    jana jioni.
+- nr: 141
+  type: li
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">li</span>imba shule<span style="color:#9b2fd6;font-weight:600">ni</span> juzi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>imba shule<span style="color:#9b2fd6;font-weight:600">ni</span> juzi. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>imba shule<span style="color:#9b2fd6;font-weight:600">ni</span> juzi.
+- nr: 142
+  type: li
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>cheza shule<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">li</span>cheza shule<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span><span style="color:#d62f2f;font-weight:600">ku</span>cheza shule<span style="color:#9b2fd6;font-weight:600">ni</span> asubuhi.
+- nr: 143
+  type: li
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">li</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">li</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span><span style="color:#d62f2f;font-weight:600">ku</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 144
+  type: li
+  spm: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> jana?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">li</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> jana. · Hapana, <span style="color:#a04000;font-weight:600">ha</span><span style="color:#d62f2f;font-weight:600">ku</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> jana.
+- nr: 145
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chapati nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chapati nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span>li chapati nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 146
+  type: na
+  spm: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa bia leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa bia leo. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>nywi bia leo.
+- nr: 147
+  type: na
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>imba soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>imba soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>imbi soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa.
+- nr: 148
+  type: na
+  spm: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>cheza ngoma?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>cheza ngoma. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>chezi ngoma.
+- nr: 149
+  type: na
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">na</span>rudi Denimarka?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>rudi Denimarka. · Hapana, <span style="color:#a04000;font-weight:600">si</span>rudi Denimarka.
+- nr: 150
+  type: na
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>fanyi kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa.
+- nr: 151
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>toka soko<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>toka soko<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span>toki soko<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 152
+  type: na
+  spm: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>kaa Zanzibar?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>kaa Zanzibar. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>kai Zanzibar.
+- nr: 153
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>penda soda sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>penda soda sasa. · Hapana, <span style="color:#a04000;font-weight:600">si</span>pendi soda sasa.
+- nr: 154
+  type: na
+  spm: Kaka <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>taka chai?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>taka chai. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>taki chai.
+- nr: 155
+  type: na
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>omba soda leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>omba soda leo. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>ombi soda leo.
+- nr: 156
+  type: na
+  spm: Ole <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>itwa Trine?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>itwa Trine. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>itwi Trine.
+- nr: 157
+  type: na
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">na</span>enda kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>enda kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span>endi kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 158
+  type: na
+  spm: Kaka na dada <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la kuku leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la kuku leo. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>li kuku leo.
+- nr: 159
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maji baridi sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maji baridi sasa. · Hapana, <span style="color:#a04000;font-weight:600">si</span>nywi maji baridi sasa.
+- nr: 160
+  type: na
+  spm: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>imba shule<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>imba shule<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>imbi shule<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 161
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>cheza mpira leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>cheza mpira leo. · Hapana, <span style="color:#a04000;font-weight:600">si</span>chezi mpira leo.
+- nr: 162
+  type: na
+  spm: Mtoto <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>rudi Bukoba?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>rudi Bukoba. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>rudi Bukoba.
+- nr: 163
+  type: na
+  spm: Vijana <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>fanyi kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 164
+  type: na
+  spm: Mwalimu <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>toka Bagamoyo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>toka Bagamoyo. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>toki Bagamoyo.
+- nr: 165
+  type: na
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">na</span>kaa Bukoba?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>kaa Bukoba. · Hapana, <span style="color:#a04000;font-weight:600">si</span>kai Bukoba.
+- nr: 166
+  type: na
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>penda kuku?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>penda kuku. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>pendi kuku.
+- nr: 167
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>taka soda baridi leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>taka soda baridi leo. · Hapana, <span style="color:#a04000;font-weight:600">si</span>taki soda baridi leo.
+- nr: 168
+  type: na
+  spm: Bibi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>omba chai sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>omba chai sasa. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>ombi chai sasa.
+- nr: 169
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>itwa Juma?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>itwa Juma. · Hapana, <span style="color:#a04000;font-weight:600">si</span>itwi Juma.
+- nr: 170
+  type: na
+  spm: Marcus <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>enda mji<span style="color:#9b2fd6;font-weight:600">ni</span> leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>enda mji<span style="color:#9b2fd6;font-weight:600">ni</span> leo. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>endi mji<span style="color:#9b2fd6;font-weight:600">ni</span> leo.
+- nr: 171
+  type: na
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la samaki soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la samaki soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>li samaki soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa.
+- nr: 172
+  type: na
+  spm: Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa chai?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa chai. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>nywi chai.
+- nr: 173
+  type: na
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">na</span>imba nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>imba nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo. · Hapana, <span style="color:#a04000;font-weight:600">si</span>imbi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo.
+- nr: 174
+  type: na
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>cheza shule<span style="color:#9b2fd6;font-weight:600">ni</span> sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>cheza shule<span style="color:#9b2fd6;font-weight:600">ni</span> sasa. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>chezi shule<span style="color:#9b2fd6;font-weight:600">ni</span> sasa.
+- nr: 175
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">si</span>rudi shule<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 176
+  type: na
+  spm: Mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi leo. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>fanyi kazi leo.
+- nr: 177
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>toka Denimarka?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>toka Denimarka. · Hapana, <span style="color:#a04000;font-weight:600">si</span>toki Denimarka.
+- nr: 178
+  type: na
+  spm: Yeye <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>kaa mji<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>kaa mji<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>kai mji<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 179
+  type: na
+  spm: Kaka na dada <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>la wali leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>la wali leo. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>pendi <span style="color:#2f8a2f;font-weight:600">ku</span>la wali leo.
+- nr: 180
+  type: na
+  spm: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>taka <span style="color:#2f8a2f;font-weight:600">ku</span>la sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>taka <span style="color:#2f8a2f;font-weight:600">ku</span>la sasa. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>taki <span style="color:#2f8a2f;font-weight:600">ku</span>la sasa.
+- nr: 181
+  type: na
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">na</span>omba lifti?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba lifti. · Hapana, <span style="color:#a04000;font-weight:600">si</span>ombi lifti.
+- nr: 182
+  type: na
+  spm: Vijana <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>itwa Amina?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>itwa Amina. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>itwi Amina.
+- nr: 183
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>enda Moshi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>enda Moshi. · Hapana, <span style="color:#a04000;font-weight:600">si</span>endi Moshi.
+- nr: 184
+  type: na
+  spm: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chipsi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chipsi. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>li chipsi.
+- nr: 185
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maziwa shule<span style="color:#9b2fd6;font-weight:600">ni</span> leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maziwa shule<span style="color:#9b2fd6;font-weight:600">ni</span> leo. · Hapana, <span style="color:#a04000;font-weight:600">si</span>nywi maziwa shule<span style="color:#9b2fd6;font-weight:600">ni</span> leo.
+- nr: 186
+  type: na
+  spm: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>imba mji<span style="color:#9b2fd6;font-weight:600">ni</span> sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>imba mji<span style="color:#9b2fd6;font-weight:600">ni</span> sasa. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>imbi mji<span style="color:#9b2fd6;font-weight:600">ni</span> sasa.
+- nr: 187
+  type: na
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>cheza ngoma kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>cheza ngoma kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>chezi ngoma kanisa<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 188
+  type: na
+  spm: Kaka <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>rudi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo.
+- nr: 189
+  type: na
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa. · Hapana, <span style="color:#a04000;font-weight:600">si</span>fanyi kazi soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa.
+- nr: 190
+  type: na
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>toka shule<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>toka shule<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>toki shule<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 191
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>kaa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>kaa nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo. · Hapana, <span style="color:#a04000;font-weight:600">si</span>kai nyumba<span style="color:#9b2fd6;font-weight:600">ni</span> leo.
+- nr: 192
+  type: na
+  spm: Ole <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda sasa. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>pendi <span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda sasa.
+- nr: 193
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>taka chakula?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>taka chakula. · Hapana, <span style="color:#a04000;font-weight:600">si</span>taki chakula.
+- nr: 194
+  type: na
+  spm: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>omba maji baridi leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>omba maji baridi leo. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>ombi maji baridi leo.
+- nr: 195
+  type: na
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>itwa Ole?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>itwa Ole. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>itwi Ole.
+- nr: 196
+  type: na
+  spm: Mtoto <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>enda nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>enda nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>endi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 197
+  type: na
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la ugali na nyama leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la ugali na nyama leo. · Hapana, <span style="color:#a04000;font-weight:600">si</span>li ugali na nyama leo.
+- nr: 198
+  type: na
+  spm: Kaka na dada <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa juici soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa juici soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>nywi juici soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa.
+- nr: 199
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>imba wimbo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>imba wimbo. · Hapana, <span style="color:#a04000;font-weight:600">si</span>imbi wimbo.
+- nr: 200
+  type: na
+  spm: Mwalimu <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>cheza soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>cheza soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>chezi soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo.
+- nr: 201
+  type: na
+  spm: Bibi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>fanyi kazi nyumba<span style="color:#9b2fd6;font-weight:600">ni</span>.
+- nr: 202
+  type: na
+  spm: Vijana <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>toka kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>toka kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> leo. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>toki kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> leo.
+- nr: 203
+  type: na
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>cheza ngoma?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>cheza ngoma. · Hapana, <span style="color:#a04000;font-weight:600">si</span>pendi <span style="color:#2f8a2f;font-weight:600">ku</span>cheza ngoma.
+- nr: 204
+  type: na
+  spm: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>taka pikipiki mpya leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>taka pikipiki mpya leo. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>taki pikipiki mpya leo.
+- nr: 205
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>omba soda mbili sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>omba soda mbili sasa. · Hapana, <span style="color:#a04000;font-weight:600">si</span>ombi soda mbili sasa.
+- nr: 206
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>enda soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>enda soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo. · Hapana, <span style="color:#a04000;font-weight:600">si</span>endi soko<span style="color:#9b2fd6;font-weight:600">ni</span> leo.
+- nr: 207
+  type: na
+  spm: Mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la matunda sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la matunda sasa. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>li matunda sasa.
+- nr: 208
+  type: na
+  spm: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda baridi?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda baridi. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>nywi soda baridi.
+- nr: 209
+  type: na
+  spm: Yeye <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>imba kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>imba kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> leo. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>imbi kanisa<span style="color:#9b2fd6;font-weight:600">ni</span> leo.
+- nr: 210
+  type: na
+  spm: Wewe <span style="color:#2747d6;font-weight:600">u</span><span style="color:#d62f2f;font-weight:600">na</span>cheza ngoma sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>cheza ngoma sasa. · Hapana, <span style="color:#a04000;font-weight:600">si</span>chezi ngoma sasa.
+- nr: 211
+  type: na
+  spm: Mama na baba <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>rudi Bukoba?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>rudi Bukoba. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>rudi Bukoba.
+- nr: 212
+  type: na
+  spm: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>fanya kazi leo. · Hapana, <span style="color:#a04000;font-weight:600">si</span>fanyi kazi leo.
+- nr: 213
+  type: na
+  spm: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>toka soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>toka soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>toki soko<span style="color:#9b2fd6;font-weight:600">ni</span> sasa.
+- nr: 214
+  type: na
+  spm: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>imba leo?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>penda <span style="color:#2f8a2f;font-weight:600">ku</span>imba leo. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>pendi <span style="color:#2f8a2f;font-weight:600">ku</span>imba leo.
+- nr: 215
+  type: na
+  spm: Kaka na dada <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>taka chumba safi sasa?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>taka chumba safi sasa. · Hapana, <span style="color:#a04000;font-weight:600">hawa</span>taki chumba safi sasa.
+- nr: 216
+  type: na
+  spm: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>omba chai nzuri?
+  svar: Ndiyo, <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>omba chai nzuri. · Hapana, <span style="color:#a04000;font-weight:600">ha</span>ombi chai nzuri.

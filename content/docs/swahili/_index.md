@@ -17,5 +17,6 @@ bookCollapseSection: true
 | [Swahili 5 – Sted: po, ko og ikke]({{< relref "swahili-5-sted" >}}) | Hvor er du? nipo/niko, hapa/huko/pale og nægtelser med si/ha |
 | [Swahili 6 – Sætninger i nutid (quiz og byt)]({{< relref "swahili-6-nutid-quiz" >}}) | Repetition af 1–3 i hele sætninger + tal og priser |
 | [Swahili 7 – Saa ngapi? Klokken, dage og måneder]({{< relref "swahili-7-saa" >}}) | Klokken (hele, halve, kvarte) med ure, ugedage og måneder |
+| [Swahili 8 – Nægtelser: ndiyo / hapana]({{< relref "swahili-8-negation" >}}) | 216 spørgsmål der skal besvares med ja og nej – fremtid, fortid og nutid |
 
 **Farverne:** <span style="color:#2747d6;font-weight:600">ni / u / a / tu / wa</span> = hvem · <span style="color:#d62f2f;font-weight:600">na / ta / li</span> = hvornår · <span style="color:#2f8a2f;font-weight:600">ku</span> = infinitiv · <span style="color:#8e44ad;font-weight:600">si / ha</span> = ikke · <span style="color:#e67e22;font-weight:600">-m- / -ku- / -ni- / -wa-</span> = objekt
