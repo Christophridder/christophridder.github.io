@@ -113,7 +113,8 @@ doc = [r"""\documentclass[a4paper]{article}
 \usepackage{fontspec}
 \usepackage{amsmath,amssymb,graphicx,tikz,xcolor}
 \usepackage[version=4]{mhchem}
-""" + "".join(rf"\definecolor{{type{re.sub(r'[^a-zA-Z]', '', n)}}}{{HTML}}{{{str(t.get('farve','2471A3')).lstrip('#')}}}" for n, t in TYPER.items()) + r"""
+""" + "".join(rf"\definecolor{{type{re.sub(r'[^a-zA-Z]', '', n)}}}{{HTML}}{{{str(t.get('farve','2471A3')).lstrip('#')}}}" for n, t in TYPER.items())
++ "".join(rf"\definecolor{{bg{re.sub(r'[^a-zA-Z]', '', n)}}}{{HTML}}{{{str(t['baggrund']).lstrip('#')}}}" for n, t in TYPER.items() if t.get('baggrund')) + r"""
 \definecolor{enhed}{HTML}{F9E79F}\definecolor{svarbg}{HTML}{EAF2F8}
 \pagestyle{empty}\setlength{\parindent}{0pt}
 \begin{document}"""]
@@ -125,7 +126,15 @@ for p in pages:
     for r in range(1, RK):
         doc.append(rf"\draw[black!35,dashed,line width=0.3pt] ([yshift=-{r*H}mm]current page.north west) -- ([yshift=-{r*H}mm]current page.north east);")
     for j, k in enumerate(p):
+        if TYPER.get(k["type"], {}).get("baggrund"):   # svag baggrundsfarve på hele kortet
+            c, r = j % KOL, j // KOL
+            doc.append(rf"\fill[bg{re.sub(r'[^a-zA-Z]', '', k['type'])}] ([xshift={c*W}mm,yshift=-{r*H}mm]current page.north west) rectangle ([xshift={(c+1)*W}mm,yshift=-{(r+1)*H}mm]current page.north west);")
         doc.append(card(k, j % KOL, j // KOL))
+    if any(TYPER.get(k["type"], {}).get("baggrund") for k in p):   # klippelinjer oven på baggrundene
+        for c in range(1, KOL):
+            doc.append(rf"\draw[black!35,dashed,line width=0.3pt] ([xshift={c*W}mm]current page.north west) -- ([xshift={c*W}mm]current page.south west);")
+        for r in range(1, RK):
+            doc.append(rf"\draw[black!35,dashed,line width=0.3pt] ([yshift=-{r*H}mm]current page.north west) -- ([yshift=-{r*H}mm]current page.north east);")
     doc.append(rf"\node[anchor=south,font=\tiny\sffamily,text=black!40] at ([yshift=1mm]current page.south) {{{tex(data['titel'])}}};")
     doc.append(r"\end{tikzpicture}\newpage")
 doc.append(r"\end{document}")

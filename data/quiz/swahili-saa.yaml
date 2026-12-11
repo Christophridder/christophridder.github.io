@@ -1,4 +1,4 @@
-# Quiz og byt – Swahili: klokken (hele, halve, kvarte)
+# Quiz og byt – Swahili: klokken, ugedage og måneder
 # Swahili-tid = dansk tid minus 6 timer (dagen starter kl. 7 = saa moja).
 # Print-PDF: python3 scripts/quizkort/build_pdf.py swahili-saa
 
@@ -33,247 +33,257 @@ typer:
   ur:
     label: Ur
     farve: 17A589
+  dag:
+    label: Ugedag
+    farve: 1E8449
+    baggrund: E8F5E9
+  maaned:
+    label: Måned
+    farve: B7950B
+    baggrund: FFF8DC
 kort:
 - nr: 1
   type: hele
-  spm: Klokken er syv (7.00).
-  svar: Saa moja
-  hint: 7 − 6 = 1 → moja
+  spm: Marcus spiser kl. 11.00.
+  svar: Marcus <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la saa tano.
+  hint: kula · 11 − 6 = 5 → tano
 - nr: 2
   type: hele
-  spm: Klokken er otte (8.00).
-  svar: Saa mbili
-  hint: 8 − 6 = 2 → mbili
+  spm: Mor synger i kirken kl. 10.00.
+  svar: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>imba kanisani saa nne.
+  hint: kuimba · 10 − 6 = 4 → nne
 - nr: 3
   type: hele
-  spm: Klokken er ni (9.00).
-  svar: Saa tatu
-  hint: 9 − 6 = 3 → tatu
+  spm: Vi spiser chapati kl. 13.00.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la chapati saa saba.
+  hint: kula · 13 = 1 · 1 + 6 = 7 → saba
 - nr: 4
   type: hele
-  spm: Klokken er ti (10.00).
-  svar: Saa nne
-  hint: 10 − 6 = 4 → nne
+  spm: Trine læser hjemme kl. 16.00.
+  svar: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>soma nyumbani saa kumi.
+  hint: kusoma · 16 = 4 · 4 + 6 = 10 → kumi
 - nr: 5
   type: hele
-  spm: Klokken er elleve (11.00).
-  svar: Saa tano
-  hint: 11 − 6 = 5 → tano
+  spm: Far drikker te kl. 7.00.
+  svar: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa chai saa moja.
+  hint: chai – te · 7 − 6 = 1 → moja
 - nr: 6
   type: hele
-  spm: Klokken er tolv (12.00).
-  svar: Saa sita
-  hint: 12 − 6 = 6 → sita
+  spm: Jeg går i skole kl. 8.00.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>enda shuleni saa mbili.
+  hint: kwenda · 8 − 6 = 2 → mbili
 - nr: 7
   type: hele
-  spm: Klokken er et (1.00).
-  svar: Saa saba
-  hint: 1 + 6 = 7 → saba
+  spm: Søster kommer hjem kl. 17.00.
+  svar: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>rudi nyumbani saa kumi na moja.
+  hint: kurudi · 17 = 5 · 5 + 6 = 11 → kumi na moja
 - nr: 8
   type: hele
-  spm: Klokken er to (2.00).
-  svar: Saa nane
-  hint: 2 + 6 = 8 → nane
+  spm: Geden spiser bogen kl. 9.00.
+  svar: Mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la kitabu saa tatu.
+  hint: kitabu – bog · 9 − 6 = 3 → tatu
 - nr: 9
   type: hele
-  spm: Klokken er tre (3.00).
-  svar: Saa tisa
-  hint: 3 + 6 = 9 → tisa
+  spm: Vi tager bussen til Moshi kl. 6.00.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>enda Moshi na basi saa kumi na mbili.
+  hint: na basi · 6 + 6 = 12 → kumi na mbili
 - nr: 10
   type: hele
-  spm: Klokken er fire (4.00).
-  svar: Saa kumi
-  hint: 4 + 6 = 10 → kumi
+  spm: Bror køber en motorcykel kl. 12.00.
+  svar: Kaka <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>nunua pikipiki saa sita.
+  hint: kununua – købe · 12 − 6 = 6 → sita
 - nr: 11
   type: hele
-  spm: Klokken er fem (5.00).
-  svar: Saa kumi na moja
-  hint: 5 + 6 = 11 → kumi na moja
+  spm: Ole kommer fra kirken kl. 14.00.
+  svar: Ole <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>toka kanisani saa nane.
+  hint: kutoka · 14 = 2 · 2 + 6 = 8 → nane
 - nr: 12
   type: hele
-  spm: Klokken er seks (6.00).
-  svar: Saa kumi na mbili
-  hint: 6 + 6 = 12 → kumi na mbili
+  spm: Løven sover kl. 22.00.
+  svar: Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>lala saa nne.
+  hint: kulala – sove · 22 = 10 · 10 − 6 = 4 → nne
 - nr: 13
   type: nusu
-  spm: Klokken er halv otte (7.30).
-  svar: Saa moja na nusu
-  hint: 7.30 · 7 − 6 = 1 → moja · nusu – halv
+  spm: Børnene leger på markedet kl. 17.30.
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>cheza sokoni saa kumi na moja na nusu.
+  hint: kucheza · 17 = 5 · 5 + 6 = 11 → kumi na moja · nusu
 - nr: 14
   type: nusu
-  spm: Klokken er halv ni (8.30).
-  svar: Saa mbili na nusu
-  hint: 8.30 · 8 − 6 = 2 → mbili · nusu – halv
+  spm: Jeg drikker en kold sodavand kl. 15.30.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda baridi saa tisa na nusu.
+  hint: kunywa · 15 = 3 · 3 + 6 = 9 → tisa · nusu
 - nr: 15
   type: nusu
-  spm: Klokken er halv ti (9.30).
-  svar: Saa tatu na nusu
-  hint: 9.30 · 9 − 6 = 3 → tatu · nusu – halv
+  spm: Børnene synger i skolen kl. 9.30.
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>imba shuleni saa tatu na nusu.
+  hint: kuimba · 9 − 6 = 3 → tatu · nusu
 - nr: 16
   type: nusu
-  spm: Klokken er halv elleve (10.30).
-  svar: Saa nne na nusu
-  hint: 10.30 · 10 − 6 = 4 → nne · nusu – halv
+  spm: Hun sælger mango kl. 10.30.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">na</span>uza maembe saa nne na nusu.
+  hint: kuuza – sælge · 10 − 6 = 4 → nne · nusu
 - nr: 17
   type: nusu
-  spm: Klokken er halv tolv (11.30).
-  svar: Saa tano na nusu
-  hint: 11.30 · 11 − 6 = 5 → tano · nusu – halv
+  spm: Vi kommer tilbage fra markedet kl. 12.30.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>rudi kutoka sokoni saa sita na nusu.
+  hint: kurudi · 12 − 6 = 6 → sita · nusu
 - nr: 18
   type: nusu
-  spm: Klokken er halv et (12.30).
-  svar: Saa sita na nusu
-  hint: 12.30 · 12 − 6 = 6 → sita · nusu – halv
+  spm: Læreren læser en bog kl. 20.30.
+  svar: Mwalimu <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>soma kitabu saa mbili na nusu.
+  hint: mwalimu · 20 = 8 · 8 − 6 = 2 → mbili · nusu
 - nr: 19
   type: nusu
-  spm: Klokken er halv to (1.30).
-  svar: Saa saba na nusu
-  hint: 1.30 · 1 + 6 = 7 → saba · nusu – halv
+  spm: De spiser ris og kylling kl. 18.30.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la wali na kuku saa kumi na mbili na
+    nusu.
+  hint: wali – ris · 18 = 6 · 6 + 6 = 12 → kumi na mbili · nusu
 - nr: 20
   type: nusu
-  spm: Klokken er halv tre (2.30).
-  svar: Saa nane na nusu
-  hint: 2.30 · 2 + 6 = 8 → nane · nusu – halv
+  spm: Mor går på markedet kl. 7.30.
+  svar: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>enda sokoni saa moja na nusu.
+  hint: kwenda · 7 − 6 = 1 → moja · nusu
 - nr: 21
   type: nusu
-  spm: Klokken er halv fire (3.30).
-  svar: Saa tisa na nusu
-  hint: 3.30 · 3 + 6 = 9 → tisa · nusu – halv
+  spm: Marcus spiller fodbold kl. 16.30.
+  svar: Marcus <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>cheza mpira saa kumi na nusu.
+  hint: mpira – bold · 16 = 4 · 4 + 6 = 10 → kumi · nusu
 - nr: 22
   type: nusu
-  spm: Klokken er halv fem (4.30).
-  svar: Saa kumi na nusu
-  hint: 4.30 · 4 + 6 = 10 → kumi · nusu – halv
+  spm: Vi drikker mælk kl. 8.30.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa maziwa saa mbili na nusu.
+  hint: maziwa – mælk · 8 − 6 = 2 → mbili · nusu
 - nr: 23
   type: nusu
-  spm: Klokken er halv seks (5.30).
-  svar: Saa kumi na moja na nusu
-  hint: 5.30 · 5 + 6 = 11 → kumi na moja · nusu – halv
+  spm: Monica tager af sted kl. 13.30.
+  svar: Monica <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>ondoka saa saba na nusu.
+  hint: kuondoka · 13 = 1 · 1 + 6 = 7 → saba · nusu
 - nr: 24
   type: nusu
-  spm: Klokken er halv syv (6.30).
-  svar: Saa kumi na mbili na nusu
-  hint: 6.30 · 6 + 6 = 12 → kumi na mbili · nusu – halv
+  spm: Jeg sover kl. 21.30.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>lala saa tatu na nusu.
+  hint: kulala · 21 = 9 · 9 − 6 = 3 → tatu · nusu
 - nr: 25
   type: robo
-  spm: Klokken er kvart over syv (7.15).
-  svar: Saa moja na robo
-  hint: 7 − 6 = 1 → moja · na robo – og en kvart
+  spm: Ib køber en banan kl. 12.15.
+  svar: Ib <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>nunua ndizi saa sita na robo.
+  hint: kununua – købe · 12 − 6 = 6 → sita · na robo
 - nr: 26
   type: robo
-  spm: Klokken er kvart over otte (8.15).
-  svar: Saa mbili na robo
-  hint: 8 − 6 = 2 → mbili · na robo – og en kvart
+  spm: Løven drikker øl i kirken kl. 14.15.
+  svar: Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa bia kanisani saa nane na
+    robo.
+  hint: kunywa · 14 = 2 · 2 + 6 = 8 → nane · na robo
 - nr: 27
   type: robo
-  spm: Klokken er kvart over ni (9.15).
-  svar: Saa tatu na robo
-  hint: 9 − 6 = 3 → tatu · na robo – og en kvart
+  spm: Ib ankommer til Bukoba kl. 11.15.
+  svar: Ib <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>fika Bukoba saa tano na robo.
+  hint: kufika – ankomme · 11 − 6 = 5 → tano · na robo
 - nr: 28
   type: robo
-  spm: Klokken er kvart over ti (10.15).
-  svar: Saa nne na robo
-  hint: 10 − 6 = 4 → nne · na robo – og en kvart
+  spm: Far kommer hjem kl. 18.15.
+  svar: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>rudi nyumbani saa kumi na mbili na robo.
+  hint: kurudi · 18 = 6 · 6 + 6 = 12 → kumi na mbili · na robo
 - nr: 29
   type: robo
-  spm: Klokken er kvart over elleve (11.15).
-  svar: Saa tano na robo
-  hint: 11 − 6 = 5 → tano · na robo – og en kvart
+  spm: Børnene spiser maandazi kl. 10.15.
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la maandazi saa nne na robo.
+  hint: kula · 10 − 6 = 4 → nne · na robo
 - nr: 30
   type: robo
-  spm: Klokken er kvart over tolv (12.15).
-  svar: Saa sita na robo
-  hint: 12 − 6 = 6 → sita · na robo – og en kvart
+  spm: Hun synger på vejen kl. 15.15.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">na</span>imba barabarani saa tisa na robo.
+  hint: kuimba · 15 = 3 · 3 + 6 = 9 → tisa · na robo
 - nr: 31
   type: robo
-  spm: Klokken er kvart over et (1.15).
-  svar: Saa saba na robo
-  hint: 1 + 6 = 7 → saba · na robo – og en kvart
+  spm: Vi læser swahili kl. 8.15.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>soma Kiswahili saa mbili na robo.
+  hint: kusoma · 8 − 6 = 2 → mbili · na robo
 - nr: 32
   type: robo
-  spm: Klokken er kvart over to (2.15).
-  svar: Saa nane na robo
-  hint: 2 + 6 = 8 → nane · na robo – og en kvart
+  spm: Jeg køber vand kl. 13.15.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>nunua maji saa saba na robo.
+  hint: kununua · 13 = 1 · 1 + 6 = 7 → saba · na robo
 - nr: 33
   type: robo
-  spm: Klokken er kvart over tre (3.15).
-  svar: Saa tisa na robo
-  hint: 3 + 6 = 9 → tisa · na robo – og en kvart
+  spm: Bedstemor drikker te kl. 16.15.
+  svar: Bibi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa chai saa kumi na robo.
+  hint: bibi – bedstemor · 16 = 4 · 4 + 6 = 10 → kumi · na robo
 - nr: 34
   type: robo
-  spm: Klokken er kvart over fire (4.15).
-  svar: Saa kumi na robo
-  hint: 4 + 6 = 10 → kumi · na robo – og en kvart
+  spm: Geden går i kirke kl. 9.15.
+  svar: Mbuzi <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>enda kanisani saa tatu na robo.
+  hint: mbuzi – ged · 9 − 6 = 3 → tatu · na robo
 - nr: 35
   type: robo
-  spm: Klokken er kvart over fem (5.15).
-  svar: Saa kumi na moja na robo
-  hint: 5 + 6 = 11 → kumi na moja · na robo – og en kvart
+  spm: Trine spiser fisk kl. 19.15.
+  svar: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la samaki saa moja na robo.
+  hint: samaki – fisk · 19 = 7 · 7 − 6 = 1 → moja · na robo
 - nr: 36
   type: robo
-  spm: Klokken er kvart over seks (6.15).
-  svar: Saa kumi na mbili na robo
-  hint: 6 + 6 = 12 → kumi na mbili · na robo – og en kvart
+  spm: Ole og Ib tager til byen kl. 7.15.
+  svar: Ole na Ib <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>enda mjini saa moja na robo.
+  hint: mji – by · 7 − 6 = 1 → moja · na robo
 - nr: 37
   type: kasorobo
-  spm: Klokken er kvart i otte (7.45).
-  svar: Saa mbili kasorobo
-  hint: 'kasorobo → næste time: 8 − 6 = 2 → mbili'
+  spm: Løven danser på markedet kl. 20.45.
+  svar: Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>cheza sokoni saa tatu kasorobo.
+  hint: 'kucheza · kasorobo → næste time: 9 − 6 = 3 → tatu'
 - nr: 38
   type: kasorobo
-  spm: Klokken er kvart i ni (8.45).
-  svar: Saa tatu kasorobo
-  hint: 'kasorobo → næste time: 9 − 6 = 3 → tatu'
+  spm: Jeg kommer til skolen kl. 7.45.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>fika shuleni saa mbili kasorobo.
+  hint: 'kufika · kasorobo → næste time: 8 − 6 = 2 → mbili'
 - nr: 39
   type: kasorobo
-  spm: Klokken er kvart i ti (9.45).
-  svar: Saa nne kasorobo
-  hint: 'kasorobo → næste time: 10 − 6 = 4 → nne'
+  spm: Vi synger i landsbyen kl. 17.45.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>imba kijijini saa kumi na mbili kasorobo.
+  hint: 'kijiji · kasorobo → næste time: 6 + 6 = 12 → kumi na mbili'
 - nr: 40
   type: kasorobo
-  spm: Klokken er kvart i elleve (10.45).
-  svar: Saa tano kasorobo
-  hint: 'kasorobo → næste time: 11 − 6 = 5 → tano'
+  spm: Mor køber sukker kl. 10.45.
+  svar: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>nunua sukari saa tano kasorobo.
+  hint: 'sukari · kasorobo → næste time: 11 − 6 = 5 → tano'
 - nr: 41
   type: kasorobo
-  spm: Klokken er kvart i tolv (11.45).
-  svar: Saa sita kasorobo
-  hint: 'kasorobo → næste time: 12 − 6 = 6 → sita'
+  spm: Børnene sover kl. 21.45.
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>lala saa nne kasorobo.
+  hint: 'kulala · kasorobo → næste time: 10 − 6 = 4 → nne'
 - nr: 42
   type: kasorobo
-  spm: Klokken er kvart i et (12.45).
-  svar: Saa saba kasorobo
-  hint: 'kasorobo → næste time: 1 + 6 = 7 → saba'
+  spm: Far spiser ugali kl. 12.45.
+  svar: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la ugali saa saba kasorobo.
+  hint: 'kula · kasorobo → næste time: 1 + 6 = 7 → saba'
 - nr: 43
   type: kasorobo
-  spm: Klokken er kvart i to (1.45).
-  svar: Saa nane kasorobo
-  hint: 'kasorobo → næste time: 2 + 6 = 8 → nane'
+  spm: Hun drikker juice kl. 14.45.
+  svar: <span style="color:#2747d6;font-weight:600">A</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa juici saa tisa kasorobo.
+  hint: 'kunywa · kasorobo → næste time: 3 + 6 = 9 → tisa'
 - nr: 44
   type: kasorobo
-  spm: Klokken er kvart i tre (2.45).
-  svar: Saa tisa kasorobo
-  hint: 'kasorobo → næste time: 3 + 6 = 9 → tisa'
+  spm: Jeg tager til Zanzibar med flyet kl. 6.45.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>enda Zanzibar na ndege saa moja kasorobo.
+  hint: 'na ndege · kasorobo → næste time: 7 − 6 = 1 → moja'
 - nr: 45
   type: kasorobo
-  spm: Klokken er kvart i fire (3.45).
-  svar: Saa kumi kasorobo
-  hint: 'kasorobo → næste time: 4 + 6 = 10 → kumi'
+  spm: De kommer tilbage fra Bagamoyo kl. 15.45.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span>rudi kutoka Bagamoyo saa kumi kasorobo.
+  hint: 'kurudi · kasorobo → næste time: 4 + 6 = 10 → kumi'
 - nr: 46
   type: kasorobo
-  spm: Klokken er kvart i fem (4.45).
-  svar: Saa kumi na moja kasorobo
-  hint: 'kasorobo → næste time: 5 + 6 = 11 → kumi na moja'
+  spm: Læreren kommer kl. 8.45.
+  svar: Mwalimu <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja saa tatu kasorobo.
+  hint: 'kuja (beholder ku) · kasorobo → næste time: 9 − 6 = 3 → tatu'
 - nr: 47
   type: kasorobo
-  spm: Klokken er kvart i seks (5.45).
-  svar: Saa kumi na mbili kasorobo
-  hint: 'kasorobo → næste time: 6 + 6 = 12 → kumi na mbili'
+  spm: Jeg giver dig en cola kl. 11.45.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#e67e22;font-weight:600">ku</span>pa koka saa sita kasorobo.
+  hint: 'kupa – give · kasorobo → næste time: 12 − 6 = 6 → sita'
 - nr: 48
   type: kasorobo
-  spm: Klokken er kvart i syv (6.45).
-  svar: Saa moja kasorobo
-  hint: 'kasorobo → næste time: 7 − 6 = 1 → moja'
+  spm: De spiller tromme på markedet kl. 18.45.
+  svar: <span style="color:#2747d6;font-weight:600">Wa</span><span style="color:#d62f2f;font-weight:600">na</span>cheza ngoma sokoni saa moja kasorobo.
+  hint: 'ngoma · kasorobo → næste time: 7 − 6 = 1 → moja'
 - nr: 49
   type: saetning
   spm: Hvad er klokken?
@@ -335,74 +345,318 @@ kort:
   svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>ondoka saa tano na robo asubuhi.
   hint: 11 − 6 = 5 · kuondoka – tage af sted
 - nr: 61
+  type: dag
+  spm: På søndag spiser vi derhjemme.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>la nyumbani Jumapili.
+  hint: Juma + pili (2) → søndag
+- nr: 62
+  type: dag
+  spm: Om mandagen går børnene i skole.
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>enda shuleni Jumatatu.
+  hint: Juma + tatu (3) → mandag
+- nr: 63
+  type: dag
+  spm: Hvilken dag er det i dag?
+  svar: Leo ni siku gani?
+  hint: siku – dag · gani – hvilken
+- nr: 64
+  type: dag
+  spm: I dag er det fredag.
+  svar: Leo ni Ijumaa.
+  hint: Ijumaa – fredag
+- nr: 65
+  type: dag
+  spm: I morgen er det lørdag.
+  svar: Kesho ni Jumamosi.
+  hint: Juma + mosi (1) → lørdag
+- nr: 66
+  type: dag
+  spm: I går var det torsdag.
+  svar: Jana ilikuwa Alhamisi.
+  hint: Alhamisi – torsdag · jana ilikuwa – i går var det
+- nr: 67
+  type: dag
+  spm: På tirsdag tager vi til Moshi.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span>enda Moshi Jumanne.
+  hint: Juma + nne (4) → tirsdag
+- nr: 68
+  type: dag
+  spm: Om onsdagen spiller jeg tromme.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>cheza ngoma Jumatano.
+  hint: Juma + tano (5) → onsdag
+- nr: 69
+  type: dag
+  spm: Mor kommer hjem på torsdag.
+  svar: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi nyumbani Alhamisi.
+  hint: Alhamisi – torsdag
+- nr: 70
+  type: dag
+  spm: Om fredagen spiser vi fisk.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la samaki Ijumaa.
+  hint: Ijumaa – fredag
+- nr: 71
+  type: dag
+  spm: På lørdag går vi på markedet.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span>enda sokoni Jumamosi.
+  hint: Juma + mosi (1) → lørdag
+- nr: 72
+  type: dag
+  spm: Om søndagen synger vi i kirken.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>imba kanisani Jumapili.
+  hint: Juma + pili (2) → søndag
+- nr: 73
+  type: dag
+  spm: Mandag morgen er jeg i skolen.
+  svar: Jumatatu asubuhi <span style="color:#2747d6;font-weight:600">ni</span><b>po</b> shuleni.
+  hint: Juma + tatu (3) → mandag · nipo – jeg er (sted)
+- nr: 74
+  type: dag
+  spm: Løven kommer på onsdag!
+  svar: Simba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja Jumatano!
+  hint: Juma + tano (5) → onsdag
+- nr: 75
+  type: dag
+  spm: I lørdags var vi i Bukoba.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa Bukoba Jumamosi.
+  hint: Juma + mosi (1) → lørdag
+- nr: 76
+  type: dag
+  spm: Hvad laver du på søndag?
+  svar: <span style="color:#2747d6;font-weight:600">U</span><span style="color:#d62f2f;font-weight:600">ta</span>fanya nini Jumapili?
+  hint: Juma + pili (2) → søndag · kufanya – gøre · nini – hvad
+- nr: 77
+  type: dag
+  spm: Om tirsdagen læser Trine hjemme.
+  svar: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>soma nyumbani Jumanne.
+  hint: Juma + nne (4) → tirsdag
+- nr: 78
+  type: dag
+  spm: Fredag aften danser vi.
+  svar: Ijumaa jioni <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">na</span>cheza.
+  hint: Ijumaa – fredag
+- nr: 79
+  type: dag
+  spm: På torsdag køber jeg en motorcykel.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">ta</span>nunua pikipiki Alhamisi.
+  hint: Alhamisi – torsdag
+- nr: 80
+  type: dag
+  spm: I dag er det mandag, i morgen er det tirsdag.
+  svar: Leo ni Jumatatu, kesho ni Jumanne.
+  hint: Juma + tatu (3) → mandag
+- nr: 81
+  type: maaned
+  spm: I januar bliver jeg hjemme.
+  svar: Mwezi wa kwanza <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>kaa nyumbani.
+  hint: januar = 1. måned → mwezi wa kwanza (ikke moja!)
+- nr: 82
+  type: maaned
+  spm: Vi tager til Bukoba i januar.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span>enda Bukoba mwezi wa kwanza.
+  hint: januar = 1. måned → mwezi wa kwanza (ikke moja!)
+- nr: 83
+  type: maaned
+  spm: I februar er det koldt i Danmark.
+  svar: Mwezi wa pili kuna baridi Denimarka.
+  hint: februar = 2. måned → mwezi wa pili (ikke mbili!)
+- nr: 84
+  type: maaned
+  spm: Mor kommer i februar.
+  svar: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja mwezi wa pili.
+  hint: februar = 2. måned → mwezi wa pili (ikke mbili!)
+- nr: 85
+  type: maaned
+  spm: I marts spiser vi mango.
+  svar: Mwezi wa tatu <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la maembe.
+  hint: marts = 3. måned → mwezi wa tatu
+- nr: 86
+  type: maaned
+  spm: Bror kommer hjem i marts.
+  svar: Kaka <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>rudi nyumbani mwezi wa tatu.
+  hint: marts = 3. måned → mwezi wa tatu
+- nr: 87
+  type: maaned
+  spm: Vi synger i kirken i april.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>imba kanisani mwezi wa nne.
+  hint: april = 4. måned → mwezi wa nne
+- nr: 88
+  type: maaned
+  spm: I april er vi i skolen.
+  svar: Mwezi wa nne <span style="color:#2747d6;font-weight:600">tu</span><b>po</b> shuleni.
+  hint: april = 4. måned → mwezi wa nne
+- nr: 89
+  type: maaned
+  spm: I maj leger børnene på markedet.
+  svar: Mwezi wa tano watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>cheza sokoni.
+  hint: maj = 5. måned → mwezi wa tano
+- nr: 90
+  type: maaned
+  spm: Trine læser bøger i maj.
+  svar: Trine <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>soma vitabu mwezi wa tano.
+  hint: maj = 5. måned → mwezi wa tano
+- nr: 91
+  type: maaned
+  spm: I juni drikker vi kolde sodavand.
+  svar: Mwezi wa sita <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>nywa soda baridi.
+  hint: juni = 6. måned → mwezi wa sita
+- nr: 92
+  type: maaned
+  spm: Jeg tager til Zanzibar i juni.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">ta</span>enda Zanzibar mwezi wa sita.
+  hint: juni = 6. måned → mwezi wa sita
+- nr: 93
+  type: maaned
+  spm: Vi tager til Tanzania i juli.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span>enda Tanzania mwezi wa saba.
+  hint: juli = 7. måned → mwezi wa saba
+- nr: 94
+  type: maaned
+  spm: I juli bor jeg i Bagamoyo.
+  svar: Mwezi wa saba <span style="color:#2747d6;font-weight:600">ni</span><span style="color:#d62f2f;font-weight:600">na</span>ishi Bagamoyo.
+  hint: juli = 7. måned → mwezi wa saba
+- nr: 95
+  type: maaned
+  spm: Søster kommer i august.
+  svar: Dada <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja mwezi wa nane.
+  hint: august = 8. måned → mwezi wa nane
+- nr: 96
+  type: maaned
+  spm: I august var vi i Moshi.
+  svar: Mwezi wa nane <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">li</span><span style="color:#2f8a2f;font-weight:600">ku</span>wa Moshi.
+  hint: august = 8. måned → mwezi wa nane
+- nr: 97
+  type: maaned
+  spm: I september er børnene i skolen.
+  svar: Mwezi wa tisa watoto <span style="color:#2747d6;font-weight:600">wa</span><b>po</b> shuleni.
+  hint: september = 9. måned → mwezi wa tisa
+- nr: 98
+  type: maaned
+  spm: Far tager til Arusha i september.
+  svar: Baba <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">ta</span>enda Arusha mwezi wa tisa.
+  hint: september = 9. måned → mwezi wa tisa
+- nr: 99
+  type: maaned
+  spm: I oktober køber vi en ged.
+  svar: Mwezi wa kumi <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">ta</span>nunua mbuzi.
+  hint: oktober = 10. måned → mwezi wa kumi
+- nr: 100
+  type: maaned
+  spm: Vi synger på markedet i oktober.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>imba sokoni mwezi wa kumi.
+  hint: oktober = 10. måned → mwezi wa kumi
+- nr: 101
+  type: maaned
+  spm: I november bliver vi hjemme.
+  svar: Mwezi wa kumi na moja <span style="color:#2747d6;font-weight:600">tu</span><span style="color:#d62f2f;font-weight:600">na</span>kaa nyumbani.
+  hint: november = 11. måned → mwezi wa kumi na moja
+- nr: 102
+  type: maaned
+  spm: Jeg læser swahili i november.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>soma Kiswahili mwezi wa kumi na moja.
+  hint: november = 11. måned → mwezi wa kumi na moja
+- nr: 103
+  type: maaned
+  spm: I december kommer børnene hjem.
+  svar: Mwezi wa kumi na mbili watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>rudi nyumbani.
+  hint: december = 12. måned → mwezi wa kumi na mbili
+- nr: 104
+  type: maaned
+  spm: Vi spiser kylling og ris i december.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la kuku na wali mwezi wa kumi na mbili.
+  hint: december = 12. måned → mwezi wa kumi na mbili
+- nr: 105
   type: ur
   spm: Saa ngapi?
   svar: Saa tisa na nusu
   hint: 3 + 6 = 9 → tisa · nusu – halv
   billede: ur-0330
-- nr: 62
+- nr: 106
   type: ur
   spm: Saa ngapi?
   svar: Saa moja na robo
   hint: 7 − 6 = 1 → moja · na robo
   billede: ur-0715
-- nr: 63
+- nr: 107
   type: ur
   spm: Saa ngapi?
   svar: Saa nne kasorobo
   hint: 'kasorobo → næste time: 10 − 6 = 4 → nne'
   billede: ur-0945
-- nr: 64
+- nr: 108
   type: ur
   spm: Saa ngapi?
   svar: Saa sita na nusu
   hint: 12 − 6 = 6 → sita · nusu – halv
   billede: ur-1230
-- nr: 65
+- nr: 109
   type: ur
   spm: Saa ngapi?
   svar: Saa nane na robo
   hint: 2 + 6 = 8 → nane · na robo
   billede: ur-0215
-- nr: 66
+- nr: 110
   type: ur
   spm: Saa ngapi?
   svar: Saa kumi na moja kasorobo
   hint: 'kasorobo → næste time: 5 + 6 = 11 → kumi na moja'
   billede: ur-0445
-- nr: 67
+- nr: 111
   type: ur
   spm: Saa ngapi?
   svar: Saa kumi na mbili na nusu
   hint: 6 + 6 = 12 → kumi na mbili · nusu – halv
   billede: ur-0630
-- nr: 68
+- nr: 112
   type: ur
   spm: Saa ngapi?
   svar: Saa nne na robo
   hint: 10 − 6 = 4 → nne · na robo
   billede: ur-1015
-- nr: 69
+- nr: 113
   type: ur
   spm: Saa ngapi?
   svar: Saa sita kasorobo
   hint: 'kasorobo → næste time: 12 − 6 = 6 → sita'
   billede: ur-1145
-- nr: 70
+- nr: 114
   type: ur
   spm: Saa ngapi?
   svar: Saa saba na nusu
   hint: 1 + 6 = 7 → saba · nusu – halv
   billede: ur-0130
-- nr: 71
+- nr: 115
   type: ur
   spm: Saa ngapi?
   svar: Saa mbili
   hint: 8 − 6 = 2 → mbili
   billede: ur-0800
-- nr: 72
+- nr: 116
   type: ur
   spm: Saa ngapi?
   svar: Saa kumi na moja
   hint: 5 + 6 = 11 → kumi na moja
   billede: ur-0500
+- nr: 117
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa tatu kasorobo
+  hint: 'kasorobo → næste time: 9 − 6 = 3 → tatu'
+  billede: ur-0845
+- nr: 118
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa kumi na robo
+  hint: 4 + 6 = 10 → kumi · na robo
+  billede: ur-0415
+- nr: 119
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa tano na nusu
+  hint: 11 − 6 = 5 → tano · nusu – halv
+  billede: ur-1130
+- nr: 120
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa kumi na mbili na robo
+  hint: 6 + 6 = 12 → kumi na mbili · na robo
+  billede: ur-0615

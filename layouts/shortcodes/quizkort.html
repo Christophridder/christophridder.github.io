@@ -42,7 +42,7 @@
 {{- range sort .kort "nr" }}
   {{- $t := index $typer .type | default (dict "label" .type "farve" "2471A3") -}}
   {{- $m := .maerke | default (cond (eq .enhed true) "enhed" "") -}}
-  <div class="qk-card" data-type="{{ .type }}" data-enhed="{{ if $m }}1{{ end }}" style="border-top:5px solid #{{ strings.TrimPrefix "#" (string $t.farve) }}">
+  <div class="qk-card" data-type="{{ .type }}" data-enhed="{{ if $m }}1{{ end }}" style="border-top:5px solid #{{ strings.TrimPrefix "#" (string $t.farve) }}{{ with $t.baggrund }};background:#{{ strings.TrimPrefix "#" (string .) }};color:#1d1f22{{ end }}">
     <div class="qk-head"><span class="qk-nr">{{ .nr }}</span><span class="qk-type">{{ $t.label }}</span>{{ with $m }}<span class="qk-enhed">{{ . }}</span>{{ end }}</div>
     <div class="qk-spm">{{ .spm | markdownify }}</div>
     {{- with .billede }}<img src="{{ printf "img/quiz-%s/%s.svg" $navn . | relURL }}" alt="Graf til kort">{{ end }}
