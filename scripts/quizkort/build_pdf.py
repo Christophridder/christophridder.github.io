@@ -66,10 +66,15 @@ def card(k, col, row):
     spm_str = r"\small" if har_bill else (SKRIFT_LANG if len(str(k["spm"])) > LANG_GRAENSE else SKRIFT)
     bill = ""
     if har_bill:
-        bh = 52 if uden_svar else 37
+        bh = float(data.get("print_billede_hoejde", 52 if uden_svar else 37))
         bill = rf"\par\vspace{{1mm}}\centering\includegraphics[height={bh}mm,width=90mm,keepaspectratio]{{{os.path.join(IMG, k['billede'])}.pdf}}"
     body = (rf"\begin{{minipage}}[t][{H-(10 if uden_svar else STRIBE+SK+8):.1f}mm][t]{{{W-10:.1f}mm}}{badge}\par\vspace{{{1.5 if har_bill else (0.8 if SVAR_KANT else (2 if KUN_HINT else 4))}mm}}"
             rf"{{{spm_str}\raggedright {tex(k['spm'])}\par}}{bill}\end{{minipage}}")
+    if SVAR_KANT and har_bill:   # billede til højre, tekst til venstre (svar-kant-layout)
+        bh = float(data.get("print_billede_hoejde", 24))
+        venstre = rf"\begin{{minipage}}[t]{{{W-10-bh-4:.1f}mm}}{badge}\par\vspace{{2mm}}{{{SKRIFT}\raggedright {tex(k['spm'])}\par}}\end{{minipage}}"
+        hoejre = rf"\begin{{minipage}}[t]{{{bh+2:.1f}mm}}\vspace{{0pt}}\includegraphics[height={bh}mm]{{{os.path.join(IMG, k['billede'])}.pdf}}\end{{minipage}}"
+        body = rf"\begin{{minipage}}[t]{{{W-10:.1f}mm}}{venstre}\hfill{hoejre}\end{{minipage}}"
     if uden_svar:
         return rf"""
 \node[anchor=north west,inner sep=0] at ([xshift={x0+5}mm,yshift=-{y0+4}mm]current page.north west) {{{body}}};

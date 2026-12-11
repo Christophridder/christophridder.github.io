@@ -1,0 +1,408 @@
+# Quiz og byt – Swahili: klokken (hele, halve, kvarte)
+# Swahili-tid = dansk tid minus 6 timer (dagen starter kl. 7 = saa moja).
+# Print-PDF: python3 scripts/quizkort/build_pdf.py swahili-saa
+
+titel: 'Quiz og byt – Swahili: Saa ngapi? (klokken)'
+print_kun_hint: true
+print_svar_kant: true
+print_kolonner: 2
+print_raekker: 6
+print_skrift: \huge
+print_skrift_lang: \LARGE
+print_lang_graense: 36
+print_billede_hoejde: 21
+print_svar_hoejde: 9
+print_hint_hoejde: 9
+print_kant_skrift: \small
+typer:
+  hele:
+    label: Hele timer
+    farve: 1E8449
+  nusu:
+    label: Halv
+    farve: 2471A3
+  robo:
+    label: Kvart over
+    farve: D68910
+  kasorobo:
+    label: Kvart i
+    farve: C0392B
+  saetning:
+    label: Sætning
+    farve: 8E44AD
+  ur:
+    label: Ur
+    farve: 17A589
+kort:
+- nr: 1
+  type: hele
+  spm: Klokken er syv (7.00).
+  svar: Saa moja
+  hint: 7 − 6 = 1 → moja
+- nr: 2
+  type: hele
+  spm: Klokken er otte (8.00).
+  svar: Saa mbili
+  hint: 8 − 6 = 2 → mbili
+- nr: 3
+  type: hele
+  spm: Klokken er ni (9.00).
+  svar: Saa tatu
+  hint: 9 − 6 = 3 → tatu
+- nr: 4
+  type: hele
+  spm: Klokken er ti (10.00).
+  svar: Saa nne
+  hint: 10 − 6 = 4 → nne
+- nr: 5
+  type: hele
+  spm: Klokken er elleve (11.00).
+  svar: Saa tano
+  hint: 11 − 6 = 5 → tano
+- nr: 6
+  type: hele
+  spm: Klokken er tolv (12.00).
+  svar: Saa sita
+  hint: 12 − 6 = 6 → sita
+- nr: 7
+  type: hele
+  spm: Klokken er et (1.00).
+  svar: Saa saba
+  hint: 1 + 6 = 7 → saba
+- nr: 8
+  type: hele
+  spm: Klokken er to (2.00).
+  svar: Saa nane
+  hint: 2 + 6 = 8 → nane
+- nr: 9
+  type: hele
+  spm: Klokken er tre (3.00).
+  svar: Saa tisa
+  hint: 3 + 6 = 9 → tisa
+- nr: 10
+  type: hele
+  spm: Klokken er fire (4.00).
+  svar: Saa kumi
+  hint: 4 + 6 = 10 → kumi
+- nr: 11
+  type: hele
+  spm: Klokken er fem (5.00).
+  svar: Saa kumi na moja
+  hint: 5 + 6 = 11 → kumi na moja
+- nr: 12
+  type: hele
+  spm: Klokken er seks (6.00).
+  svar: Saa kumi na mbili
+  hint: 6 + 6 = 12 → kumi na mbili
+- nr: 13
+  type: nusu
+  spm: Klokken er halv otte (7.30).
+  svar: Saa moja na nusu
+  hint: 7.30 · 7 − 6 = 1 → moja · nusu – halv
+- nr: 14
+  type: nusu
+  spm: Klokken er halv ni (8.30).
+  svar: Saa mbili na nusu
+  hint: 8.30 · 8 − 6 = 2 → mbili · nusu – halv
+- nr: 15
+  type: nusu
+  spm: Klokken er halv ti (9.30).
+  svar: Saa tatu na nusu
+  hint: 9.30 · 9 − 6 = 3 → tatu · nusu – halv
+- nr: 16
+  type: nusu
+  spm: Klokken er halv elleve (10.30).
+  svar: Saa nne na nusu
+  hint: 10.30 · 10 − 6 = 4 → nne · nusu – halv
+- nr: 17
+  type: nusu
+  spm: Klokken er halv tolv (11.30).
+  svar: Saa tano na nusu
+  hint: 11.30 · 11 − 6 = 5 → tano · nusu – halv
+- nr: 18
+  type: nusu
+  spm: Klokken er halv et (12.30).
+  svar: Saa sita na nusu
+  hint: 12.30 · 12 − 6 = 6 → sita · nusu – halv
+- nr: 19
+  type: nusu
+  spm: Klokken er halv to (1.30).
+  svar: Saa saba na nusu
+  hint: 1.30 · 1 + 6 = 7 → saba · nusu – halv
+- nr: 20
+  type: nusu
+  spm: Klokken er halv tre (2.30).
+  svar: Saa nane na nusu
+  hint: 2.30 · 2 + 6 = 8 → nane · nusu – halv
+- nr: 21
+  type: nusu
+  spm: Klokken er halv fire (3.30).
+  svar: Saa tisa na nusu
+  hint: 3.30 · 3 + 6 = 9 → tisa · nusu – halv
+- nr: 22
+  type: nusu
+  spm: Klokken er halv fem (4.30).
+  svar: Saa kumi na nusu
+  hint: 4.30 · 4 + 6 = 10 → kumi · nusu – halv
+- nr: 23
+  type: nusu
+  spm: Klokken er halv seks (5.30).
+  svar: Saa kumi na moja na nusu
+  hint: 5.30 · 5 + 6 = 11 → kumi na moja · nusu – halv
+- nr: 24
+  type: nusu
+  spm: Klokken er halv syv (6.30).
+  svar: Saa kumi na mbili na nusu
+  hint: 6.30 · 6 + 6 = 12 → kumi na mbili · nusu – halv
+- nr: 25
+  type: robo
+  spm: Klokken er kvart over syv (7.15).
+  svar: Saa moja na robo
+  hint: 7 − 6 = 1 → moja · na robo – og en kvart
+- nr: 26
+  type: robo
+  spm: Klokken er kvart over otte (8.15).
+  svar: Saa mbili na robo
+  hint: 8 − 6 = 2 → mbili · na robo – og en kvart
+- nr: 27
+  type: robo
+  spm: Klokken er kvart over ni (9.15).
+  svar: Saa tatu na robo
+  hint: 9 − 6 = 3 → tatu · na robo – og en kvart
+- nr: 28
+  type: robo
+  spm: Klokken er kvart over ti (10.15).
+  svar: Saa nne na robo
+  hint: 10 − 6 = 4 → nne · na robo – og en kvart
+- nr: 29
+  type: robo
+  spm: Klokken er kvart over elleve (11.15).
+  svar: Saa tano na robo
+  hint: 11 − 6 = 5 → tano · na robo – og en kvart
+- nr: 30
+  type: robo
+  spm: Klokken er kvart over tolv (12.15).
+  svar: Saa sita na robo
+  hint: 12 − 6 = 6 → sita · na robo – og en kvart
+- nr: 31
+  type: robo
+  spm: Klokken er kvart over et (1.15).
+  svar: Saa saba na robo
+  hint: 1 + 6 = 7 → saba · na robo – og en kvart
+- nr: 32
+  type: robo
+  spm: Klokken er kvart over to (2.15).
+  svar: Saa nane na robo
+  hint: 2 + 6 = 8 → nane · na robo – og en kvart
+- nr: 33
+  type: robo
+  spm: Klokken er kvart over tre (3.15).
+  svar: Saa tisa na robo
+  hint: 3 + 6 = 9 → tisa · na robo – og en kvart
+- nr: 34
+  type: robo
+  spm: Klokken er kvart over fire (4.15).
+  svar: Saa kumi na robo
+  hint: 4 + 6 = 10 → kumi · na robo – og en kvart
+- nr: 35
+  type: robo
+  spm: Klokken er kvart over fem (5.15).
+  svar: Saa kumi na moja na robo
+  hint: 5 + 6 = 11 → kumi na moja · na robo – og en kvart
+- nr: 36
+  type: robo
+  spm: Klokken er kvart over seks (6.15).
+  svar: Saa kumi na mbili na robo
+  hint: 6 + 6 = 12 → kumi na mbili · na robo – og en kvart
+- nr: 37
+  type: kasorobo
+  spm: Klokken er kvart i otte (7.45).
+  svar: Saa mbili kasorobo
+  hint: 'kasorobo → næste time: 8 − 6 = 2 → mbili'
+- nr: 38
+  type: kasorobo
+  spm: Klokken er kvart i ni (8.45).
+  svar: Saa tatu kasorobo
+  hint: 'kasorobo → næste time: 9 − 6 = 3 → tatu'
+- nr: 39
+  type: kasorobo
+  spm: Klokken er kvart i ti (9.45).
+  svar: Saa nne kasorobo
+  hint: 'kasorobo → næste time: 10 − 6 = 4 → nne'
+- nr: 40
+  type: kasorobo
+  spm: Klokken er kvart i elleve (10.45).
+  svar: Saa tano kasorobo
+  hint: 'kasorobo → næste time: 11 − 6 = 5 → tano'
+- nr: 41
+  type: kasorobo
+  spm: Klokken er kvart i tolv (11.45).
+  svar: Saa sita kasorobo
+  hint: 'kasorobo → næste time: 12 − 6 = 6 → sita'
+- nr: 42
+  type: kasorobo
+  spm: Klokken er kvart i et (12.45).
+  svar: Saa saba kasorobo
+  hint: 'kasorobo → næste time: 1 + 6 = 7 → saba'
+- nr: 43
+  type: kasorobo
+  spm: Klokken er kvart i to (1.45).
+  svar: Saa nane kasorobo
+  hint: 'kasorobo → næste time: 2 + 6 = 8 → nane'
+- nr: 44
+  type: kasorobo
+  spm: Klokken er kvart i tre (2.45).
+  svar: Saa tisa kasorobo
+  hint: 'kasorobo → næste time: 3 + 6 = 9 → tisa'
+- nr: 45
+  type: kasorobo
+  spm: Klokken er kvart i fire (3.45).
+  svar: Saa kumi kasorobo
+  hint: 'kasorobo → næste time: 4 + 6 = 10 → kumi'
+- nr: 46
+  type: kasorobo
+  spm: Klokken er kvart i fem (4.45).
+  svar: Saa kumi na moja kasorobo
+  hint: 'kasorobo → næste time: 5 + 6 = 11 → kumi na moja'
+- nr: 47
+  type: kasorobo
+  spm: Klokken er kvart i seks (5.45).
+  svar: Saa kumi na mbili kasorobo
+  hint: 'kasorobo → næste time: 6 + 6 = 12 → kumi na mbili'
+- nr: 48
+  type: kasorobo
+  spm: Klokken er kvart i syv (6.45).
+  svar: Saa moja kasorobo
+  hint: 'kasorobo → næste time: 7 − 6 = 1 → moja'
+- nr: 49
+  type: saetning
+  spm: Hvad er klokken?
+  svar: Saa ngapi?
+  hint: ngapi – hvor mange
+- nr: 50
+  type: saetning
+  spm: Jeg går i skole klokken 8 om morgenen.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>enda shuleni saa mbili asubuhi.
+  hint: 8 − 6 = 2 · asubuhi – morgen
+- nr: 51
+  type: saetning
+  spm: Vi spiser klokken 13.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span><span style="color:#2f8a2f;font-weight:600">ku</span>la saa saba mchana.
+  hint: 13 = 1 · 1 + 6 = 7 · mchana – midt på dagen
+- nr: 52
+  type: saetning
+  spm: Vi synger i kirken klokken 10 om formiddagen.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>imba kanisani saa nne asubuhi.
+  hint: 10 − 6 = 4 · kuimba – synge
+- nr: 53
+  type: saetning
+  spm: Børnene leger klokken 15.30.
+  svar: Watoto <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>cheza saa tisa na nusu mchana.
+  hint: 15 = 3 · 3 + 6 = 9 · kucheza – lege
+- nr: 54
+  type: saetning
+  spm: Mor kommer hjem klokken 17.
+  svar: Mama <span style="color:#2747d6;font-weight:600">a</span><span style="color:#d62f2f;font-weight:600">na</span>rudi nyumbani saa kumi na moja jioni.
+  hint: 17 = 5 · 5 + 6 = 11 · jioni – aften · kurudi
+- nr: 55
+  type: saetning
+  spm: Vi ses klokken 16!
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">ta</span>onana saa kumi jioni!
+  hint: 16 = 4 · 4 + 6 = 10 · tutaonana – vi ses
+- nr: 56
+  type: saetning
+  spm: Klokken er 20.15.
+  svar: Ni saa mbili na robo usiku.
+  hint: 20 = 8 · 8 − 6 = 2 · usiku – nat / aften
+- nr: 57
+  type: saetning
+  spm: Jeg sover klokken 22.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">na</span>lala saa nne usiku.
+  hint: 22 = 10 · 10 − 6 = 4 · kulala – sove
+- nr: 58
+  type: saetning
+  spm: Vi går på markedet klokken halv ti om morgenen.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>enda sokoni saa tatu na nusu asubuhi.
+  hint: 9.30 · 9 − 6 = 3 · soko – marked
+- nr: 59
+  type: saetning
+  spm: Jeg kommer klokken kvart i ni i morgen tidlig.
+  svar: <span style="color:#2747d6;font-weight:600">Ni</span><span style="color:#d62f2f;font-weight:600">ta</span><span style="color:#2f8a2f;font-weight:600">ku</span>ja saa tatu kasorobo asubuhi.
+  hint: 'kasorobo → næste time: 9 − 6 = 3 · kuja – komme'
+- nr: 60
+  type: saetning
+  spm: Vi tager af sted klokken kvart over elleve.
+  svar: <span style="color:#2747d6;font-weight:600">Tu</span><span style="color:#d62f2f;font-weight:600">na</span>ondoka saa tano na robo asubuhi.
+  hint: 11 − 6 = 5 · kuondoka – tage af sted
+- nr: 61
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa tisa na nusu
+  hint: 3 + 6 = 9 → tisa · nusu – halv
+  billede: ur-0330
+- nr: 62
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa moja na robo
+  hint: 7 − 6 = 1 → moja · na robo
+  billede: ur-0715
+- nr: 63
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa nne kasorobo
+  hint: 'kasorobo → næste time: 10 − 6 = 4 → nne'
+  billede: ur-0945
+- nr: 64
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa sita na nusu
+  hint: 12 − 6 = 6 → sita · nusu – halv
+  billede: ur-1230
+- nr: 65
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa nane na robo
+  hint: 2 + 6 = 8 → nane · na robo
+  billede: ur-0215
+- nr: 66
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa kumi na moja kasorobo
+  hint: 'kasorobo → næste time: 5 + 6 = 11 → kumi na moja'
+  billede: ur-0445
+- nr: 67
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa kumi na mbili na nusu
+  hint: 6 + 6 = 12 → kumi na mbili · nusu – halv
+  billede: ur-0630
+- nr: 68
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa nne na robo
+  hint: 10 − 6 = 4 → nne · na robo
+  billede: ur-1015
+- nr: 69
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa sita kasorobo
+  hint: 'kasorobo → næste time: 12 − 6 = 6 → sita'
+  billede: ur-1145
+- nr: 70
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa saba na nusu
+  hint: 1 + 6 = 7 → saba · nusu – halv
+  billede: ur-0130
+- nr: 71
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa mbili
+  hint: 8 − 6 = 2 → mbili
+  billede: ur-0800
+- nr: 72
+  type: ur
+  spm: Saa ngapi?
+  svar: Saa kumi na moja
+  hint: 5 + 6 = 11 → kumi na moja
+  billede: ur-0500
