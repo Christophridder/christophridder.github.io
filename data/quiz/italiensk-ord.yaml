@@ -468,7 +468,7 @@ kort:
   maerke: → italiensk
   spm: Mine fødder gør ondt.
   svar: Mi **fanno** male i piedi.
-  hint: fare male – gøre ondt · il piede – fod
+  hint: 'fare male – gøre ondt · kropsdele: intet mine'
 - nr: 79
   type: mellem
   spm: '*Mi lavo le mani prima di mangiare.*'

@@ -78,8 +78,8 @@ kort:
 - nr: 11
   type: let
   spm: Jeg leder efter mine nøgler.
-  svar: '**Sto cercando** le chiavi.'
-  hint: cercare → cercando
+  svar: '**Sto cercando** le mie chiavi.'
+  hint: cercare → cercando · le mie – mine (la chiave er hunkøn)
 - nr: 12
   type: let
   spm: De er ved at gøre rent.
