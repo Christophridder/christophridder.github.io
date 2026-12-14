@@ -68,7 +68,7 @@ Sådan kunne en SRO i biologi og kemi om ølbrygning se ud:
 > 7. Konklusion
 > 8. Litteraturliste
 >
-> Bilag 1: Måleskemaer
+> Bilag 1: Måleskemaer, Tabeller
 
 Afsnit 2 til 4 beskriver og forklarer. Afsnit 5 sætter teorien sammen med jeres egne målinger. Afsnit 6 diskuterer. Det er SOLO-trappen.
 

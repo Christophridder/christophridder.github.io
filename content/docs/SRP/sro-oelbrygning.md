@@ -97,7 +97,7 @@ Nu skal I regne på jeres eget bryg. I skal bruge:
 - $V(\text{urt})$: hvor meget urt der kom i gærspanden
 
 {{% hint info %}}
-**Kender I kun mængden af vand?** Maltet suger vand op, og der fordamper vand ved kogningen. Træk ca. 1 L fra pr. kg malt, og træk det fra, der er dampet væk. Skriv i opgaven, hvordan I har gjort.
+**Kender I kun mængden af vand?** Maltet suger vand op, og der fordamper vand ved kogningen, dvs ikke alt vand som man har tilføjet bliver til øl. Slag på tasken kan du trække ca. 1 L fra pr. kg malt. Hvis du ved hvor meget der er fordampet kan du også trække det fra. Tallene er jo ikke superskarpe og giver usikkerheder. Skriv i opgaven, hvordan I har gjort. Så viser du at du er klar over hvor usikkerhedene opstår!
 {{% /hint %}}
 
 Vi går fra malt til ethanol i fire skridt:

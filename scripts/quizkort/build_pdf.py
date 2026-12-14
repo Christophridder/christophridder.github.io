@@ -65,7 +65,7 @@ def card(k, col, row):
     typ = TYPER.get(k["type"], {}).get("label", k["type"])
     farve = "type" + re.sub(r"[^a-zA-Z]", "", k["type"])
     badge = rf"\colorbox{{{farve}}}{{\color{{white}}\sffamily\bfseries\footnotesize\,{k['nr']}\ \ {typ}\,}}"
-    maerke = k.get("maerke") or ("enhed" if k.get("enhed") else None)
+    maerke = None if data.get("print_skjul_maerke") else (k.get("maerke") or ("enhed" if k.get("enhed") else None))
     if maerke:
         badge += rf"\ \colorbox{{enhed}}{{\sffamily\bfseries\footnotesize\,{tex(maerke)}\,}}"
     har_bill = bool(k.get("billede"))
@@ -122,13 +122,17 @@ def card(k, col, row):
 \node[anchor=center,inner sep=0] at ([xshift={x0+W/2}mm,yshift=-{y0+H-3-STRIBE/2}mm]current page.north west) {{{svar}}};
 """
 
+def bg_af(k):
+    b = k.get("baggrund") or TYPER.get(k["type"], {}).get("baggrund")
+    return str(b).lstrip("#").upper() if b else None
+
 doc = [r"""\documentclass[a4paper]{article}
 \usepackage[margin=0mm]{geometry}
 \usepackage{fontspec}
 \usepackage{amsmath,amssymb,graphicx,tikz,xcolor}
 \usepackage[version=4]{mhchem}
 """ + "".join(rf"\definecolor{{type{re.sub(r'[^a-zA-Z]', '', n)}}}{{HTML}}{{{str(t.get('farve','2471A3')).lstrip('#')}}}" for n, t in TYPER.items())
-+ "".join(rf"\definecolor{{bg{re.sub(r'[^a-zA-Z]', '', n)}}}{{HTML}}{{{str(t['baggrund']).lstrip('#')}}}" for n, t in TYPER.items() if t.get('baggrund')) + r"""
++ "".join(rf"\definecolor{{bg{h}}}{{HTML}}{{{h}}}" for h in sorted({bg_af(k) for k in kort if bg_af(k)})) + r"""
 \definecolor{enhed}{HTML}{F9E79F}\definecolor{svarbg}{HTML}{EAF2F8}
 \pagestyle{empty}\setlength{\parindent}{0pt}
 \begin{document}"""]
@@ -140,11 +144,11 @@ for p in pages:
     for r in range(1, RK):
         doc.append(rf"\draw[black!35,dashed,line width=0.3pt] ([yshift=-{r*H}mm]current page.north west) -- ([yshift=-{r*H}mm]current page.north east);")
     for j, k in enumerate(p):
-        if TYPER.get(k["type"], {}).get("baggrund"):   # svag baggrundsfarve på hele kortet
+        if bg_af(k):   # svag baggrundsfarve på hele kortet (pr. kort eller pr. type)
             c, r = j % KOL, j // KOL
-            doc.append(rf"\fill[bg{re.sub(r'[^a-zA-Z]', '', k['type'])}] ([xshift={c*W}mm,yshift=-{r*H}mm]current page.north west) rectangle ([xshift={(c+1)*W}mm,yshift=-{(r+1)*H}mm]current page.north west);")
+            doc.append(rf"\fill[bg{bg_af(k)}] ([xshift={c*W}mm,yshift=-{r*H}mm]current page.north west) rectangle ([xshift={(c+1)*W}mm,yshift=-{(r+1)*H}mm]current page.north west);")
         doc.append(card(k, j % KOL, j // KOL))
-    if any(TYPER.get(k["type"], {}).get("baggrund") for k in p):   # klippelinjer oven på baggrundene
+    if any(bg_af(k) for k in p):   # klippelinjer oven på baggrundene
         for c in range(1, KOL):
             doc.append(rf"\draw[black!35,dashed,line width=0.3pt] ([xshift={c*W}mm]current page.north west) -- ([xshift={c*W}mm]current page.south west);")
         for r in range(1, RK):

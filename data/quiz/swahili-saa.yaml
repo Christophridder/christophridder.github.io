@@ -18,29 +18,35 @@ typer:
   hele:
     label: Hele timer
     farve: 1E8449
+    baggrund: FFFBE8
   nusu:
     label: Halv
     farve: 2471A3
+    baggrund: FFF5CC
   robo:
     label: Kvart over
     farve: D68910
+    baggrund: FFEEB0
   kasorobo:
     label: Kvart i
     farve: C0392B
+    baggrund: FFE596
   saetning:
     label: Sætning
     farve: 8E44AD
+    baggrund: FFF8DA
   ur:
     label: Ur
     farve: 17A589
+    baggrund: FFF1C2
   dag:
     label: Ugedag
     farve: 1E8449
-    baggrund: E8F5E9
+    baggrund: FFF9E0
   maaned:
     label: Måned
     farve: B7950B
-    baggrund: FFF8DC
+    baggrund: FFF0BE
 kort:
 - nr: 1
   type: hele

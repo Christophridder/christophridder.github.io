@@ -5,6 +5,7 @@
 titel: 'Quiz og byt – Swahili: sætninger i nutid'
 maerke_filter: Dansk → swahili
 print_kun_hint: true
+print_skjul_maerke: true
 print_kolonner: 2
 print_raekker: 7
 print_skrift: \LARGE
@@ -14,15 +15,19 @@ typer:
   let:
     label: Let
     farve: 1E8449
+    baggrund: EAF3FB
   mellem:
     label: Mellem
     farve: D68910
+    baggrund: D7E8F7
   svaer:
     label: Svær
     farve: C0392B
+    baggrund: C3DBF1
   tal:
     label: Tal og priser
     farve: 2471A3
+    baggrund: DCE0F5
 kort:
 - nr: 1
   type: let
