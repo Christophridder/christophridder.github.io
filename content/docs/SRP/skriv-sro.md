@@ -63,8 +63,9 @@ Sådan kunne en SRO i biologi og kemi om ølbrygning se ud:
 > 5. Alkoholindholdet i vores øl
 >     - 5.1 Destillation og pyknometer
 >     - 5.2 OG og FG
->     - 5.3 Sammenligning af de tre metoder
-> 6. Diskussion: hvor sikre er vores tal?
+>     - 5.3 Sammenligning af de metoderne
+> 6. Diskussion: hvor sikre er vores tal? 
+>     - Her sammenligner du pyknometermetodern og mængdeberegningen ud fra maltmasse
 > 7. Konklusion
 > 8. Litteraturliste
 >
