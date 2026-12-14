@@ -162,7 +162,7 @@ Nu bruger vi skemaet fra 1.g:
 
 ---
 
-## 2. Sådan bestemmer vi alkoholindholdet
+## 2. Sådan bestemmer man alkoholindholdet
 
 ### 2.1 Destillation og pyknometer (metode B)
 
@@ -218,7 +218,7 @@ Tabellen med trin på 0,5 vol% står på [Alkoholbestemmelse]({{< relref "/docs/
 
 ### 2.2 OG ud fra opskriften (metode C, del 1)
 
-**OG** betyder *Original Gravity*. Det er urtens densitet i forhold til vand, før gæren kommer i. Vi målte den ikke, da vi bryggede. Men vi kan beregne den ud fra, hvor meget malt I brugte.
+**OG** betyder *Original Gravity*. Det er urtens densitet i forhold til vand, før gæren kommer i. Måske målte I den ikke, da  bryggede. Men vi kan beregne den ud fra, hvor meget malt I brugte!
 
 #### Hvad er points?
 
