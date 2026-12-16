@@ -119,7 +119,7 @@ $$\rho(\text{destillat}) = \frac{m(\text{destillat})}{m(\text{vand})} \cdot \rho
 
 I tabellen nedenfor ligger 0,98896 g/mL mellem 6,5 vol% (0,98908 g/mL) og 7,0 vol% (0,98843 g/mL). Det er lineær interpolation:
 
-$$\text{vol\%} = 6{,}5 + \frac{0{,}98908 - 0{,}98896}{0{,}98908 - 0{,}98843} \cdot 0{,}5 = 6{,}5 + \frac{0{,}00012}{0{,}00065} \cdot 0{,}5 = 6{,}6$$
+$$\text{vol}\,\% = 6{,}5 + \frac{0{,}98908 - 0{,}98896}{0{,}98908 - 0{,}98843} \cdot 0{,}5 = 6{,}5 + \frac{0{,}00012}{0{,}00065} \cdot 0{,}5 = 6{,}6$$
 
 **Øllet indeholder 6,6 vol% alkohol.**
 
@@ -244,12 +244,12 @@ Hydrometeret er kalibreret ved én bestemt temperatur. På jeres står der **"Sp
 
 Bryggere bruger denne tommelfingerregel:
 
-$$\text{vol\%} \approx (OG - FG) \cdot 131{,}25$$
+$$\text{vol}\,\% \approx (OG - FG) \cdot 131{,}25$$
 
 **Eksempel:** Urten viser 1,064 ved 20 °C, og det færdige øl viser 1,014 ved 20 °C.
 
 - Korrigeret: $OG = 1{,}064 + 0{,}001 = 1{,}065$ og $FG = 1{,}014 + 0{,}001 = 1{,}015$
-- $\text{vol\%} \approx (1{,}065 - 1{,}015) \cdot 131{,}25 = 0{,}050 \cdot 131{,}25 = 6{,}6$
+- $\text{vol}\,\% \approx (1{,}065 - 1{,}015) \cdot 131{,}25 = 0{,}050 \cdot 131{,}25 = 6{,}6$
 
 **Øllet indeholder ca. 6,6 vol% alkohol** – det samme som med destillation i metode 1.
 
@@ -283,7 +283,7 @@ c) Hvor meget havde alkoholprocenten været, hvis de havde glemt temperaturkorre
 
 a) 22 °C ligger mellem 20 °C og 25 °C, så OG korrigeres med ca. 0,001: $OG = 1{,}059$. Ved 18 °C er korrektionen under 0,0005, så $FG = 1{,}012$.
 
-b) $\text{vol\%} \approx (1{,}059 - 1{,}012) \cdot 131{,}25 = 0{,}047 \cdot 131{,}25 = 6{,}2$ vol%
+b) $\text{vol}\,\% \approx (1{,}059 - 1{,}012) \cdot 131{,}25 = 0{,}047 \cdot 131{,}25 = 6{,}2$ vol%
 
 c) $(1{,}058 - 1{,}012) \cdot 131{,}25 = 0{,}046 \cdot 131{,}25 = 6{,}0$ vol%. Forskellen er 0,2 vol% – fordi de to målinger er lavet ved forskellig temperatur.
 

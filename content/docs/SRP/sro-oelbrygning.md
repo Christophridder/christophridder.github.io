@@ -130,7 +130,7 @@ Vores kæde er bedre, fordi den også tager med, at malt ikke er rent sukker, og
 
 **Hurtigt gæt:** Vil I bare have et groft tal, kan I bruge
 
-$$\text{vol\%} \approx (20 \text{ til } 25) \cdot \frac{m(\text{malt})}{V(\text{urt})}$$
+$$\text{vol}\,\% \approx (20 \text{ til } 25) \cdot \frac{m(\text{malt})}{V(\text{urt})}$$
 
 med maltet i kg og urten i L. Fx giver 1 kg malt i 5 L urt ca. 4-5 vol%. Det kan I bruge til at tjekke, om jeres resultater er realistiske.
 {{% /hint %}}
@@ -156,7 +156,7 @@ Nu bruger vi skemaet fra 1.g:
 - $n(\text{ethanol}) = 4 \cdot 1{,}227\ \text{mol} = 4{,}908\ \text{mol}$
 - $m(\text{ethanol}) = 4{,}908\ \text{mol} \cdot 46{,}07\ \text{g/mol} = 226\ \text{g}$
 - $V(\text{ethanol}) = \dfrac{226\ \text{g}}{0{,}789\ \text{g/mL}} = 287\ \text{mL}$
-- Alkoholprocent: $\dfrac{287\ \text{mL}}{5000\ \text{mL}} \cdot 100\ \% = 5{,}7\ \text{vol\%}$
+- Alkoholprocent: $\dfrac{287\ \text{mL}}{5000\ \text{mL}} \cdot 100\ \% = 5{,}7\ \text{vol}\,\%$
 
 Læg mærke til at det er $\text{vol}\%$ og ikke $\text{masse}\%$.  Alkohol bliver, i Danmark, angivet i $\text{vol}\%$ og ikke i $\text{masse}\%$ som alle andre fødevarer. Fordi man dividerer alkohol massen med dens densitet på $\rho_{ethanol} = 0,789\text{g/mL}$ bliver alkoholprocenten tilsyneladende **større** fordi talværdien er større :-) 
 
@@ -290,9 +290,9 @@ FG er større end 1, selv om ethanol er lettere end vand. Det er, fordi der stad
 
 Under gæringen forsvinder sukker, og der dannes ethanol. $\ce{CO2}$ bobler ud. Begge dele får densiteten til at falde. Jo mere den falder, jo mere alkohol er der dannet. Bryggere bruger denne regel:
 
-$$\text{vol\%} \approx (OG - FG) \cdot 131{,}25$$
+$$\text{vol}\,\% \approx (OG - FG) \cdot 131{,}25$$
 
-**Eksempel:** $(1{,}042 - 1{,}010) \cdot 131{,}25 = 0{,}032 \cdot 131{,}25 = 4{,}2\ \text{vol\%}$
+**Eksempel:** $(1{,}042 - 1{,}010) \cdot 131{,}25 = 0{,}032 \cdot 131{,}25 = 4{,}2\ \text{vol}\,\%$
 
 > **Model:** Formlen er en erfaringsregel og ikke en kemisk lov. Den passer fint til almindeligt øl. Bemærk også, at vores OG er beregnet og ikke målt. Er udbyttet ikke 70 %, bliver OG forkert.
 
