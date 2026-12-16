@@ -1,11 +1,11 @@
 ---
-title: "Swahili 4 – Tider (quiz og byt)"
+title: "Swahili 4 – Tider (Q&B)"
 weight: 4
 pdf: "pdfs/quiz-swahili-tider.pdf"
 pdf_ny_fane: true
 ---
 
-**Emne: Nutid, fremtid og fortid** · **CL-struktur: Quiz og byt** · 112 kort
+**Emne: Nutid, fremtid og fortid** · **CL-struktur: Q&B** · 112 kort
 
 ## Sådan bygger du et verbum
 
@@ -63,7 +63,7 @@ Et swahili-verbum er tre klodser sat sammen: <span style="color:#2747d6;font-wei
 
 **Sådan øver du dig her:** Sig svaret højt, før du åbner *Hint* og *Svar*. Brug filtrene til at starte med de lette kort. Tryk *Bland* for en ny rækkefølge.
 
-**I klassen (quiz og byt):**
+**I klassen (Q&B):**
 
 1. Du får et kort. Find en makker, og ræk hånden op.
 2. Læs din sætning højt. Hintet (verbet i grundform) står på hovedet nederst. Der er intet svar på kortet – I finder det sammen.

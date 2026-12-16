@@ -18,12 +18,15 @@ typer:
   let:
     label: Let
     farve: 1E8449
+    baggrund: E9F7EF
   mellem:
     label: Mellem
-    farve: D68910
+    farve: 7D3C98
+    baggrund: F3EAF7
   svaer:
     label: Svær
     farve: C0392B
+    baggrund: FDEDEC
 kort:
 - nr: 1
   type: let

@@ -38,7 +38,7 @@ Til de to sidste skal I have tal. Vi får alkoholprocenten på tre forskellige m
 
 ### Hvad er alkohol?
 
-Når vi siger alkohol i hverdagen, mener vi **ethanol**, $\ce{C2H5OH}$ eller $\ce{CH3CH2OH}$. For en kemiker er alkohol en hel stofklasse: alle stoffer med en OH-gruppe på et C-atom. Læs mere på siden om [alkoholer]({{< relref "/docs/kemi/emner-b/Organisk/alkohol" >}}).
+Når man siger alkohol i hverdagen, mener man **ethanol**, $\ce{C2H5OH}$ eller $\ce{CH3CH2OH}$. Generelt i kemien betyder *alkohol* at stoffet har en OH-gruppe et eller andet sted i molekylet. Læs mere på siden om [alkoholer]({{< relref "/docs/kemi/emner-b/Organisk/alkohol" >}}).
 
 Ethanols fysiske egenskaber: 
 
@@ -91,23 +91,25 @@ Man kan teste, om stivelsen er væk, med **iod**. Iod farver stivelse blåsort. 
 
 ### Hvor meget alkohol kan jeres øl højst få? (metode A)
 
-Nu skal I regne på jeres eget bryg. I skal bruge:
+Når man skal regne på sin bryg skal man bruge:
 
-- $m(\text{malt})$: hvor meget malt I brugte
-- $V(\text{urt})$: hvor meget urt der kom i gærspanden
+- $m(\text{malt})$: hvor meget malt I brugte (bare den tørre malede maltmasse)
+- $V(\text{urt})$: hvor meget urt der kom i gærspanden (malt, vand humle .. det hele)
 
 {{% hint info %}}
-**Kender I kun mængden af vand?** Maltet suger vand op, og der fordamper vand ved kogningen, dvs ikke alt vand som man har tilføjet bliver til øl. Slag på tasken kan du trække ca. 1 L fra pr. kg malt. Hvis du ved hvor meget der er fordampet kan du også trække det fra. Tallene er jo ikke superskarpe og giver usikkerheder. Skriv i opgaven, hvordan I har gjort. Så viser du at du er klar over hvor usikkerhedene opstår!
+**Kender man kun mængden af vand fordi du har hældt x-antal L vand på din malt?** Maltet suger vand op, og der fordamper vand ved kogningen, dvs ikke alt vand som man har tilføjet bliver til øl. Slag på tasken kan du trække ca. 1 L fra pr. kg malt. Hvis du ved hvor meget der er fordampet kan du også trække det fra. Tallene er jo ikke superskarpe og giver usikkerheder. Skriv i opgaven, hvordan I har gjort. Så viser du at du er klar over hvor usikkerhedene opstår! 
+
+Nemmest er det selvfølgelig at måle indholdet i brygspanden i L så har du $V(\text{urt})$
 {{% /hint %}}
 
 Vi går fra malt til ethanol i fire skridt:
 
-1. **Hvor meget sukker kan maltet give?** Lys malt kan give ca. **80 %** af sin masse som sukker. Resten er skaller, protein og vand.
-2. **Hvor meget kom der i urten?** Man får aldrig alt sukkeret ud af maltet. En del bliver siddende i maltet, når I hælder urten fra. Hjemmebryggere får typisk ca. **70 %** ud. Det kaldes **udbyttet** i bryghuset.
-3. **Hvor meget af sukkeret kan gære?** Kig på figuren længere oppe: ca. **75 %** kan gære. Resten er dextriner som ikke kan gære.
+1. **Hvor meget sukker kan maltet give?** Lys malt kan give ca. **80 %** af sin masse som sukker. Resten er skaller, protein og vand. (Her ganger vi maltmassen med 0.8)
+2. **Hvor meget kom der i urten?** Man får aldrig alt sukkeret ud af maltet. En del bliver siddende i maltet, når I hælder urten fra. Hjemmebryggere får typisk ca. **70 %** ud. Det kaldes **udbyttet** i bryghuset. (gang med 0,7)
+3. **Hvor meget af sukkeret kan gære?** Kig på figuren længere oppe: ca. **75 %** kan gære. Resten er dextriner som ikke kan gære. (gang med 0,75)
 4. **Mængdeberegning:** gærbart sukker (som maltose) → ethanol.
 
-> **Pas på:** Det er ikke nok at gange malten med 0,75. I skal gange med alle tre tal, fordi de handler om tre forskellige ting:
+> **Fra malt til sukker:** Det er ikke nok at gange malten med 0,75. I skal gange med alle tre tal, fordi de handler om tre forskellige ting:
 >
 > $$m(\text{malt}) \xrightarrow{\cdot\, 0{,}80} \text{sukker i maltet} \xrightarrow{\cdot\, 0{,}70} \text{sukker i urten} \xrightarrow{\cdot\, 0{,}75} \text{gærbart sukker}$$
 >
@@ -118,7 +120,7 @@ Vi går fra malt til ethanol i fire skridt:
 {{% hint warning %}}
 **"Gang bare med 0,7"**
 
-Måske har I hørt, at man bare skal gange med 0,7. De 0,7 er **udbyttet**: hvor stor en del af maltens sukker, der kommer over i urten. Bryggere bruger tallet, når de regner OG ud fra opskriften (se afsnit 2.2).
+Måske har I hørt, at man bare skal gange med 0,7. De 0,7 er **udbyttet**: hvor stor en del af maltens sukker, der kommer over i urten. Bryggere bruger tallet, når de regner **OG** ud fra opskriften (se afsnit 2.2).
 
 Men gang ikke maltmassen med 0,7 alene. Så regner I, som om 70 % af maltet blev til sukker, der kan gære. Det er alt for meget. Med vores kæde bliver det kun ca. 42 %:
 
@@ -155,6 +157,8 @@ Nu bruger vi skemaet fra 1.g:
 - $m(\text{ethanol}) = 4{,}908\ \text{mol} \cdot 46{,}07\ \text{g/mol} = 226\ \text{g}$
 - $V(\text{ethanol}) = \dfrac{226\ \text{g}}{0{,}789\ \text{g/mL}} = 287\ \text{mL}$
 - Alkoholprocent: $\dfrac{287\ \text{mL}}{5000\ \text{mL}} \cdot 100\ \% = 5{,}7\ \text{vol\%}$
+
+Læg mærke til at det er $\text{vol}\%$ og ikke $\text{masse}\%$.  Alkohol bliver, i Danmark, angivet i $\text{vol}\%$ og ikke i $\text{masse}\%$ som alle andre fødevarer. Fordi man dividerer alkohol massen med dens densitet på $\rho_{ethanol} = 0,789\text{g/mL}$ bliver alkoholprocenten tilsyneladende **større** fordi talværdien er større :-) 
 
 **Opgave 3.** Lav den samme beregning med jeres egne tal. Det er den **højest mulige** alkoholprocent for jeres øl.
 

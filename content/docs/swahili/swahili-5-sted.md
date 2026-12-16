@@ -1,11 +1,11 @@
 ---
-title: "Swahili 5 – Sted: po, ko og ikke (quiz og byt)"
+title: "Swahili 5 – Sted: po, ko og ikke (Q&B)"
 weight: 5
 pdf: "pdfs/quiz-swahili-sted.pdf"
 pdf_ny_fane: true
 ---
 
-**Emne: At være et sted i nutid (POKOMO) + de første nægtelser** · **CL-struktur: Quiz og byt** · 112 kort
+**Emne: At være et sted i nutid (POKOMO) + de første nægtelser** · **CL-struktur: Q&B** · 112 kort
 
 <span style="color:#2747d6;font-weight:600">blå = hvem</span> · <span style="color:#d62f2f;font-weight:600">rød = hvornår</span> · <span style="color:#2f8a2f;font-weight:600">grøn = ku</span> · <span style="color:#8e44ad;font-weight:600">lilla = ikke</span> · **fed = po/ko**
 
@@ -81,7 +81,7 @@ Man siger "ikke" ved at sætte en forstavelse **foran**. **ni** bliver til **si*
 
 **Sådan øver du dig her:** Sig svaret højt, før du åbner *Hint* og *Svar*. Start med de grønne kort.
 
-**I klassen (quiz og byt):**
+**I klassen (Q&B):**
 
 1. Du får et kort. Find en makker, og ræk hånden op.
 2. Læs din sætning højt. Din makker svarer.

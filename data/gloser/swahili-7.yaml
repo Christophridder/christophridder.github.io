@@ -1,0 +1,105 @@
+# Gloser – Swahili 7 – Saa ngapi? Klokken. Markering: ^hvem^ ~tid~ _ku_ |sted| +objekt+ §ikke§ **fed**
+# Navneord: [swahili, dansk, klasse] – klassen vises med flertals-forstavelsen
+# Byg: python3 scripts/gloser/build_gloser.py swahili-7
+titel: Swahili 7 – Saa ngapi? Klokken
+skrift: \small
+boks: ['Swahili-tid starter ved solopgang: træk 6 fra (er tallet 6 eller mindre, så læg 6 til)', '**7** moja · **8** mbili · **9** tatu · **10** nne · **11** tano · **12** sita · **13** saba · **14** nane
+    · **15** tisa · **16** kumi · **17** kumi na moja · **18** kumi na mbili', 'hel: **saa** + tal (16.00 saa kumi) · halv: **na nusu** (9.30 saa tatu na nusu) · kvart over: **na robo** (5.15 saa kumi na
+    moja na robo)', 'kvart i: **kasorobo** – brug den **næste** time: 7.45 = kvart i 8 → saa mbili kasorobo', 'Saa ngapi? = Hvad er klokken? · Ni saa … = Klokken er … · Leo ni siku gani? = Hvilken dag er
+    det i dag?', 'Måneder: **mwezi wa** + ordenstal · ⚠️ 1. = kwanza, 2. = pili, derefter tatu, nne … (mwezi wa tatu = marts)']
+sektioner:
+- navn: Klokken
+  ord:
+  - [saa, 'klokke, time', n-]
+  - ['saa ngapi?', 'hvad er klokken?']
+  - [ni saa …, klokken er …]
+  - [na nusu, og en halv]
+  - [na robo, og et kvarter]
+  - [kasorobo, kvart i]
+  - [ngapi, hvor mange]
+- navn: Tid på dagen
+  ord:
+  - [asubuhi, morgen (ca. 7–11)]
+  - [mchana, midt på dagen (12–15)]
+  - [jioni, eftermiddag/aften (16–18), n-]
+  - [usiku, aften/nat (19–5), u-]
+  - [leo, i dag]
+  - [jana, i går]
+  - [jana ilikuwa, i går var det]
+  - [kesho, i morgen]
+- navn: Ugedage
+  ord:
+  - [siku, dag, n-]
+  - [gani, hvilken]
+  - [Jumamosi, lørdag (juma + 1)]
+  - [Jumapili, søndag (juma + 2)]
+  - [Jumatatu, mandag (juma + 3)]
+  - [Jumanne, tirsdag (juma + 4)]
+  - [Jumatano, onsdag (juma + 5)]
+  - [Alhamisi, torsdag]
+  - [Ijumaa, fredag]
+- navn: Måneder
+  ord:
+  - [mwezi, måned, mi-]
+  - [mwezi wa kwanza, januar]
+  - [mwezi wa pili, februar]
+  - [mwezi wa tatu, marts]
+  - [mwezi wa nne, april]
+  - [mwezi wa tano, maj]
+  - [mwezi wa sita, juni]
+  - [mwezi wa saba, juli]
+  - [mwezi wa nane, august]
+  - [mwezi wa tisa, september]
+  - [mwezi wa kumi, oktober]
+  - [mwezi wa kumi na moja, november]
+  - [mwezi wa kumi na mbili, december]
+- navn: Verber
+  ord:
+  - [_ku_la, at spise]
+  - [_ku_nywa, at drikke]
+  - [_ku_ja, at komme]
+  - [_ku_imba, at synge]
+  - [_ku_soma, at læse]
+  - [_kw_enda, 'at gå, tage hen']
+  - [_ku_rudi, at komme tilbage]
+  - [_ku_toka, at komme fra]
+  - [_ku_lala, at sove]
+  - [_ku_cheza, 'at lege, spille']
+  - [_ku_nunua, at købe]
+  - [_ku_uza, at sælge]
+  - [_ku_fika, at ankomme]
+  - [_ku_ondoka, at tage af sted]
+  - [_ku_pa, at give]
+  - [_ku_fanya, 'at gøre, lave']
+  - [_ku_kaa, 'at blive, opholde sig']
+- navn: Ord i sætningerne
+  ord:
+  - [nini, hvad]
+  - [chai, te, n-]
+  - [wali, kogte ris, u-]
+  - [samaki, fisk, n-]
+  - [maziwa, mælk, ma-]
+  - [sukari, sukker, n-]
+  - [mpira, bold, mi-]
+  - [kitabu, bog, vi-]
+  - [ngoma, tromme, n-]
+  - [mwalimu, lærer, wa-]
+  - [bibi, bedstemor, n-]
+  - [mbuzi, ged, n-]
+  - [mji, by, mi-]
+  - [kijiji, landsby, vi-]
+  - [soko, marked, ma-]
+  - [na basi, med bussen]
+  - [na ndege, med fly]
+  - [tutaonana, vi ses]
+- navn: Eksempler
+  eksempler: true
+  ord:
+  - [^Ni^~na~enda shule|ni| saa mbili., Jeg går i skole kl. 8.00.]
+  - [^A^~na~uza maembe saa nne na nusu., Hun sælger mango kl. 10.30.]
+  - [^Tu^~na~soma Kiswahili saa mbili na robo., Vi læser swahili kl. 8.15.]
+  - [Mwalimu ^a^~na~_ku_ja saa tatu kasorobo., Læreren kommer kl. 8.45.]
+  - [Ni saa mbili na robo usiku., Klokken er 20.15.]
+  - [^Tu^~ta~enda soko|ni| Jumamosi., På lørdag går vi på markedet.]
+  - ['^U^~ta~fanya nini Jumapili?', 'Hvad laver du på søndag?']
+  - [Kaka ^a^~ta~rudi nyumba|ni| mwezi wa tatu., Bror kommer hjem i marts.]

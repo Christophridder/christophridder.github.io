@@ -44,7 +44,7 @@ Tag infinitiven, fjern sidste **-e**, og sæt endelsen på. -are bliver til **-e
 ## Kortene
 
 - **Alle kort** er på dansk. Du skal sige det på italiensk.
-- **Farven øverst:** 🟩 Let (regelmæssige) · 🟧 Mellem (uregelmæssige stammer) · 🟥 Svær (formodning, quando/se, refleksive og pronominer)
+- **Farven øverst:** 🟩 Let (regelmæssige) · 🟪 Mellem (uregelmæssige stammer) · 🟥 Svær (formodning, quando/se, refleksive og pronominer)
 - **På printet:** hintet står i det grå felt (verbum → futuro + nye ord), og svaret står ude i kanten. Hold en finger over svaret.
 
 {{< quizkort "italiensk-futuro" >}}

@@ -1,0 +1,98 @@
+# Gloser – Swahili 4 – Tider. Markering: ^hvem^ ~tid~ _ku_ |sted| +objekt+ §ikke§ **fed**
+# Navneord: [swahili, dansk, klasse] – klassen vises med flertals-forstavelsen
+# Byg: python3 scripts/gloser/build_gloser.py swahili-4
+titel: Swahili 4 – Tider
+skrift: \normalsize
+boks: ['^Ni^ + ~na~ / ~ta~ / ~li~ + imba: ^ni^~na~imba jeg synger · ^ni^~ta~imba jeg vil synge · ^ni^~li~imba jeg sang', 'Husk: ~na~ = **N**u · ~ta~ = **T**a'' det i morgen (fremtid) · ~li~ = **L**ige sket
+    (fortid)', 'Hvem: ^ni^ jeg · ^u^ du · ^a^ han/hun · ^tu^ vi · ^m^ I · ^wa^ de', '1) Korte verber beholder ku: _ku_la, _ku_nywa, _ku_ja, _ku_wa → ^ni^~li~_ku_la (jeg spiste). Længere mister ku: _ku_lala
+    → ^ni^~li~lala', '2) At være i nutid er bare **ni**: Mimi **ni** Ole. Fortid/fremtid: ^ni^~li~_ku_wa (jeg var), ^ni^~ta~_ku_wa (jeg vil være)', '3) Kun det første verbum bøjes: ^Ni^~ta~enda _ku_la =
+    Jeg vil gå hen og spise', 'Sted: shule → shule|ni| · hapa og bynavne får ikke -ni: Kesho ^tu^~ta~_ku_wa Bukoba']
+sektioner:
+- navn: Byggeklodser
+  ord:
+  - [^ni^-, jeg]
+  - [^u^-, du]
+  - [^a^-, han / hun]
+  - [^tu^-, vi]
+  - [^m^-, I]
+  - [^wa^-, de]
+  - [-~na~-, nutid]
+  - [-~ta~-, fremtid]
+  - [-~li~-, fortid]
+  - [-|ni|, 'i, på (sted)']
+  - [ni, er (nutid)]
+  - [na, 'og, med']
+- navn: Verber
+  ord:
+  - [_ku_wa, at være]
+  - [_ku_la, at spise]
+  - [_ku_nywa, at drikke]
+  - [_ku_ja, at komme]
+  - [_ku_imba, at synge]
+  - [_ku_cheza, 'at danse, lege']
+  - [_kw_enda, 'at gå, tage hen']
+  - [_ku_rudi, at komme tilbage]
+  - [_ku_lala, at sove]
+  - [_ku_nunua, at købe]
+  - [_ku_uza, at sælge]
+  - [_ku_fika, at ankomme]
+  - [_ku_ondoka, at tage af sted]
+  - [_ku_penda, at kunne lide]
+- navn: Tidsord
+  ord:
+  - [leo, i dag]
+  - [jana, i går]
+  - [juzi, i forgårs]
+  - [kesho, i morgen]
+  - [kesho kutwa, i overmorgen]
+  - [jana jioni, i går aftes]
+  - [kesho jioni, i morgen aften]
+  - [mwaka kesho, næste år]
+  - [asubuhi, morgen]
+  - [mchana, midt på dagen]
+  - [jioni, aften, n-]
+  - [usiku, nat, u-]
+  - [baada ya, efter]
+  - [baadaye, bagefter]
+- navn: Steder
+  ord:
+  - [hapa, her]
+  - [shule, skole, n-, shule|ni|, i skolen]
+  - [soko, marked, ma-, soko|ni|, på markedet]
+  - [duka, butik, ma-, duka|ni|, i butikken]
+  - [nyumba, hus, n-, nyumba|ni|, hjemme]
+  - [kanisa, kirke, ma-, kanisa|ni|, i kirken]
+  - [kazi, arbejde, n-, kazi|ni|, på arbejde]
+  - [mji, by, mi-, mji|ni|, i byen]
+- navn: Mad
+  ord:
+  - [chai, te, n-]
+  - [wali, kogte ris, u-]
+  - [kuku, kylling, n-]
+  - [nyama, kød, n-]
+  - [ndizi, banan, n-]
+  - [embe, mango, ma-]
+  - [tunda, frugt, ma-]
+  - [andazi, stegt bolle, ma-]
+  - [maziwa, mælk, ma-]
+- navn: Personer og ting
+  ord:
+  - [mzee, gammel person, wa-]
+  - [kijana, ung person, vi-]
+  - [mbuzi, ged, n-]
+  - [simba, løve, n-]
+  - [dawa, medicin, n-]
+  - [mpira, bold, mi-]
+- navn: Eksempler
+  eksempler: true
+  ord:
+  - [Jana ^ni^~li~_ku_la ndizi mbili., I går spiste jeg to bananer.]
+  - [Kesho ^ni^~ta~enda Bukoba _ku_la., I morgen tager jeg til Bukoba for at spise.]
+  - [^Wa^~ta~rudi jioni., De kommer tilbage i aften.]
+  - [Watoto ^wa^~li~_ku_wa shule|ni|., Børnene var i skolen.]
+  - [Kesho Ib ^a^~ta~_ku_wa hapa., I morgen er Ib her.]
+  - [^Tu^~ta~_ku_ja kesho., Vi kommer i morgen.]
+  - [^Ni^~li~rudi nyumba|ni| jana., Jeg kom hjem i går.]
+  - [Jana ^a^~li~_ku_wa duka|ni| _ku_nunua dawa., I går var hun i butikken for at købe medicin.]
+  - [Kesho ^tu^~ta~ondoka asubuhi _kw_enda Bukoba., I morgen tidlig tager vi af sted til Bukoba.]
+  - [Wazee ^wa^~li~penda _ku_la wali na nyama., De gamle kunne lide at spise ris og kød.]

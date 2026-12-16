@@ -60,7 +60,7 @@ pdf_ny_fane: true
 
 ## Kortene
 
-- **Farven øverst:** 🟩 Let · 🟧 Mellem · 🟥 Svær
+- **Farven øverst:** 🟩 Let · 🟪 Mellem · 🟥 Svær
 - Kort mærket **→ italiensk** oversættes fra dansk. Kort med italiensk i *kursiv* oversættes til dansk.
 - **På printet:** hintet står i det grå felt, og svaret står ude i kanten. Hold en finger over svaret.
 

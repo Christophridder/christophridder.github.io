@@ -1,0 +1,64 @@
+# Gloser – Swahili 2. Markering: ^subj^ ~tid~ _ku_ |sted| +objekt+ **fed**
+titel: Swahili 2 – Verber i nutid
+grammatik: [verbum, objekt]
+skrift: \large
+kolonner: 2
+sektioner:
+  - navn: Byggeklodser
+    ord:
+      - ["^ni^-", jeg]
+      - ["^u^-", du]
+      - ["^a^-", han / hun]
+      - ["^tu^-", vi]
+      - ["^wa^-", de]
+      - ["-~na~-", nutid]
+      - ["-+ni+-", mig]
+      - ["-+ku+-", dig]
+      - ["-+m+-", "ham, hende"]
+      - ["-+wa+-", dem]
+      - ["-+wa+- … -+eni+", jer]
+      - ["-|ni|", "i, på, ved (sted)"]
+      - [ni, er]
+      - [hii, "dette, denne"]
+      - [hapa, her]
+  - navn: Verber
+    ord:
+      - [_ku_la, at spise]
+      - [_ku_nywa, at drikke]
+      - [_ku_imba, at synge]
+      - [_ku_cheza, "at lege, spille"]
+      - [_ku_soma, "at læse, studere"]
+      - [_ku_ishi, at bo]
+      - [_ku_kaa, "at opholde sig, blive"]
+      - [_ku_toka, at komme fra]
+      - [_kw_enda, "at gå, tage hen"]
+      - [_ku_penda, "at elske, kunne lide"]
+      - [_ku_pa, at give]
+      - [_ku_wa, at være]
+  - navn: Steder
+    ord:
+      - [shule, skole, n-, "shule|ni|", i skolen]
+      - [kanisa, kirke, ma-, "kanisa|ni|", i kirken]
+      - [nyumba, hus, n-, "nyumba|ni|", hjemme]
+      - [soko, marked, ma-, "soko|ni|", på markedet]
+      - [mji, by, mi-, "mji|ni|", i byen]
+      - [barabara, "vej, gade", n-, "barabara|ni|", på vejen]
+      - [kijiji, landsby, vi-, "kijiji|ni|", i landsbyen]
+      - [mlango, dør, mi-, "mlango|ni|", ved døren]
+      - [duka, butik, ma-, "duka|ni|", i butikken]
+  - navn: Personer
+    ord:
+      - [mtoto, barn, wa-]
+      - [mwalimu, lærer, wa-]
+      - [mzee, "gammel, ældre", wa-]
+      - [bibi, bedstemor, n-]
+      - [mungu, gud, mi-]
+  - navn: Ting
+    ord:
+      - [maziwa, mælk, ma-]
+      - [ngoma, tromme, n-]
+      - [kitabu, bog, vi-]
+      - [pipi, slik, n-]
+      - [koka, cola, n-]
+      - [mbuzi, ged, n-]
+      - [chapati, fladbrød, n-]

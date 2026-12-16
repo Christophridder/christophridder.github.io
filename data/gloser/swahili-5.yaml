@@ -1,0 +1,90 @@
+# Gloser – Swahili 5 – Sted: po, ko og ikke. Markering: ^hvem^ ~tid~ _ku_ |sted| +objekt+ §ikke§ **fed**
+# Navneord: [swahili, dansk, klasse] – klassen vises med flertals-forstavelsen
+# Byg: python3 scripts/gloser/build_gloser.py swahili-5
+titel: 'Swahili 5 – Sted: po, ko og ikke'
+skrift: \normalsize
+boks: ['Hvor man er lige nu: hvem + **po** / **ko** · ^ni^**po** ^u^**po** ^yu^**po** ^tu^**po** ^m^**po** ^wa^**po** (og ^ni^**ko**, ^u^**ko** …)', '⚠️ han/hun hedder ^yu^ (ikke a): Ole ^yu^**po** ha**pa**
+    = Ole er her · Mimi **ni** Ole = hvem man er, ikke hvor', '**po** = bestemt sted · **ko** = ubestemt sted · **mo** = inde i · Spørg med **ko**: Watoto ^wa^**ko** wapi? · Svar med **po** eller **ko**',
+  'Kun i nutid! Fortid/fremtid: ^Ni^~li~_ku_wa shule|ni| jana (jeg var) · ^Ni^~ta~_ku_wa shule|ni| kesho (jeg vil være)', 'Ikke: ^ni^ → §si§: §si§**po** · §hu§**po** (ha+u) · §ha§^yu^**po** · §ha§^tu^**po**
+    · §ha§^m^**po** · §ha§^wa^**po**', ha**pa** her · hu**ko** der · **pa**le derovre – de er allerede steder og får ikke -ni]
+sektioner:
+- navn: Være et sted
+  ord:
+  - [^ni^**po** / ^ni^**ko**, jeg er (her/der)]
+  - [^u^**po** / ^u^**ko**, du er]
+  - [^yu^**po** / ^yu^**ko**, han/hun er]
+  - [^tu^**po** / ^tu^**ko**, vi er]
+  - [^m^**po** / ^m^**ko**, I er]
+  - [^wa^**po** / ^wa^**ko**, de er]
+  - [§si§**po**, jeg er ikke]
+  - [§hu§**po**, du er ikke]
+  - [§ha§^yu^**po**, han/hun er ikke]
+  - [§ha§^tu^**po**, vi er ikke]
+  - [§ha§^m^**po**, I er ikke]
+  - [§ha§^wa^**po**, de er ikke]
+- navn: Her og der
+  ord:
+  - [ha**pa**, her]
+  - [hu**ko**, der]
+  - ['**pa**le', derovre]
+  - [wapi, hvor]
+  - ['**ku**na', der er]
+  - [§ha§**ku**na, der er ingen]
+  - [hapana, nej]
+  - [kwa nini, hvorfor]
+- navn: Tid
+  ord:
+  - [leo, i dag]
+  - [leo jioni, i aften]
+  - [jana, i går]
+  - [kesho, i morgen]
+  - [baadaye, senere]
+- navn: Steder
+  ord:
+  - [shule, skole, n-, shule|ni|, i skolen]
+  - [nyumba, hus, n-, nyumba|ni|, hjemme]
+  - [soko, marked, ma-, soko|ni|, på markedet]
+  - [kanisa, kirke, ma-, kanisa|ni|, i kirken]
+  - [duka, butik, ma-, duka|ni|, i butikken]
+  - [darasa, klasse, ma-, darasa|ni|, i klassen]
+  - [chumba, værelse, vi-, chumba|ni|, på værelset]
+  - [mji, by, mi-]
+- navn: Verber
+  ord:
+  - [_ku_wa, at være]
+  - [_ku_ja, at komme]
+  - [_ku_la, at spise]
+  - [_ku_rudi, at komme tilbage]
+  - [_ku_lala, at sove]
+  - [_kw_enda, 'at gå, tage hen']
+  - [_ku_cheza, at lege]
+  - [_ku_soma, 'at læse, studere']
+  - [_ku_imba, at synge]
+  - [_ku_weza, at kunne]
+  - [_ku_nunua, at købe]
+  - [_ku_uza, at sælge]
+  - [_ku_furahi, at blive glad]
+- navn: Personer og ting
+  ord:
+  - [mtoto, barn, wa-]
+  - [mwalimu, lærer, wa-]
+  - [kaka, bror, n-]
+  - [dada, søster, n-]
+  - [simba, løve, n-]
+  - [mbuzi, ged, n-]
+  - [kitabu, bog, vi-]
+  - [wimbo, sang, u-]
+  - [Kiswahili, swahili]
+- navn: Eksempler
+  eksempler: true
+  ord:
+  - [^Ni^**po** ha**pa**., Jeg er her.]
+  - [^Yu^**po** nyumba|ni|., Hun er hjemme.]
+  - ['Watoto ^wa^**ko** wapi?', 'Hvor er børnene?']
+  - [^Yu^**po** **pa**le shule|ni|., Hun er derovre ved skolen.]
+  - ['^M^**ko** kanisa|ni|?', 'Er I i kirken?']
+  - [^Tu^~li~_ku_wa hu**ko**., Vi var der.]
+  - ['^U^**ko** ha**pa** _ku_nunua vitabu?', 'Er du her for at købe bøger?']
+  - [Ole §ha§^yu^**po** kanisa|ni|., Ole er ikke i kirken.]
+  - ['Kwa nini watoto §ha§^wa^**po** shule|ni|?', 'Hvorfor er børnene ikke i skolen?']
+  - ['§Ha§**ku**na, §ha§^wa^**po**!', 'Nej, der er ingen – de er her ikke!']

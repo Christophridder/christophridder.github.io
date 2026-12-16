@@ -317,9 +317,9 @@ kort:
 - nr: 51
   type: mellem
   maerke: → swahili
-  spm: Ib og Jens tager til byen med tuktuk.
+  spm: Ib og Jens tager til byen med bajaji.
   svar: Ib na Jens <span style="color:#2747d6;font-weight:600">wa</span><span style="color:#d62f2f;font-weight:600">na</span>enda mjini na bajaji
-  hint: mji – by · na bajaji – med tuktuk
+  hint: mji – by · na bajaji – med bajaji
 - nr: 52
   type: mellem
   spm: '*Wanaishi barabarani?*'
@@ -635,9 +635,9 @@ kort:
 - nr: 106
   type: tal
   maerke: → swahili
-  spm: Tuktukken koster 2000 shilling.
+  spm: Bajajien koster 2000 shilling.
   svar: Bajaji ni shilingi elfu mbili
-  hint: bajaji – tuktuk · elfu – tusind
+  hint: bajaji – bajaji · elfu – tusind
 - nr: 107
   type: tal
   spm: '*Taksi ni shilingi elfu kumi na mbili.*'

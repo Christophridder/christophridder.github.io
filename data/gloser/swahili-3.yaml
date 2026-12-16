@@ -1,0 +1,98 @@
+# Gloser – Swahili 3 – Hele sætninger. Markering: ^hvem^ ~tid~ _ku_ |sted| +objekt+ §ikke§ **fed**
+# Navneord: [swahili, dansk, klasse] – klassen vises med flertals-forstavelsen
+# Byg: python3 scripts/gloser/build_gloser.py swahili-3
+titel: Swahili 3 – Hele sætninger
+skrift: \normalsize
+boks: [^Ni^~na~penda = ^jeg^ + ~nu~ + kan lide · ^ni^ jeg · ^u^ du · ^a^ han/hun · ^tu^ vi · ^wa^ de, 'Verber står under _ku_: _ku_soma → ^ni^~na~soma. Korte verber beholder ku: ^ni^~na~_ku_la, ^ni^~na~_ku_nywa
+    · _kw_enda → ^ni^~na~enda', 'Objekt lige foran verbet: ^Ni^~na~+ku+penda = jeg elsker dig · +ni+ mig · +ku+ dig · +m+ ham/hende · +wa+ dem · +wa+ … +eni+ jer', 'Sted: shule → shule|ni| (i skolen) ·
+    Bynavne og hapa får ikke -ni: ^Ni^~na~ishi Bukoba', 'Kun det første verbum bøjes: ^Ni^~na~toka kanisa|ni| _kw_enda _ku_la = Jeg kommer fra kirken for at spise', 'Ting man kan lide, får intet objekt:
+    ^Ni^~na~penda pipi · Personer får objekt: ^Ni^~na~+m+penda mama']
+sektioner:
+- navn: Små ord
+  ord:
+  - [mimi, jeg]
+  - [wewe, du]
+  - [sisi, vi]
+  - [ni, er]
+  - [nani, hvem]
+  - [wapi, hvor]
+  - [jina langu, mit navn]
+  - [jina lako, dit navn]
+  - ['na wewe je?', 'og hvad med dig?']
+  - [na, 'og, med']
+  - [leo, i dag]
+  - [kesho, i morgen]
+  - [kwa heri, farvel]
+  - [tutaonana, vi ses]
+  - [Denimarka, Danmark]
+- navn: Verber
+  ord:
+  - [_ku_itwa, at hedde]
+  - [_ku_toka, at komme fra]
+  - [_kw_enda, 'at gå, tage hen']
+  - [_ku_ishi, at bo]
+  - [_ku_kaa, 'at opholde sig, blive']
+  - [_ku_la, at spise]
+  - [_ku_nywa, at drikke]
+  - [_ku_imba, at synge]
+  - [_ku_cheza, 'at lege, spille']
+  - [_ku_soma, 'at læse, studere']
+  - [_ku_pa, at give]
+  - [_ku_penda, 'at elske, kunne lide']
+- navn: Steder
+  ord:
+  - [kanisa, kirke, ma-, kanisa|ni|, i kirken]
+  - [shule, skole, n-, shule|ni|, i skolen]
+  - [nyumba, hus, n-, nyumba|ni|, hjemme]
+  - [soko, marked, ma-, soko|ni|, på markedet]
+  - [mji, by, mi-, mji|ni|, i byen]
+  - [kijiji, landsby, vi-, kijiji|ni|, i landsbyen]
+  - [barabara, 'vej, gade', n-, barabara|ni|, på gaden]
+  - [njia, 'vej, sti', n-, njia|ni|, på vejen]
+  - [mlango, dør, mi-, mlango|ni|, ved døren]
+- navn: Personer
+  ord:
+  - [mama, mor, n-]
+  - [baba, far, n-]
+  - [kaka, bror, n-]
+  - [dada, søster, n-]
+  - [rafiki, ven, n-]
+  - [mtoto, barn, wa-]
+  - [mwalimu, lærer, wa-]
+  - [mdanish, dansker, wa-]
+  - [mjerumani, tysker, wa-]
+  - [Mungu, Gud, mi-]
+- navn: Transport
+  ord:
+  - [na basi, med bussen]
+  - [na pikipiki, på motorcykel]
+  - [kwa mguu, til fods]
+- navn: Ting og mad
+  ord:
+  - [chakula, mad, vi-]
+  - [chapati, fladbrød, n-]
+  - [maji, vand, ma-]
+  - [maziwa, mælk, ma-]
+  - [bia, øl, n-]
+  - [koka, cola, n-]
+  - [kuku, kylling, n-]
+  - [pipi, slik, n-]
+  - [mbuzi, ged, n-]
+  - [kitabu, bog, vi-]
+  - [ngoma, tromme, n-]
+  - [pikipiki, motorcykel, n-]
+  - [mbili, to]
+- navn: Eksempler
+  eksempler: true
+  ord:
+  - [Jina langu ni Ole. ^Ni^~na~toka Denimarka., Mit navn er Ole. Jeg kommer fra Danmark.]
+  - ['^U^~na~ishi wapi? Na wewe je?', 'Hvor bor du? Og hvad med dig?']
+  - [Kesho ^ni^~na~enda Dar es Salaam na basi., I morgen tager jeg til Dar es Salaam med bussen.]
+  - [Watoto ^wa^~na~_ku_la nyumba|ni|., Børnene spiser hjemme.]
+  - [^Tu^~na~_ku_nywa maziwa shule|ni|., Vi drikker mælk i skolen.]
+  - [^Ni^~na~penda _ku_cheza ngoma., Jeg kan lide at spille tromme.]
+  - [Mtoto ^a^~na~soma kitabu., Barnet læser bogen.]
+  - [^Wa^~na~+ni+pa mbuzi., De giver mig en ged.]
+  - [^Ni^~na~+wa+p+eni+ mbuzi., Jeg giver jer en ged.]
+  - [Mama na baba ^wa^~na~+ni+penda., Mor og far elsker mig.]
+  - [^Ni^~na~toka kanisa|ni| _kw_enda _ku_la., Jeg kommer fra kirken for at spise.]

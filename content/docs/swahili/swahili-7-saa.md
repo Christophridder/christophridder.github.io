@@ -1,11 +1,11 @@
 ---
-title: "Swahili 7 – Saa ngapi? Klokken, dage og måneder"
+title: "Swahili 7 – Saa ngapi? Klokken (Q&B)"
 weight: 7
 pdf: "pdfs/quiz-swahili-saa.pdf"
 pdf_ny_fane: true
 ---
 
-**Emne: Klokken, ugedagene og månederne på swahili** · **CL-struktur: Quiz og byt** · 120 kort (10 fulde sider)
+**Emne: Klokken, ugedagene og månederne på swahili** · **CL-struktur: Q&B** · 120 kort (10 fulde sider)
 
 ## Swahili-tid starter ved solopgang
 

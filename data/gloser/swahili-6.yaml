@@ -1,0 +1,133 @@
+# Gloser – Swahili 6 – Sætninger i nutid. Markering: ^hvem^ ~tid~ _ku_ |sted| +objekt+ §ikke§ **fed**
+# Navneord: [swahili, dansk, klasse] – klassen vises med flertals-forstavelsen
+# Byg: python3 scripts/gloser/build_gloser.py swahili-6
+titel: Swahili 6 – Sætninger i nutid
+skrift: \small
+kolonner: 3
+boks: ['^ni^~na~soma = jeg læser · grundform _ku_soma, ku falder væk · korte verber beholder ku: ^ni^~na~_ku_la, ^ni^~na~_ku_nywa', 'Objekt lige foran verbet: ^a^~na~+m+penda han/hun elsker ham/hende ·
+    +ni+ mig · +ku+ dig · +m+ ham/hende · +wa+ dem · +wa+…+eni+ jer', 'Mad og ting man kan lide, får intet objekt: ^Ni^~na~penda pipi · Efter penda står verbet i grundform: ^Ni^~na~penda _ku_cheza', 'Tillægsord
+    og tal står bagefter: chumba safi, bia mbili · ma-ord: mayai **ma**wili, maandazi **ma**tatu', 'Priser: mia = 100 · elfu = 1000 · na = og · 800 = mia nane · 4500 = elfu nne na mia tano · Ni shilingi
+    ngapi? = Hvad koster det?']
+sektioner:
+- navn: Hilsner og små ord
+  ord:
+  - [karibu, velkommen]
+  - [asante, tak]
+  - [tafadhali, vær så venlig]
+  - [tutaonana, vi ses]
+  - [nani, hvem]
+  - [wapi, hvor]
+  - [ni, er]
+  - [hii, dette]
+  - [jina, navn, ma-]
+  - [langu / lako, min / din]
+  - ['na wewe je?', 'og hvad med dig?']
+  - [na, 'og, med']
+  - [ya, af]
+  - [sana, meget]
+  - [leo, i dag]
+  - [kesho, i morgen]
+  - [haraka, hurtigt]
+  - [polepole, langsomt]
+- navn: Verber
+  ord:
+  - [_ku_itwa, at hedde]
+  - [_ku_toka, at komme fra]
+  - [_ku_ishi, at bo]
+  - [_ku_kaa, 'at opholde sig, blive']
+  - [_kw_enda, 'at gå, tage hen']
+  - [_ku_omba, at bede om]
+  - [_ku_taka, at ville have]
+  - [_ku_penda, 'at kunne lide, elske']
+  - [_ku_la, at spise]
+  - [_ku_nywa, at drikke]
+  - [_ku_imba, at synge]
+  - [_ku_cheza, 'at lege, spille']
+  - [_ku_soma, at læse]
+  - [_ku_pa, at give]
+- navn: Objekter
+  ord:
+  - [-+ni+-, mig]
+  - [-+ku+-, dig]
+  - [-+m+-, 'ham, hende']
+  - [-+wa+-, dem]
+  - [-+wa+- … -+eni+, jer]
+- navn: Personer
+  ord:
+  - [mdanish, dansker, wa-]
+  - [mjerumani, tysker, wa-]
+  - [mtoto, barn, wa-]
+  - [mwalimu, lærer, wa-]
+  - [mzee, gammel, wa-]
+  - [bibi, bedstemor, n-]
+  - [kaka, bror, n-]
+  - [dada, søster, n-]
+  - [Mungu, Gud, mi-]
+- navn: Steder og transport
+  ord:
+  - [mji, by, mi-]
+  - [soko, marked, ma-]
+  - [kanisa, kirke, ma-]
+  - [barabara, 'vej, gade', n-]
+  - [na basi, med bussen]
+  - [na bajaji, med bajaji]
+  - [na ndege, med fly]
+  - [kwa mguu, til fods]
+- navn: Mad og ting
+  ord:
+  - [chakula, mad, vi-]
+  - [chipsi, pommes frites, n-]
+  - [nyama, kød, n-]
+  - [kuku, kylling, n-]
+  - [samaki, fisk, n-]
+  - [wali, kogte ris, u-]
+  - [embe, mango, ma-]
+  - [ndizi, banan, n-]
+  - [pipi, slik, n-]
+  - [bia, øl, n-]
+  - [maziwa, mælk, ma-]
+  - [mbuzi, ged, n-]
+  - [ng'ombe, ko, n-]
+  - [simba, løve, n-]
+  - [kitabu, bog, vi-]
+  - [zawadi, gave, n-]
+  - [chumba, værelse, vi-]
+  - [ngoma, tromme, n-]
+  - [sabuni, sæbe, n-]
+  - [chupa, flaske, n-]
+  - [bajaji, bajaji, n-]
+- navn: Tillægsord
+  ord:
+  - [baridi, kold]
+  - [safi, ren]
+  - [rahisi, billig]
+  - [ghali, dyr]
+  - [mpya, ny]
+  - [freshi, frisk]
+  - [tamu, lækker]
+  - [bure, gratis]
+- navn: Tal og priser
+  ord:
+  - [moja · mbili · tatu, 1 · 2 · 3]
+  - [nne · tano · sita, 4 · 5 · 6]
+  - [nane · kumi, 8 · 10]
+  - [kumi na mbili, '12']
+  - [mia · mia tano, 100 · 500]
+  - [mia nane, '800']
+  - [elfu · elfu moja, tusind · 1000]
+  - [elfu tano, '5000']
+  - [elfu kumi, '10.000']
+  - [nusu, halv]
+  - [lita, liter]
+  - [shilingi, shilling]
+  - ['ngapi?', 'hvor mange?']
+- navn: Eksempler
+  eksempler: true
+  ord:
+  - ['^Ni^~na~itwa Ole. ^U^~na~ishi wapi?', 'Jeg hedder Ole. Hvor bor du?']
+  - [^Ni^~na~omba chipsi na kuku., Jeg vil gerne have pommes frites og kylling.]
+  - [^A^~na~+m+pa mbuzi., Hun giver ham en ged.]
+  - [Mama na baba ^wa^~na~+ni+penda., Mor og far elsker mig.]
+  - [Simba ^a^~na~penda nyama ya ng'ombe., Løven kan lide oksekød.]
+  - [Bia mbili ni shilingi elfu nne., To øl koster 4000 shilling.]
+  - [^Ni^~na~taka chapati mbili na soda baridi moja., Jeg vil have to chapati og én kold sodavand.]

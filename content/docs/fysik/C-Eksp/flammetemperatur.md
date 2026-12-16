@@ -116,8 +116,10 @@ skal være i SI-enheder.**
 
 ---
 
-## Afrapportering
+### Til Journal 
 
-- Udledningen af formlen for $T_{\text{flamme}}$.
-- En figur med alle de størrelser, der indgår i forsøget.
-- Den udfyldte måletabel og den beregnede flammetemperatur.
+- Udledningen af formlen for $T_{\text{flamme}}$. 
+- Et billede af opstillingen
+- En figur eller billede med alle de størrelser, der indgår i forsøget. 
+- Den udfyldte måletabel og den beregnede flammetemperatur husk I har gjort det 2 gange så tabellen har to kolonner en for forsøg 1 og en kolonne for forsøg 2
+- Kommentar af resultatet, prøv at finde lidt om temperaturen i en flamme på nettet. Det afhænger faktisk hvorhen i flammen man måler
