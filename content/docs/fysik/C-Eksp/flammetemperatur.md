@@ -117,7 +117,7 @@ skal være i SI-enheder.**
 ---
 
 ### Til Journal 
-
+[Link til journal](journal-kort)
 - Udledningen af formlen for $T_{\text{flamme}}$. 
 - Et billede af opstillingen
 - En figur eller billede med alle de størrelser, der indgår i forsøget. 
