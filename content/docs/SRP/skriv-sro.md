@@ -45,15 +45,15 @@ Resuméet skal indeholde fire ting, typisk med 1–2 sætninger om hver:
 
 Det må **ikke** være en indledning, der lover, hvad opgaven vil gøre. Skriv i stedet, hvad du **har** gjort og fundet ud af. Der skal ikke være kildehenvisninger, figurer eller noget, som ikke står i selve opgaven.
 
-> **Eksempel (SRO om ølbrygning, tallene er opdigtede)**
+> **Starten kunne se sådan ud** 
 >
-> I denne opgave undersøges, hvor meget alkohol der dannes, når man brygger øl, og hvorfor forskellige målemetoder giver forskellige resultater. Først redegøres for, hvordan enzymer i mæskningen spalter stivelse til sukker, og hvordan gær omdanner sukkeret til ethanol. Derefter beregnes den teoretiske alkoholmængde ud fra maltmassen, og alkoholindholdet i vores eget øl bestemmes ved destillation med pyknometer og ved måling af OG og FG. Beregningen giver 5,7 vol%, mens målingerne giver 4,6 og 4,9 vol%. Forskellen forklares med, at ikke alt sukker er gærbart, og at gæren bruger noget af sukkeret til at vokse. Det konkluderes, at vores øl indeholder ca. 4,8 vol% alkohol, og at målingerne er mere pålidelige end beregningen.
+> I denne opgave undersøges, hvor meget alkohol der dannes, når man brygger øl, og hvorfor forskellige målemetoder giver forskellige resultater ...... 
 
 | Gør sådan | Undgå |
 |---|---|
 | *"Målingerne giver 4,6 og 4,9 vol%."* | *"Jeg vil måle alkoholindholdet."* |
 | *"Det konkluderes, at …"* | *"Læs opgaven for at finde svaret."* |
-| Konkrete tal og resultater | Citater, kilder og figurhenvisninger |
+| Konkrete tal og resultater | Citater, kilder og figurhenvisninger som ikke er med i din opgave |
 
 ## Formkrav
 
